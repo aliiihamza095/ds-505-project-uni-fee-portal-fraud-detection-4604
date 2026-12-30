@@ -1,0 +1,30 @@
+{
+  "dataset": "OpenML creditcard (id 1597)",
+  "licence": "ODC-By v1.0",
+  "rows": 284807,
+  "fraud": 492,
+  "results": [
+    {
+      "model": "Benchmark Logistic Regression (balanced)",
+      "precision": 0.061,
+      "recall": 0.886,
+      "f1": 0.114,
+      "pr_auc": 0.704,
+      "tp": 109,
+      "fp": 1687,
+      "fn": 14,
+      "tn": 69392
+    },
+    {
+      "model": "Benchmark Random Forest (balanced)",
+      "precision": 0.967,
+      "recall": 0.724,
+      "f1": 0.828,
+      "pr_auc": 0.836,
+      "tp": 89,
+      "fp": 3,
+      "fn": 34,
+      "tn": 71076
+    }
+  ]
+}
