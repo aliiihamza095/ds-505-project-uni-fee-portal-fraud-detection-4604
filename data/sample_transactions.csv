@@ -1,0 +1,1001 @@
+transaction_id,student_id,payer_account_id,challan_id,timestamp,semester,program,fee_type,challan_amount_pkr,amount_paid_pkr,payment_method,channel,is_new_device,account_age_days,minutes_since_prev_payment,payments_last_hour,students_paid_by_account_7d,challan_paid_before,refund_requested,hours_to_refund_request,is_fraud,fraud_pattern
+T000000,S0976,A0976,CH48654,2026-02-25 11:19:00,8,BS Food Science,tuition,72829.0,72829.0,cash_voucher,web_portal,False,1235,59588.0,0,1,False,False,999.0,0,none
+T000001,S0746,A0746,CH36946,2026-02-03 12:23:00,7,DVM,hostel,25813.0,25813.0,debit_card,mobile_app,False,2266,23022.0,0,1,True,False,999.0,0,none
+T000002,S0579,A0579,CH34945,2026-02-21 08:26:00,4,BBA,hostel,21838.0,21838.0,mobile_wallet,web_portal,False,76,36010.0,2,1,False,False,999.0,0,none
+T000003,S0979,A0979,CH24505,2026-03-15 16:54:00,1,MSc Agronomy,tuition,63769.0,63769.0,debit_card,web_portal,False,976,41991.0,1,1,False,False,999.0,0,none
+T000004,S0683,A0683,CH91085,2026-03-04 17:58:00,5,BBA,tuition,71075.0,71075.0,debit_card,web_portal,False,589,13045.0,0,1,False,False,999.0,0,none
+T000005,S0371,A0371,CH98939,2026-03-18 20:18:00,7,BS Agriculture,library,3189.0,3189.0,bank_transfer,web_portal,False,2403,33902.0,0,1,False,False,999.0,0,none
+T000006,S0547,A0547,CH50669,2026-02-16 12:08:00,2,MSc Agronomy,tuition,76878.0,76878.0,bank_transfer,web_portal,False,1025,37102.0,0,1,False,False,999.0,0,none
+T000007,S0507,A0507,CH64003,2026-01-07 13:45:00,1,BS Computer Science,tuition,70507.0,70507.0,debit_card,agent_shop,False,489,55581.0,1,1,False,False,999.0,0,none
+T000008,S0076,A0076,CH46272,2026-01-20 11:49:00,8,MSc Agronomy,tuition,67389.0,67389.0,mobile_wallet,web_portal,False,1790,17367.0,0,1,False,False,999.0,0,none
+T000009,S1075,A1075,CH25339,2026-03-12 14:16:00,4,MSc Agronomy,tuition,69691.0,69691.0,mobile_wallet,bank_counter,False,1224,43997.0,0,1,False,False,999.0,0,none
+T000010,S0238,A0238,CH51169,2026-01-12 10:27:00,1,BS Agriculture,tuition,65634.0,65634.0,cash_voucher,mobile_app,False,1774,48527.0,0,1,False,False,999.0,0,none
+T000011,S1223,A1223,CH68304,2026-01-25 12:04:00,6,BS Computer Science,tuition,69865.0,69865.0,bank_transfer,web_portal,False,2465,12182.0,0,1,False,False,999.0,0,none
+T000012,S1213,A1213,CH89883,2026-03-31 10:35:00,6,BS Computer Science,library,3087.0,3087.0,bank_transfer,web_portal,False,2102,27794.0,0,1,False,False,999.0,0,none
+T000013,S0461,A0461,CH74708,2026-02-25 16:05:00,8,BBA,exam,5456.0,5456.0,cash_voucher,web_portal,False,2194,21719.0,0,1,False,False,999.0,0,none
+T000014,S1498,A1498,CH74253,2026-03-09 10:00:00,8,BS Food Science,tuition,71005.0,71005.0,bank_transfer,mobile_app,True,1907,25507.0,0,1,False,False,999.0,0,none
+T000015,S0573,A0573,CH61017,2026-01-11 16:44:00,7,DVM,hostel,22935.0,22935.0,cash_voucher,web_portal,False,169,15283.0,0,2,False,False,999.0,0,none
+T000016,S0307,A0307,CH21429,2026-03-19 20:19:00,5,BS Food Science,tuition,71401.0,71401.0,debit_card,bank_counter,False,1871,988.0,0,1,False,False,999.0,0,none
+T000017,S0285,A0285,CH88817,2026-03-14 16:47:00,7,DVM,tuition,56802.0,56802.0,bank_transfer,bank_counter,False,262,31773.0,0,1,False,False,999.0,0,none
+T000018,S1186,A1186,CH27033,2026-01-09 09:29:00,1,BS Computer Science,library,2320.0,2320.0,debit_card,mobile_app,False,2257,48532.0,0,1,False,False,999.0,0,none
+T000019,S0376,A0376,CH95948,2026-01-20 17:36:00,6,DVM,hostel,23802.0,23802.0,mobile_wallet,web_portal,False,403,43730.0,0,1,False,False,999.0,0,none
+T000020,S0789,A0789,CH19503,2026-02-01 20:07:00,2,BS Food Science,transport,14179.0,14179.0,cash_voucher,mobile_app,False,2458,14539.0,1,1,False,False,999.0,0,none
+T000021,S0709,A0709,CH39064,2026-01-19 08:20:00,7,DVM,hostel,25857.0,25857.0,bank_transfer,web_portal,False,1494,22301.0,0,2,False,False,999.0,0,none
+T000022,S0928,A0928,CH45386,2026-02-02 15:27:00,7,MSc Agronomy,hostel,25387.0,25387.0,mobile_wallet,agent_shop,False,1120,18771.0,0,1,False,False,999.0,0,none
+T000023,S1007,A1007,CH26552,2026-01-11 15:46:00,5,BBA,hostel,25954.0,25954.0,debit_card,bank_counter,False,2189,57076.0,0,1,False,False,999.0,0,none
+T000024,S0360,A0360,CH19358,2026-03-14 12:20:00,1,BS Agriculture,tuition,70690.0,70690.0,mobile_wallet,web_portal,False,1813,150.29027961265416,5,4,False,False,999.0,0,none
+T000025,S0762,A0762,CH81635,2026-02-12 07:40:00,1,BS Agriculture,exam,6366.0,6366.0,bank_transfer,bank_counter,False,999,38510.0,1,1,False,False,999.0,0,none
+T000026,S0504,A0504,CH49848,2026-02-28 03:58:00,4,DVM,tuition,65934.0,65934.0,mobile_wallet,web_portal,False,525,20718.0,0,1,False,False,999.0,0,none
+T000027,S0462,A0462,CH15426,2026-02-22 12:00:00,3,BBA,transport,13350.0,13350.0,cash_voucher,web_portal,False,49,10593.0,0,1,False,False,999.0,0,none
+T000028,S0037,A0037,CH67629,2026-02-22 19:52:00,6,BS Agriculture,exam,7100.0,7100.0,cash_voucher,bank_counter,False,1497,26734.0,0,1,False,False,999.0,0,none
+T000029,S1124,A1124,CH17377,2026-02-05 17:05:00,4,BBA,transport,10154.0,10154.0,debit_card,web_portal,False,1991,43754.0,0,1,False,False,999.0,0,none
+T000030,S0233,A0233,CH66557,2026-01-08 16:44:00,5,BS Food Science,hostel,25569.0,25569.0,debit_card,web_portal,False,2303,17150.0,0,1,False,False,999.0,0,none
+T000031,S0905,A0905,CH78105,2026-01-31 12:41:00,2,BBA,transport,12217.0,12217.0,debit_card,web_portal,False,1002,59093.0,0,1,False,False,999.0,0,none
+T000032,S0805,A0805,CH86019,2026-02-14 14:56:00,8,BS Agriculture,hostel,22847.0,22847.0,bank_transfer,web_portal,False,1577,35608.0,0,1,False,False,999.0,0,none
+T000033,S0674,A0674,CH77803,2026-02-01 08:32:00,8,BS Agriculture,transport,11061.0,11061.0,debit_card,web_portal,False,2447,8982.0,0,1,False,False,999.0,0,none
+T000034,S0658,A0658,CH19514,2026-02-18 14:04:00,4,MSc Agronomy,exam,6549.0,6549.0,bank_transfer,web_portal,False,927,5473.0,0,1,False,False,999.0,0,none
+T000035,S0178,A0178,CH25361,2026-01-06 13:32:00,2,MSc Agronomy,hostel,26110.0,26110.0,bank_transfer,web_portal,False,2038,48802.0,2,1,False,False,999.0,0,none
+T000036,S0968,A0968,CH65715,2026-03-28 19:10:00,3,BS Agriculture,tuition,67815.0,67815.0,bank_transfer,web_portal,True,1175,114.42080210267969,4,3,False,False,999.0,0,none
+T000037,S0542,A0542,CH40231,2026-03-11 04:55:00,2,BS Food Science,library,2836.0,2836.0,bank_transfer,mobile_app,False,728,5126.0,0,1,False,False,999.0,0,none
+T000038,S0011,A0011,CH63129,2026-01-06 09:47:00,1,MSc Agronomy,library,3084.0,3084.0,bank_transfer,web_portal,False,2229,49793.0,0,1,False,False,999.0,0,none
+T000039,S0361,A0361,CH22431,2026-01-19 13:43:00,4,BBA,transport,11787.0,11787.0,debit_card,web_portal,False,304,10795.0,0,1,False,False,999.0,0,none
+T000040,S0412,A0412,CH95729,2026-02-17 11:22:00,4,BS Computer Science,tuition,71458.0,71458.0,bank_transfer,bank_counter,False,77,42671.0,0,2,False,False,999.0,0,none
+T000041,S0111,A0111,CH34270,2026-03-20 12:27:00,1,BS Computer Science,transport,12895.0,12895.0,bank_transfer,agent_shop,False,755,13859.0,0,1,False,False,999.0,0,none
+T000042,S0589,A0589,CH56926,2026-03-29 13:42:00,5,MSc Agronomy,exam,6310.0,6310.0,bank_transfer,agent_shop,False,1413,32201.0,1,1,False,False,999.0,0,none
+T000043,S1221,A1221,CH30697,2026-03-17 13:10:00,6,BS Computer Science,tuition,67255.0,67255.0,cash_voucher,web_portal,False,1353,1067.0,0,1,False,False,999.0,0,none
+T000044,S0335,A0335,CH70349,2026-02-07 02:05:00,5,BBA,exam,7153.0,7153.0,mobile_wallet,web_portal,False,840,6252.0,5,7,False,False,999.0,1,night_bulk
+T000045,S0573,A0573,CH14111,2026-03-02 08:57:00,5,DVM,tuition,82146.0,82146.0,bank_transfer,web_portal,False,1611,27661.0,1,1,False,False,999.0,0,none
+T000046,S0867,A0867,CH21350,2026-01-20 09:21:00,2,BS Food Science,tuition,74816.0,74816.0,bank_transfer,web_portal,False,220,53677.0,0,1,False,False,999.0,0,none
+T000047,S0162,A0162,CH88840,2026-01-05 17:18:00,3,BS Computer Science,tuition,69341.0,69341.0,mobile_wallet,mobile_app,False,862,36896.0,2,1,False,False,999.0,0,none
+T000048,S0255,A0255,CH45379,2026-03-01 15:18:00,7,BS Agriculture,transport,10366.0,10366.0,bank_transfer,mobile_app,False,683,41755.0,0,1,False,False,999.0,0,none
+T000049,S0561,A0561,CH53351,2026-02-16 10:20:00,5,DVM,hostel,26695.0,26695.0,cash_voucher,web_portal,False,2114,21595.0,0,1,False,False,999.0,0,none
+T000050,S0871,A0871,CH33223,2026-02-06 10:27:00,4,BBA,tuition,58227.0,58227.0,debit_card,mobile_app,False,235,51951.0,0,1,False,False,999.0,0,none
+T000051,S1086,A1086,CH24973,2026-01-07 18:16:00,3,DVM,exam,6102.0,6102.0,bank_transfer,mobile_app,False,579,59035.0,0,1,False,False,999.0,0,none
+T000052,S1114,A1114,CH54293,2026-03-02 16:06:00,1,BS Agriculture,tuition,68292.0,68292.0,debit_card,bank_counter,False,533,26194.0,0,1,False,False,999.0,0,none
+T000053,S1384,A1384,CH39348,2026-01-02 18:17:00,4,BS Computer Science,tuition,57076.0,57076.0,bank_transfer,mobile_app,False,161,45886.0,1,2,False,False,999.0,0,none
+T000054,S1134,A1134,CH80593,2026-02-05 16:45:00,6,BS Food Science,tuition,80115.0,80115.0,bank_transfer,mobile_app,False,1881,38419.0,0,1,False,False,999.0,0,none
+T000055,S0854,A0854,CH87939,2026-03-04 12:54:00,7,BS Computer Science,tuition,65092.0,65092.0,mobile_wallet,web_portal,False,2274,24730.0,0,1,False,False,999.0,0,none
+T000056,S0500,A0500,CH63402,2026-01-06 18:27:00,6,BS Agriculture,tuition,58818.0,58818.0,bank_transfer,agent_shop,False,1034,40021.0,0,1,False,False,999.0,0,none
+T000057,S1158,A1158,CH47490,2026-02-09 15:04:00,8,MSc Agronomy,tuition,73572.0,73572.0,debit_card,web_portal,False,1579,35855.0,1,1,False,False,999.0,0,none
+T000058,S0525,A0525,CH14223,2026-03-03 18:39:00,5,BS Agriculture,library,3211.0,3211.0,bank_transfer,mobile_app,False,1585,46132.0,0,2,False,False,999.0,0,none
+T000059,S0119,A0119,CH52592,2026-03-04 22:41:00,6,BS Agriculture,transport,10527.0,10527.0,bank_transfer,mobile_app,False,682,40716.0,1,1,False,False,999.0,0,none
+T000060,S0685,A0685,CH53856,2026-01-19 13:25:00,2,BBA,hostel,25534.0,25534.0,bank_transfer,web_portal,False,1208,49551.0,1,1,False,False,999.0,0,none
+T000061,S1259,A1259,CH93056,2026-01-05 18:59:00,2,BS Computer Science,exam,6953.0,6953.0,mobile_wallet,bank_counter,False,1584,24874.0,0,1,False,False,999.0,0,none
+T000062,S0943,A0943,CH41680,2026-03-28 09:29:00,1,BBA,exam,6862.0,6862.0,debit_card,web_portal,False,1410,22542.0,0,1,False,False,999.0,0,none
+T000063,S0315,A0315,CH24376,2026-03-04 17:01:00,2,BS Computer Science,hostel,24494.0,24494.0,mobile_wallet,mobile_app,False,415,19725.0,1,1,False,False,999.0,0,none
+T000064,S1167,A1167,CH78445,2026-01-08 20:53:00,7,BS Agriculture,exam,5493.0,5493.0,debit_card,web_portal,False,168,13995.0,2,1,False,False,999.0,0,none
+T000065,S0552,A0552,CH55171,2026-01-31 09:35:00,3,BS Food Science,hostel,21484.0,21484.0,bank_transfer,agent_shop,False,1998,25515.0,0,1,False,False,999.0,0,none
+T000066,S0795,A0795,CH45896,2026-01-21 15:41:00,1,BS Computer Science,transport,12653.0,12653.0,bank_transfer,mobile_app,False,2214,2549.0,0,1,False,False,999.0,0,none
+T000067,S0021,A0021,CH14607,2026-03-17 17:53:00,7,BS Computer Science,hostel,23015.0,23015.0,bank_transfer,web_portal,False,584,19310.0,0,1,False,False,999.0,0,none
+T000068,S1006,A1006,CH43613,2026-01-29 20:52:00,8,BS Computer Science,transport,12013.0,12013.0,bank_transfer,web_portal,False,1454,19799.0,0,1,False,False,999.0,0,none
+T000069,S0641,A0641,CH15084,2026-02-01 16:52:00,4,BBA,exam,7379.0,7379.0,debit_card,mobile_app,False,237,44637.0,0,1,False,True,397.5498158782618,0,none
+T000070,S0045,A0045,CH18742,2026-01-27 07:35:00,1,DVM,hostel,20729.0,20729.0,bank_transfer,bank_counter,False,1293,44284.0,2,1,False,False,999.0,0,none
+T000071,S0867,A0867,CH89924,2026-03-05 10:11:00,5,DVM,tuition,72819.0,72819.0,bank_transfer,web_portal,False,2365,5280.0,0,2,False,False,999.0,0,none
+T000072,S1041,A1041,CH95552,2026-01-19 18:16:00,5,BS Computer Science,library,3026.0,3026.0,cash_voucher,web_portal,False,686,8572.0,0,1,False,False,999.0,0,none
+T000073,S1048,A1048,CH30824,2026-02-12 11:10:00,3,DVM,tuition,66686.0,66686.0,debit_card,mobile_app,False,2171,47174.0,1,1,False,False,999.0,0,none
+T000074,S0967,A0967,CH98101,2026-02-25 18:46:00,1,BS Agriculture,library,3074.0,3074.0,bank_transfer,web_portal,False,1491,47958.0,0,1,False,False,999.0,0,none
+T000075,S0892,A0892,CH31977,2026-02-26 11:36:00,5,BS Agriculture,library,3054.0,3054.0,mobile_wallet,web_portal,True,2394,59739.0,2,1,False,False,999.0,0,none
+T000076,S0709,A0709,CH71482,2026-02-26 13:37:00,5,BS Food Science,tuition,72767.0,72767.0,mobile_wallet,bank_counter,False,1565,12970.0,0,1,False,False,999.0,0,none
+T000077,S0308,A0308,CH26430,2026-02-01 20:48:00,1,BS Computer Science,tuition,66305.0,66305.0,bank_transfer,web_portal,True,2268,271.1095473855157,5,5,False,False,999.0,0,none
+T000078,S1396,A1396,CH24772,2026-03-02 12:02:00,2,BS Computer Science,tuition,72324.0,72324.0,cash_voucher,web_portal,False,703,28379.0,0,1,False,False,999.0,0,none
+T000079,S0353,A0353,CH27671,2026-02-01 19:13:00,2,MSc Agronomy,tuition,66476.0,66476.0,bank_transfer,web_portal,False,2230,14488.0,0,1,False,False,999.0,0,none
+T000080,S1450,A1450,CH59327,2026-01-25 21:02:00,4,BBA,tuition,62905.0,62905.0,bank_transfer,bank_counter,False,1751,38971.0,1,1,False,False,999.0,0,none
+T000081,S0333,A0333,CH61233,2026-02-20 17:58:00,8,DVM,hostel,24890.0,24890.0,bank_transfer,bank_counter,False,424,16480.0,2,1,False,False,999.0,0,none
+T000082,S0072,A0072,CH95103,2026-01-21 03:13:00,7,DVM,tuition,69958.0,69958.0,debit_card,web_portal,False,214,38447.0,10,15,False,False,999.0,1,night_bulk
+T000083,S1378,A1378,CH11452,2026-01-19 17:56:00,1,DVM,tuition,61322.0,61322.0,bank_transfer,mobile_app,False,2352,35876.0,1,1,False,False,999.0,0,none
+T000084,S0230,A0230,CH52341,2026-03-27 11:05:00,6,BBA,hostel,20866.0,20866.0,debit_card,agent_shop,False,495,53850.0,0,2,False,False,999.0,0,none
+T000085,S0445,A0445,CH99891,2026-01-18 15:24:00,7,DVM,tuition,66641.0,66641.0,mobile_wallet,mobile_app,False,1165,14940.0,0,1,False,False,999.0,0,none
+T000086,S1484,A1484,CH18048,2026-03-01 11:59:00,8,BS Food Science,tuition,67589.0,67589.0,mobile_wallet,web_portal,False,2329,59248.0,0,1,False,False,999.0,0,none
+T000087,S0068,A0068,CH72947,2026-02-13 22:11:00,2,BS Food Science,tuition,77508.0,77508.0,cash_voucher,mobile_app,False,271,14698.0,0,1,False,False,999.0,1,looks_normal
+T000088,S1041,A1041,CH98482,2026-01-21 16:39:00,2,DVM,transport,10024.0,10024.0,debit_card,web_portal,False,108,14200.0,0,1,False,False,999.0,0,none
+T000089,S1207,A1207,CH30396,2026-02-16 14:56:00,1,DVM,tuition,69558.0,69558.0,bank_transfer,web_portal,False,1460,18817.0,0,1,False,False,999.0,0,none
+T000090,S0191,A0191,CH14486,2026-02-19 08:49:00,4,BS Agriculture,tuition,71071.0,71071.0,debit_card,web_portal,False,2262,30635.0,0,1,False,False,999.0,0,none
+T000091,S0505,A0505,CH87736,2026-01-26 12:03:00,1,MSc Agronomy,tuition,66961.0,66961.0,bank_transfer,web_portal,False,326,1335.0,0,1,False,False,999.0,0,none
+T000092,S0354,A0354,CH61900,2026-02-18 13:57:00,7,BS Food Science,tuition,59351.0,59351.0,debit_card,bank_counter,False,602,50163.0,0,1,False,False,999.0,0,none
+T000093,S0292,A0292,CH16414,2026-02-03 14:18:00,4,DVM,hostel,25698.0,25698.0,debit_card,web_portal,False,1741,48215.0,0,1,False,False,999.0,0,none
+T000094,S0623,A0623,CH39057,2026-03-19 14:59:00,2,DVM,tuition,69818.0,69818.0,debit_card,web_portal,False,189,40931.0,0,1,False,False,999.0,0,none
+T000095,S1143,A1143,CH54483,2026-01-10 18:51:00,7,MSc Agronomy,exam,5806.0,5806.0,bank_transfer,web_portal,False,2299,34864.0,0,1,False,False,999.0,0,none
+T000096,S0671,A0671,CH41397,2026-01-17 13:27:00,1,BS Agriculture,tuition,73111.0,73111.0,bank_transfer,mobile_app,False,335,56900.0,0,1,False,False,999.0,0,none
+T000097,S0963,A0963,CH25903,2026-02-02 11:05:00,5,BS Agriculture,tuition,69590.0,69590.0,bank_transfer,web_portal,False,2056,45960.0,0,1,False,False,999.0,0,none
+T000098,S0769,A0769,CH28009,2026-01-08 18:09:00,1,BS Food Science,tuition,66707.0,66707.0,bank_transfer,web_portal,False,2393,58904.0,0,1,False,False,999.0,0,none
+T000099,S1239,A1239,CH67325,2026-02-10 19:57:00,6,BBA,hostel,23831.0,23831.0,bank_transfer,web_portal,False,1174,18718.0,0,1,False,False,999.0,0,none
+T000100,S0375,A0375,CH63810,2026-03-03 08:51:00,3,DVM,tuition,76423.0,76423.0,mobile_wallet,mobile_app,False,599,8424.0,0,1,False,False,999.0,0,none
+T000101,S0281,A0281,CH45546,2026-03-02 11:17:00,3,BS Food Science,tuition,66036.0,66036.0,bank_transfer,mobile_app,False,739,45555.0,0,1,False,False,999.0,0,none
+T000102,S1259,A1259,CH72716,2026-01-12 18:07:00,8,BS Agriculture,tuition,67900.0,67900.0,bank_transfer,mobile_app,False,1033,27600.0,0,2,False,False,999.0,0,none
+T000103,S0633,A0633,CH35253,2026-03-11 06:16:00,2,BS Agriculture,exam,6486.0,6486.0,bank_transfer,bank_counter,False,1373,28313.0,1,1,False,False,999.0,0,none
+T000104,S0463,A0463,CH53769,2026-02-01 09:02:00,7,DVM,hostel,24116.0,24116.0,mobile_wallet,mobile_app,False,711,40312.0,0,1,False,False,999.0,0,none
+T000105,S1366,A1366,CH60747,2026-01-05 10:08:00,5,BS Computer Science,hostel,24053.0,24053.0,debit_card,web_portal,True,354,55.135314896837784,3,3,False,False,999.0,0,none
+T000106,S0073,A0073,CH94993,2026-01-06 10:31:00,5,MSc Agronomy,tuition,73521.0,73521.0,debit_card,agent_shop,False,1470,36521.0,1,2,False,False,999.0,0,none
+T000107,S1405,A1405,CH76895,2026-02-15 10:59:00,6,MSc Agronomy,exam,6187.0,6187.0,mobile_wallet,web_portal,False,1657,10288.0,0,1,False,False,999.0,0,none
+T000108,S0808,A0808,CH89276,2026-03-07 13:51:00,2,MSc Agronomy,hostel,22932.0,22932.0,bank_transfer,web_portal,False,1258,25061.0,0,1,False,False,999.0,0,none
+T000109,S1168,A1168,CH88368,2026-02-05 13:32:00,7,BS Computer Science,tuition,79211.0,79211.0,bank_transfer,mobile_app,True,1527,57213.0,0,1,True,False,999.0,0,none
+T000110,S0985,A0985,CH40245,2026-02-10 16:55:00,8,BS Agriculture,tuition,72195.0,72195.0,bank_transfer,web_portal,False,1733,59219.0,0,1,False,False,999.0,0,none
+T000111,S1338,A1338,CH26073,2026-02-02 13:55:00,7,MSc Agronomy,library,2752.0,2752.0,debit_card,web_portal,False,530,20837.0,1,1,False,False,999.0,0,none
+T000112,S1014,A1014,CH32574,2026-01-15 18:25:00,5,MSc Agronomy,exam,6246.0,6246.0,bank_transfer,web_portal,False,191,40200.0,0,1,False,False,999.0,0,none
+T000113,S0592,A0592,CH99546,2026-01-27 18:40:00,2,DVM,transport,12527.0,12527.0,bank_transfer,web_portal,False,690,28958.0,0,1,False,False,999.0,0,none
+T000114,S1080,A1080,CH20823,2026-01-12 16:20:00,1,BS Computer Science,hostel,24901.0,24901.0,bank_transfer,web_portal,False,1257,22974.0,0,1,False,False,999.0,0,none
+T000115,S0274,A0274,CH58093,2026-03-16 16:00:00,7,BS Agriculture,tuition,71574.0,71574.0,debit_card,web_portal,False,254,6725.0,0,1,False,False,999.0,0,none
+T000116,S0289,A0289,CH27517,2026-01-19 14:17:00,2,BS Computer Science,hostel,24602.0,24602.0,debit_card,web_portal,False,816,46834.0,0,1,False,False,999.0,0,none
+T000117,S0514,A0514,CH33672,2026-02-21 14:53:00,6,BBA,exam,6048.0,6048.0,cash_voucher,mobile_app,False,1944,34676.0,0,1,False,False,999.0,0,none
+T000118,S0516,A0516,CH62077,2026-03-15 16:48:00,5,MSc Agronomy,tuition,74189.0,74189.0,debit_card,mobile_app,False,1757,2918.0,1,1,False,False,999.0,0,none
+T000119,S1484,A1484,CH88236,2026-02-12 08:45:00,4,BBA,tuition,71100.0,71100.0,mobile_wallet,mobile_app,False,1381,49991.0,0,3,False,False,999.0,0,none
+T000120,S0944,A0944,CH49980,2026-03-07 16:28:00,2,BS Computer Science,library,3042.0,3042.0,bank_transfer,bank_counter,False,1431,5641.0,0,2,False,False,999.0,0,none
+T000121,S0912,A0912,CH44361,2026-03-20 19:01:00,2,BS Agriculture,transport,11749.0,11749.0,bank_transfer,agent_shop,False,308,6645.0,0,1,False,False,999.0,0,none
+T000122,S0850,A9002,CH87680,2026-01-02 09:42:00,3,BS Computer Science,tuition,72979.0,72979.0,bank_transfer,bank_counter,False,47,29.21065889521341,14,18,False,False,999.0,1,one_account_many
+T000123,S0659,A0659,CH39183,2026-01-31 11:00:00,2,BS Computer Science,tuition,66772.0,66772.0,cash_voucher,bank_counter,False,652,40111.0,0,3,False,False,999.0,0,none
+T000124,S1492,A1492,CH30865,2026-01-03 16:40:00,3,BBA,hostel,22393.0,22393.0,mobile_wallet,mobile_app,False,1591,31942.0,0,1,False,False,999.0,0,none
+T000125,S0758,A0758,CH32927,2026-03-29 18:29:00,2,DVM,hostel,20870.0,20870.0,mobile_wallet,web_portal,False,2424,6883.0,1,1,False,False,999.0,0,none
+T000126,S0017,A0017,CH38511,2026-02-10 18:00:00,7,DVM,tuition,61293.0,61293.0,debit_card,agent_shop,False,1634,8325.0,0,1,False,False,999.0,0,none
+T000127,S1469,A1469,CH83684,2026-01-20 10:17:00,4,BS Agriculture,tuition,75594.0,75594.0,cash_voucher,web_portal,False,242,36574.0,1,1,False,False,999.0,0,none
+T000128,S0280,A0280,CH40484,2026-02-19 11:41:00,5,DVM,hostel,26084.0,26084.0,bank_transfer,mobile_app,False,1027,41653.0,0,1,False,False,999.0,0,none
+T000129,S0744,A0744,CH17264,2026-01-14 20:53:00,3,MSc Agronomy,exam,7151.0,7151.0,bank_transfer,mobile_app,False,2110,50.85480738664642,4,4,False,False,999.0,0,none
+T000130,S1234,A1234,CH39475,2026-03-08 17:20:00,2,MSc Agronomy,transport,11008.0,11008.0,mobile_wallet,agent_shop,False,1682,54507.0,0,1,False,False,999.0,0,none
+T000131,S0997,A0997,CH83398,2026-03-15 19:42:00,3,BS Food Science,tuition,71284.0,71284.0,cash_voucher,web_portal,False,568,41231.0,1,1,False,False,999.0,0,none
+T000132,S0024,A0024,CH51986,2026-03-14 15:54:00,4,BBA,tuition,76170.0,76170.0,mobile_wallet,agent_shop,False,2042,13463.0,0,1,False,False,999.0,0,none
+T000133,S0533,A0533,CH50277,2026-02-20 10:02:00,8,DVM,tuition,68403.0,68403.0,bank_transfer,mobile_app,False,555,48990.0,0,1,False,False,999.0,0,none
+T000134,S1173,A1173,CH49323,2026-03-09 18:50:00,3,DVM,transport,11154.0,11154.0,bank_transfer,web_portal,False,2268,14992.0,0,1,False,False,999.0,0,none
+T000135,S1112,A1112,CH17634,2026-02-24 13:32:00,7,MSc Agronomy,tuition,70700.0,70700.0,debit_card,web_portal,False,467,29189.0,0,3,False,False,999.0,0,none
+T000136,S1175,A1175,CH59196,2026-01-25 08:49:00,8,DVM,hostel,25836.0,25836.0,bank_transfer,web_portal,True,1837,4468.0,0,2,False,False,999.0,0,none
+T000137,S1398,A1398,CH53610,2026-01-25 16:06:00,6,BS Agriculture,hostel,24990.0,24990.0,mobile_wallet,web_portal,False,1995,14691.0,0,1,False,False,999.0,0,none
+T000138,S1005,A1005,CH33760,2026-03-03 09:31:00,6,BBA,tuition,82409.0,82409.0,debit_card,mobile_app,False,1618,48818.0,0,2,False,False,999.0,0,none
+T000139,S1192,A1192,CH70701,2026-01-18 18:14:00,2,MSc Agronomy,tuition,82020.0,82020.0,bank_transfer,web_portal,False,141,57750.0,0,1,False,True,517.6032810758488,0,none
+T000140,S1408,A1408,CH81447,2026-02-24 08:34:00,6,BS Food Science,tuition,69546.0,69546.0,debit_card,web_portal,False,1706,36106.0,0,1,False,False,999.0,0,none
+T000141,S1163,A1163,CH45237,2026-02-15 15:38:00,8,BBA,transport,13137.0,13137.0,mobile_wallet,mobile_app,False,1508,15393.0,1,1,False,False,999.0,0,none
+T000142,S0336,A0336,CH78552,2026-01-30 13:32:00,8,BBA,tuition,56415.0,56415.0,bank_transfer,mobile_app,False,1701,34668.0,2,2,False,False,999.0,0,none
+T000143,S0067,A0067,CH52519,2026-02-09 16:58:00,6,BBA,hostel,25122.0,25122.0,cash_voucher,web_portal,False,2482,56879.0,1,1,False,False,999.0,0,none
+T000144,S0550,A0550,CH45015,2026-03-26 20:54:00,2,BBA,tuition,72699.0,72699.0,mobile_wallet,web_portal,False,367,46159.0,0,1,False,False,999.0,0,none
+T000145,S0299,A0299,CH69505,2026-02-23 14:21:00,8,BS Agriculture,transport,12312.0,12312.0,bank_transfer,web_portal,False,2171,54546.0,0,1,False,False,999.0,0,none
+T000146,S1036,A1036,CH26184,2026-03-14 13:51:00,8,DVM,hostel,24708.0,24708.0,bank_transfer,web_portal,False,135,14918.0,2,1,False,False,999.0,0,none
+T000147,S1298,A1298,CH21978,2026-02-18 18:35:00,2,DVM,transport,13155.0,13155.0,bank_transfer,mobile_app,False,1740,13961.0,0,1,False,False,999.0,0,none
+T000148,S0824,A0824,CH18528,2026-01-28 16:20:00,6,BBA,exam,6902.0,6902.0,cash_voucher,agent_shop,False,1532,27243.0,0,1,False,False,999.0,0,none
+T000149,S0270,A0270,CH20588,2026-01-24 17:55:00,6,BS Computer Science,hostel,24373.0,24373.0,bank_transfer,web_portal,False,924,9376.0,0,1,False,False,999.0,0,none
+T000150,S0400,A0400,CH65404,2026-01-29 13:10:00,3,MSc Agronomy,tuition,66966.0,66966.0,mobile_wallet,web_portal,False,653,139.75162585523913,3,6,False,False,999.0,0,none
+T000151,S1156,A1156,CH84000,2026-02-19 12:26:00,1,MSc Agronomy,tuition,66787.0,66787.0,debit_card,web_portal,False,1506,44758.0,0,1,False,False,999.0,0,none
+T000152,S1006,A1006,CH58266,2026-01-02 18:47:00,5,BS Computer Science,tuition,68544.0,68544.0,bank_transfer,agent_shop,False,397,23749.0,1,1,False,False,999.0,0,none
+T000153,S1088,A1088,CH86547,2026-03-18 14:37:00,6,BBA,hostel,26307.0,26307.0,cash_voucher,mobile_app,False,344,28135.0,1,1,False,False,999.0,0,none
+T000154,S0898,A0898,CH98243,2026-01-26 16:43:00,8,BBA,exam,6522.0,6522.0,debit_card,bank_counter,False,781,50135.0,0,1,False,True,3.647757690641045,1,instant_refund
+T000155,S0842,A0842,CH81427,2026-01-23 20:20:00,7,DVM,library,3561.0,3561.0,cash_voucher,web_portal,False,1399,20988.0,1,1,False,False,999.0,0,none
+T000156,S1326,A1326,CH61629,2026-01-12 09:47:00,1,BS Agriculture,tuition,67946.0,67946.0,bank_transfer,web_portal,False,950,19525.0,0,1,False,False,999.0,0,none
+T000157,S0248,A0248,CH27751,2026-02-08 09:20:00,4,BS Computer Science,exam,6561.0,6561.0,mobile_wallet,agent_shop,False,518,44775.0,0,1,False,False,999.0,0,none
+T000158,S1499,A1499,CH76893,2026-03-23 22:25:00,7,BBA,hostel,26591.0,26591.0,mobile_wallet,bank_counter,False,1188,5829.0,0,1,False,False,999.0,0,none
+T000159,S0811,A0811,CH21052,2026-03-29 12:32:00,3,MSc Agronomy,library,3041.0,3041.0,debit_card,agent_shop,False,242,2843.0,0,2,False,False,999.0,0,none
+T000160,S0972,A0972,CH39027,2026-01-09 13:57:00,6,BBA,transport,12969.0,12969.0,mobile_wallet,agent_shop,False,1083,56743.0,0,1,False,False,999.0,0,none
+T000161,S1037,A1037,CH89213,2026-03-20 09:57:00,5,BBA,tuition,80875.0,80875.0,debit_card,web_portal,False,504,1485.0,0,1,False,False,999.0,0,none
+T000162,S0991,A0991,CH78764,2026-03-28 14:14:00,8,BS Food Science,tuition,75035.0,75035.0,debit_card,mobile_app,False,1753,6646.0,0,1,False,False,999.0,0,none
+T000163,S1029,A1029,CH72875,2026-02-05 11:02:00,4,DVM,exam,6105.0,6105.0,debit_card,web_portal,False,280,37191.0,1,1,False,False,999.0,0,none
+T000164,S1158,A1158,CH49537,2026-02-12 15:27:00,3,MSc Agronomy,exam,5961.0,5961.0,debit_card,web_portal,False,160,54472.0,1,1,False,False,999.0,0,none
+T000165,S1060,A1060,CH28694,2026-02-20 19:25:00,4,BS Food Science,library,2915.0,2915.0,debit_card,agent_shop,False,749,24865.0,0,1,False,False,999.0,0,none
+T000166,S1129,A1129,CH76401,2026-01-30 01:46:00,3,BS Computer Science,hostel,27906.0,27906.0,debit_card,web_portal,False,989,41085.0,0,1,False,False,999.0,0,none
+T000167,S0299,A0299,CH89333,2026-03-14 10:43:00,6,BS Agriculture,tuition,68198.0,68198.0,bank_transfer,web_portal,False,830,16491.0,0,3,False,False,999.0,0,none
+T000168,S0205,A0205,CH28670,2026-03-30 10:18:00,7,BBA,tuition,63591.0,63591.0,cash_voucher,mobile_app,False,1717,56486.0,1,1,False,False,999.0,0,none
+T000169,S0826,A0826,CH96447,2026-01-15 18:07:00,6,DVM,library,2804.0,2804.0,cash_voucher,web_portal,False,2183,56059.0,0,1,False,False,999.0,0,none
+T000170,S0667,A0667,CH10732,2026-03-21 14:29:00,2,BS Food Science,hostel,25877.0,25877.0,mobile_wallet,web_portal,False,2354,34944.0,0,2,False,False,999.0,0,none
+T000171,S0137,A0137,CH81692,2026-01-20 18:31:00,1,DVM,tuition,63773.0,63773.0,cash_voucher,web_portal,False,412,5379.0,1,1,False,False,999.0,0,none
+T000172,S0353,A0353,CH92374,2026-02-03 20:19:00,2,DVM,hostel,18182.0,18182.0,bank_transfer,web_portal,False,2180,38321.0,0,1,False,False,999.0,0,none
+T000173,S1400,A9008,CH46948,2026-01-10 15:23:00,8,BS Agriculture,tuition,75670.0,75670.0,bank_transfer,web_portal,False,151,2.6135097772285145,4,19,False,False,999.0,1,one_account_many
+T000174,S0504,A0504,CH73984,2026-03-18 09:36:00,5,BS Computer Science,tuition,68148.0,68148.0,mobile_wallet,mobile_app,True,1009,8441.0,0,1,False,False,999.0,0,none
+T000175,S1386,A1386,CH79812,2026-03-31 20:30:00,3,BS Food Science,tuition,66002.0,66002.0,bank_transfer,web_portal,False,1763,6422.0,0,1,False,False,999.0,0,none
+T000176,S1442,A1442,CH28593,2026-03-03 10:24:00,7,BS Agriculture,hostel,22750.0,22750.0,bank_transfer,mobile_app,False,841,45851.0,1,1,False,False,999.0,0,none
+T000177,S1038,A1038,CH10190,2026-01-02 10:32:00,3,BBA,hostel,23754.0,23754.0,debit_card,web_portal,False,2068,52647.0,1,1,False,False,999.0,0,none
+T000178,S0734,A0734,CH96495,2026-03-20 16:41:00,1,BS Computer Science,transport,11500.0,11500.0,bank_transfer,web_portal,False,2241,23792.0,0,1,False,False,999.0,0,none
+T000179,S0631,A0631,CH14119,2026-03-21 20:14:00,2,BS Agriculture,hostel,24458.0,24458.0,bank_transfer,mobile_app,False,420,31193.0,0,1,False,False,999.0,0,none
+T000180,S0951,A0951,CH59302,2026-01-04 13:51:00,4,BS Agriculture,library,2950.0,2950.0,debit_card,mobile_app,False,1765,24699.0,0,1,False,False,999.0,0,none
+T000181,S0911,A0911,CH73087,2026-02-28 12:19:00,6,BS Computer Science,tuition,74279.0,74279.0,bank_transfer,web_portal,False,2377,31501.0,0,1,False,False,999.0,0,none
+T000182,S0915,A0915,CH51114,2026-01-22 09:51:00,7,DVM,hostel,24593.0,24593.0,cash_voucher,bank_counter,False,1118,58467.0,0,1,False,False,999.0,0,none
+T000183,S1328,A1328,CH35719,2026-02-27 09:52:00,1,BS Computer Science,tuition,65692.0,65692.0,bank_transfer,mobile_app,False,536,35103.0,0,2,False,False,999.0,0,none
+T000184,S0460,A0460,CH60629,2026-01-17 19:00:00,7,DVM,hostel,28306.0,28306.0,bank_transfer,web_portal,False,2324,2963.0,1,1,False,False,999.0,0,none
+T000185,S0600,A0600,CH22505,2026-01-27 09:56:00,4,MSc Agronomy,library,2880.0,2880.0,bank_transfer,web_portal,True,476,26994.0,0,1,False,False,999.0,0,none
+T000186,S0204,A0204,CH58490,2026-03-09 11:59:00,6,BS Food Science,hostel,24542.0,24542.0,debit_card,web_portal,False,1796,48333.0,2,1,False,False,999.0,0,none
+T000187,S0662,A0662,CH84464,2026-03-13 09:42:00,1,BS Agriculture,exam,6251.0,6251.0,mobile_wallet,web_portal,False,1444,22549.0,0,1,False,False,999.0,0,none
+T000188,S0467,A0467,CH23098,2026-03-20 20:51:00,7,BS Agriculture,exam,6301.0,6301.0,bank_transfer,web_portal,False,214,24418.0,0,2,False,False,999.0,0,none
+T000189,S0295,A0295,CH49940,2026-03-02 11:23:00,6,BBA,tuition,68664.0,68664.0,bank_transfer,web_portal,False,187,33408.0,0,1,False,False,999.0,0,none
+T000190,S0339,A0339,CH34771,2026-02-15 14:41:00,5,BS Agriculture,tuition,51606.0,51606.0,debit_card,bank_counter,False,845,17513.0,0,1,False,False,999.0,0,none
+T000191,S0299,A0299,CH73869,2026-02-02 16:27:00,7,MSc Agronomy,tuition,55269.0,55269.0,debit_card,bank_counter,False,367,53234.0,0,1,False,False,999.0,0,none
+T000192,S0055,A0055,CH36527,2026-03-16 14:52:00,6,BBA,hostel,23797.0,23797.0,cash_voucher,agent_shop,False,880,18101.0,0,1,False,False,999.0,0,none
+T000193,S0690,A0690,CH12783,2026-03-31 15:34:00,6,BBA,hostel,24683.0,24683.0,bank_transfer,mobile_app,False,654,21358.0,1,2,False,False,999.0,0,none
+T000194,S0057,A0057,CH40761,2026-01-11 20:07:00,5,BS Food Science,tuition,65859.0,65859.0,debit_card,agent_shop,False,1482,25366.0,1,1,False,False,999.0,0,none
+T000195,S1101,A1101,CH77972,2026-02-27 14:26:00,6,DVM,hostel,22272.0,22272.0,mobile_wallet,agent_shop,False,105,56102.0,0,1,False,False,999.0,0,none
+T000196,S0902,A0902,CH15543,2026-02-12 08:50:00,2,DVM,exam,5676.0,5676.0,bank_transfer,web_portal,False,325,41965.0,0,1,False,False,999.0,0,none
+T000197,S1019,A1019,CH54480,2026-01-23 12:30:00,2,BS Computer Science,transport,13209.0,13209.0,bank_transfer,web_portal,False,2146,50897.0,1,1,False,False,999.0,0,none
+T000198,S0179,A0179,CH73109,2026-01-05 09:42:00,7,BS Computer Science,tuition,70348.0,70348.0,bank_transfer,web_portal,False,1501,16026.0,0,2,False,False,999.0,0,none
+T000199,S0072,A0072,CH95345,2026-02-16 02:44:00,6,MSc Agronomy,tuition,75423.0,75423.0,cash_voucher,web_portal,False,1046,54168.0,0,1,False,False,999.0,0,none
+T000200,S1103,A1103,CH45667,2026-01-22 10:06:00,4,BBA,tuition,80610.0,80610.0,bank_transfer,web_portal,False,1588,4539.0,0,1,False,False,999.0,1,looks_normal
+T000201,S0972,A0972,CH31889,2026-03-24 14:40:00,4,BS Food Science,exam,6836.0,6836.0,debit_card,agent_shop,False,2455,53037.0,0,1,False,False,999.0,0,none
+T000202,S0325,A0325,CH94777,2026-02-25 20:56:00,1,BS Agriculture,library,2856.0,2856.0,mobile_wallet,web_portal,False,2409,58687.0,0,1,False,False,999.0,0,none
+T000203,S0021,A0021,CH28189,2026-03-08 11:42:00,8,BBA,tuition,70040.0,70040.0,bank_transfer,web_portal,False,2028,41018.0,0,1,False,False,999.0,0,none
+T000204,S1441,A1441,CH89682,2026-03-18 11:22:00,8,BS Food Science,exam,6864.0,6864.0,mobile_wallet,web_portal,False,472,14332.0,0,1,False,False,999.0,0,none
+T000205,S1199,A1199,CH43518,2026-01-25 15:50:00,5,BBA,hostel,20782.0,20782.0,mobile_wallet,web_portal,False,1689,56382.0,1,1,False,False,999.0,0,none
+T000206,S1058,A1058,CH10395,2026-02-17 20:46:00,8,BS Computer Science,hostel,22478.0,22478.0,debit_card,web_portal,False,2121,54135.0,0,1,False,False,999.0,0,none
+T000207,S0319,A0319,CH21226,2026-01-20 18:44:00,4,BS Agriculture,tuition,75160.0,75160.0,mobile_wallet,bank_counter,False,941,48421.0,0,1,False,False,999.0,0,none
+T000208,S1095,A1095,CH24028,2026-01-09 17:26:00,2,BS Computer Science,tuition,62875.0,62875.0,bank_transfer,web_portal,False,864,3503.0,0,2,False,False,999.0,0,none
+T000209,S0705,A0705,CH73671,2026-03-30 19:01:00,2,BS Computer Science,hostel,25327.0,25327.0,bank_transfer,mobile_app,False,2071,56208.0,0,1,False,False,999.0,0,none
+T000210,S1443,A1443,CH50479,2026-03-08 13:32:00,7,BBA,tuition,71276.0,71276.0,debit_card,mobile_app,False,785,5634.0,0,1,False,False,999.0,0,none
+T000211,S1002,A1002,CH72004,2026-02-16 08:24:00,1,BS Food Science,library,2792.0,2792.0,debit_card,web_portal,False,511,8757.0,0,1,False,False,999.0,0,none
+T000212,S1231,A1231,CH33150,2026-03-08 11:49:00,2,BS Computer Science,tuition,64812.0,64812.0,debit_card,web_portal,False,1446,10770.0,0,1,False,False,999.0,0,none
+T000213,S0543,A0543,CH66003,2026-03-17 15:53:00,8,BBA,tuition,68055.0,68055.0,bank_transfer,web_portal,False,1358,20811.0,0,2,False,False,999.0,0,none
+T000214,S1470,A1470,CH42908,2026-02-24 08:19:00,1,DVM,exam,6494.0,6494.0,cash_voucher,web_portal,False,370,27248.0,0,1,False,False,999.0,0,none
+T000215,S1048,A1048,CH25688,2026-03-19 07:18:00,1,BS Agriculture,transport,13545.0,13545.0,debit_card,mobile_app,False,2347,56154.0,0,1,False,False,999.0,0,none
+T000216,S1153,A1153,CH29479,2026-03-20 17:30:00,6,MSc Agronomy,exam,6682.0,6682.0,debit_card,web_portal,False,769,20244.0,1,1,False,False,999.0,0,none
+T000217,S1338,A1338,CH69920,2026-01-30 20:39:00,3,DVM,hostel,23746.0,23746.0,debit_card,mobile_app,False,1756,52400.0,0,1,False,False,999.0,0,none
+T000218,S0669,A0669,CH97758,2026-02-06 09:00:00,2,BS Food Science,transport,12778.0,12778.0,bank_transfer,mobile_app,False,1177,23096.0,0,1,False,False,999.0,0,none
+T000219,S0005,A0005,CH43749,2026-02-27 20:21:00,4,DVM,tuition,73732.0,73732.0,cash_voucher,web_portal,False,647,27877.0,0,1,False,False,999.0,0,none
+T000220,S0414,A0414,CH10393,2026-01-25 11:31:00,3,DVM,exam,6418.0,6418.0,debit_card,web_portal,False,1736,58956.0,0,1,False,False,999.0,0,none
+T000221,S1265,A1265,CH16293,2026-01-03 19:48:00,3,MSc Agronomy,tuition,68853.0,68853.0,cash_voucher,mobile_app,False,452,7025.0,0,1,False,False,999.0,0,none
+T000222,S1404,A1404,CH34383,2026-02-06 20:46:00,3,BS Food Science,hostel,24982.0,24982.0,bank_transfer,web_portal,False,2202,39712.0,0,1,False,False,999.0,0,none
+T000223,S1328,A1328,CH39337,2026-03-03 20:18:00,4,DVM,tuition,67038.0,67038.0,mobile_wallet,web_portal,False,1296,1059.0,0,1,False,False,999.0,0,none
+T000224,S0500,A0500,CH42831,2026-01-16 18:28:00,5,BBA,transport,11232.0,11232.0,debit_card,web_portal,True,1860,44893.0,1,1,False,False,999.0,0,none
+T000225,S0903,A0903,CH36999,2026-02-17 20:54:00,1,BS Food Science,transport,12950.0,12950.0,mobile_wallet,web_portal,False,137,43438.0,0,1,False,False,999.0,0,none
+T000226,S0388,A0388,CH38865,2026-02-22 08:00:00,7,BS Food Science,exam,7454.0,7454.0,debit_card,web_portal,False,947,40960.0,0,1,False,False,999.0,0,none
+T000227,S1393,A1393,CH34326,2026-03-27 09:55:00,3,BS Agriculture,tuition,75859.0,75859.0,debit_card,mobile_app,False,784,2942.892117462797,0,1,True,False,999.0,1,duplicate_challan
+T000228,S1460,A1460,CH86688,2026-03-15 16:39:00,7,MSc Agronomy,exam,6248.0,6248.0,cash_voucher,mobile_app,False,1499,59868.0,0,1,False,False,999.0,0,none
+T000229,S0981,A0981,CH51383,2026-02-15 14:51:00,6,BBA,tuition,72274.0,72274.0,bank_transfer,mobile_app,False,621,15709.0,0,1,False,False,999.0,0,none
+T000230,S1498,A1498,CH42320,2026-03-21 19:03:00,3,DVM,exam,5839.0,5839.0,bank_transfer,mobile_app,False,1032,19825.0,0,1,False,False,999.0,0,none
+T000231,S0188,A0188,CH38507,2026-02-18 16:38:00,8,BS Agriculture,tuition,77198.0,77198.0,debit_card,web_portal,False,2110,44950.0,0,1,False,False,999.0,0,none
+T000232,S0839,A0839,CH71269,2026-03-28 13:15:00,8,BS Agriculture,tuition,74764.0,74764.0,bank_transfer,web_portal,False,2075,49702.0,0,2,False,False,999.0,0,none
+T000233,S1071,A1071,CH45843,2026-02-02 13:28:00,6,BS Computer Science,library,2868.0,2868.0,bank_transfer,web_portal,False,1799,48606.0,0,1,False,False,999.0,0,none
+T000234,S0368,A0368,CH86973,2026-01-05 11:18:00,4,DVM,exam,7405.0,7405.0,bank_transfer,mobile_app,False,598,5901.0,0,1,False,False,999.0,0,none
+T000235,S1312,A1312,CH15464,2026-03-12 07:03:00,7,BBA,transport,11444.0,11444.0,cash_voucher,mobile_app,False,276,3362.0,0,1,False,False,999.0,0,none
+T000236,S0355,A0355,CH23122,2026-03-04 18:00:00,7,BS Agriculture,hostel,21466.0,21466.0,bank_transfer,web_portal,False,2049,53233.0,0,1,False,False,999.0,0,none
+T000237,S0620,A0620,CH65411,2026-02-28 17:28:00,4,BBA,transport,11806.0,11806.0,mobile_wallet,web_portal,False,1510,29276.0,0,1,False,False,999.0,0,none
+T000238,S0712,A0712,CH15729,2026-02-08 19:43:00,4,BS Agriculture,tuition,67755.0,67755.0,bank_transfer,mobile_app,False,1199,54663.0,0,1,False,False,999.0,0,none
+T000239,S0135,A0135,CH44037,2026-02-06 20:54:00,1,BS Agriculture,tuition,63369.0,63369.0,bank_transfer,web_portal,False,956,673.0,1,1,False,False,999.0,0,none
+T000240,S1301,A1301,CH38434,2026-03-29 04:09:00,6,BBA,transport,12498.0,12498.0,cash_voucher,mobile_app,False,1390,19592.0,0,2,False,False,999.0,0,none
+T000241,S0682,A0682,CH17778,2026-03-27 10:47:00,1,BBA,hostel,22959.0,22959.0,bank_transfer,web_portal,False,1720,3393.0,1,1,False,False,999.0,0,none
+T000242,S0099,A0099,CH15106,2026-03-02 10:55:00,2,BS Computer Science,exam,7456.0,7456.0,debit_card,web_portal,False,1022,40663.0,0,1,False,False,999.0,0,none
+T000243,S1267,A1267,CH85460,2026-03-25 14:13:00,4,BS Food Science,hostel,24486.0,24486.0,bank_transfer,web_portal,False,322,19399.0,0,1,False,False,999.0,0,none
+T000244,S0512,A0512,CH59874,2026-01-10 05:43:00,1,MSc Agronomy,library,2947.0,2947.0,bank_transfer,web_portal,False,2038,1917.0,1,1,False,False,999.0,0,none
+T000245,S1004,A1004,CH61190,2026-03-15 13:57:00,4,BS Agriculture,hostel,23646.0,23646.0,debit_card,mobile_app,False,2228,44522.0,0,1,False,False,999.0,0,none
+T000246,S0048,A0048,CH80981,2026-02-05 08:36:00,1,MSc Agronomy,hostel,22115.0,22115.0,bank_transfer,bank_counter,False,2267,25538.0,1,1,False,False,999.0,0,none
+T000247,S0353,A0353,CH15989,2026-03-27 16:16:00,2,MSc Agronomy,tuition,63834.0,63834.0,bank_transfer,mobile_app,False,2388,2727.0,0,2,False,False,999.0,0,none
+T000248,S1204,A1204,CH15866,2026-01-07 18:37:00,1,BBA,exam,6479.0,6479.0,bank_transfer,bank_counter,False,1580,33444.0,0,1,False,False,999.0,0,none
+T000249,S1412,A1412,CH76437,2026-02-13 20:36:00,3,BS Food Science,tuition,72846.0,72846.0,debit_card,web_portal,False,252,11602.0,1,1,False,False,999.0,0,none
+T000250,S1284,A1284,CH90337,2026-02-13 10:59:00,8,MSc Agronomy,library,3176.0,3176.0,bank_transfer,web_portal,False,1039,10735.0,0,2,False,False,999.0,0,none
+T000251,S0846,A0846,CH24767,2026-02-22 11:28:00,7,BS Food Science,exam,7044.0,7044.0,bank_transfer,mobile_app,False,736,20690.0,0,1,False,False,999.0,0,none
+T000252,S0171,A0171,CH25298,2026-02-07 13:56:00,1,BS Agriculture,tuition,67618.0,67618.0,bank_transfer,mobile_app,False,539,38233.0,0,1,False,False,999.0,0,none
+T000253,S0096,A0096,CH24954,2026-03-28 13:38:00,2,DVM,tuition,60145.0,60145.0,debit_card,bank_counter,False,1165,12509.0,1,1,False,False,999.0,0,none
+T000254,S0619,A0619,CH37495,2026-02-19 15:38:00,3,DVM,hostel,21084.0,21084.0,bank_transfer,bank_counter,False,477,53399.0,0,1,False,False,999.0,0,none
+T000255,S0886,A0886,CH23485,2026-01-24 08:15:00,3,BBA,transport,11700.0,11700.0,mobile_wallet,web_portal,False,1978,15526.0,0,1,False,False,999.0,0,none
+T000256,S0909,A0909,CH34695,2026-02-10 12:05:00,3,DVM,tuition,59145.0,59145.0,debit_card,web_portal,False,2371,28916.0,0,1,False,False,999.0,0,none
+T000257,S0152,A0152,CH93763,2026-03-29 08:47:00,7,MSc Agronomy,transport,12407.0,12407.0,bank_transfer,web_portal,False,2496,2245.0,0,1,False,False,999.0,0,none
+T000258,S0820,A0820,CH50582,2026-03-22 10:31:00,2,BS Food Science,tuition,63871.0,63871.0,cash_voucher,web_portal,False,836,35735.0,0,1,False,False,999.0,0,none
+T000259,S0853,A0853,CH77005,2026-03-22 17:13:00,8,BS Computer Science,tuition,72844.0,72844.0,mobile_wallet,web_portal,True,741,17265.0,2,1,False,False,999.0,0,none
+T000260,S0514,A0514,CH53954,2026-03-12 20:03:00,2,DVM,tuition,74486.0,74486.0,mobile_wallet,mobile_app,False,1243,48924.0,0,1,False,False,999.0,0,none
+T000261,S0676,A0676,CH15581,2026-03-08 18:37:00,8,BS Food Science,tuition,73544.0,73544.0,bank_transfer,mobile_app,False,1123,11549.0,0,1,False,False,999.0,0,none
+T000262,S0169,A0169,CH59354,2026-02-13 18:25:00,1,BBA,tuition,75473.0,75473.0,bank_transfer,agent_shop,False,232,52486.0,1,1,False,False,999.0,0,none
+T000263,S0141,A0141,CH27008,2026-01-14 11:12:00,7,MSc Agronomy,exam,7888.0,7888.0,bank_transfer,web_portal,False,210,3983.0,0,1,False,False,999.0,0,none
+T000264,S0633,A0633,CH47073,2026-03-06 18:06:00,1,BS Agriculture,transport,12887.0,12887.0,mobile_wallet,web_portal,False,185,32410.0,0,1,False,False,999.0,0,none
+T000265,S0245,A0245,CH60160,2026-01-07 09:46:00,7,DVM,hostel,20215.0,20215.0,mobile_wallet,mobile_app,True,388,21891.0,0,1,False,False,999.0,0,none
+T000266,S0921,A0921,CH35446,2026-01-30 13:36:00,6,BS Food Science,library,3152.0,3152.0,debit_card,web_portal,False,688,12831.0,0,1,False,False,999.0,0,none
+T000267,S1312,A1312,CH20338,2026-01-23 14:46:00,7,DVM,exam,6521.0,6521.0,debit_card,agent_shop,False,920,22733.0,0,1,False,False,999.0,0,none
+T000268,S1075,A1075,CH75839,2026-03-20 16:46:00,6,BS Agriculture,exam,6574.0,6574.0,bank_transfer,bank_counter,False,61,54002.0,0,1,False,False,999.0,0,none
+T000269,S1083,A1083,CH61729,2026-01-28 15:06:00,7,BBA,exam,5929.0,5929.0,debit_card,web_portal,False,2123,8079.0,0,1,False,False,999.0,0,none
+T000270,S0288,A0288,CH77790,2026-03-13 18:21:00,5,BS Agriculture,tuition,81479.0,81479.0,cash_voucher,bank_counter,False,357,11144.0,0,1,False,False,999.0,0,none
+T000271,S0420,A0420,CH40407,2026-01-29 16:28:00,3,BBA,tuition,66584.0,66584.0,bank_transfer,mobile_app,False,438,10178.0,0,1,False,False,999.0,0,none
+T000272,S1045,A1045,CH20956,2026-01-08 17:44:00,6,DVM,tuition,68614.0,68614.0,bank_transfer,web_portal,False,2185,18566.0,0,1,False,False,999.0,0,none
+T000273,S1301,A1301,CH16379,2026-03-21 16:30:00,4,BS Food Science,hostel,25288.0,25288.0,mobile_wallet,web_portal,False,1007,45362.0,0,1,False,False,999.0,0,none
+T000274,S0508,A0508,CH34598,2026-03-06 17:55:00,2,BS Agriculture,hostel,22461.0,22461.0,bank_transfer,web_portal,False,51,22777.0,2,1,False,False,999.0,0,none
+T000275,S0285,A0285,CH67536,2026-02-18 16:35:00,8,DVM,tuition,80883.0,80883.0,debit_card,web_portal,False,2145,40782.0,0,1,False,False,999.0,0,none
+T000276,S0401,A0401,CH58256,2026-02-21 09:40:00,8,BS Agriculture,tuition,64102.0,64102.0,mobile_wallet,web_portal,True,2389,57689.0,1,1,False,False,999.0,0,none
+T000277,S1181,A1181,CH37127,2026-01-07 02:38:00,3,BS Computer Science,exam,5257.0,5257.0,mobile_wallet,web_portal,False,705,41303.0,5,19,False,False,999.0,1,night_bulk
+T000278,S0099,A0099,CH59777,2026-01-26 14:12:00,7,BBA,tuition,71575.0,71575.0,debit_card,web_portal,False,1050,29528.0,0,1,False,False,999.0,0,none
+T000279,S0155,A0155,CH80696,2026-03-01 12:00:00,7,BBA,tuition,68861.0,68861.0,bank_transfer,agent_shop,False,1537,19559.0,1,1,False,False,999.0,0,none
+T000280,S1386,A1386,CH32198,2026-02-14 02:54:00,2,DVM,exam,7355.0,7355.0,mobile_wallet,web_portal,False,677,23577.0,0,1,False,False,999.0,0,none
+T000281,S0814,A0814,CH39132,2026-02-25 16:06:00,5,MSc Agronomy,tuition,65354.0,65354.0,debit_card,bank_counter,False,828,25145.0,0,2,False,False,999.0,0,none
+T000282,S0287,A0287,CH61313,2026-03-11 04:00:00,6,BS Food Science,exam,7022.0,7022.0,mobile_wallet,web_portal,False,1159,49973.0,0,1,False,False,999.0,0,none
+T000283,S0525,A0525,CH44583,2026-03-05 18:22:00,1,MSc Agronomy,hostel,23245.0,23245.0,bank_transfer,mobile_app,False,90,15503.0,0,1,False,False,999.0,0,none
+T000284,S1194,A1194,CH57979,2026-01-01 20:22:00,8,BBA,tuition,71260.0,71260.0,mobile_wallet,web_portal,False,2153,41536.0,0,3,False,False,999.0,0,none
+T000285,S1142,A1142,CH90713,2026-01-14 17:42:00,1,DVM,hostel,23867.0,23867.0,debit_card,mobile_app,True,1578,13889.0,0,1,False,False,999.0,0,none
+T000286,S1425,A1425,CH45572,2026-01-08 19:17:00,5,BS Food Science,tuition,67610.0,67610.0,bank_transfer,mobile_app,False,427,10230.0,0,1,False,False,999.0,0,none
+T000287,S0038,A0038,CH12001,2026-03-21 20:12:00,8,BS Computer Science,tuition,72722.0,72722.0,bank_transfer,web_portal,False,216,2512.338980267985,1,1,True,False,999.0,1,duplicate_challan
+T000288,S0552,A0552,CH59595,2026-03-09 11:33:00,1,BS Food Science,hostel,24361.0,24361.0,bank_transfer,bank_counter,False,1352,54366.0,1,2,False,False,999.0,0,none
+T000289,S0185,A0185,CH75860,2026-01-29 11:35:00,5,BS Agriculture,tuition,63893.0,63893.0,bank_transfer,mobile_app,False,197,12414.0,0,1,False,False,999.0,0,none
+T000290,S0202,A0202,CH73036,2026-03-22 10:48:00,3,DVM,transport,11064.0,11064.0,debit_card,web_portal,False,602,15585.0,0,1,False,False,999.0,0,none
+T000291,S1407,A1407,CH79766,2026-02-25 12:51:00,4,MSc Agronomy,tuition,64838.0,64838.0,debit_card,agent_shop,False,591,30957.0,0,1,False,False,999.0,0,none
+T000292,S0219,A0219,CH36223,2026-02-18 13:02:00,3,BS Agriculture,tuition,73184.0,73184.0,bank_transfer,web_portal,False,2175,22184.0,0,1,False,False,999.0,0,none
+T000293,S1392,A1392,CH50276,2026-03-23 20:37:00,3,BS Computer Science,tuition,69947.0,69947.0,debit_card,web_portal,False,871,21006.0,0,1,False,False,999.0,0,none
+T000294,S0774,A0774,CH54652,2026-03-31 11:55:00,5,BS Computer Science,tuition,66491.0,66491.0,debit_card,mobile_app,False,1676,8487.0,0,1,False,False,999.0,0,none
+T000295,S0142,A0142,CH95937,2026-02-13 15:56:00,8,MSc Agronomy,hostel,23448.0,23448.0,bank_transfer,web_portal,False,615,28596.0,0,1,False,False,999.0,0,none
+T000296,S1292,A1292,CH80988,2026-02-01 17:42:00,5,BBA,exam,5917.0,5917.0,bank_transfer,mobile_app,False,443,49694.0,0,1,False,False,999.0,0,none
+T000297,S0011,A0011,CH92964,2026-02-13 15:34:00,7,MSc Agronomy,hostel,21915.0,21915.0,cash_voucher,web_portal,False,2046,46006.0,0,1,False,False,999.0,0,none
+T000298,S1204,A1204,CH94997,2026-01-30 19:14:00,1,BS Food Science,hostel,21929.0,21929.0,bank_transfer,web_portal,False,1119,7249.0,0,1,False,False,999.0,0,none
+T000299,S0101,A0101,CH41380,2026-03-18 17:24:00,7,BS Computer Science,exam,6797.0,6797.0,cash_voucher,web_portal,False,853,17992.0,0,1,False,False,999.0,0,none
+T000300,S1168,A1168,CH21664,2026-02-08 19:39:00,7,BS Computer Science,hostel,23253.0,23253.0,bank_transfer,bank_counter,False,2184,3587.9355929455123,0,1,True,False,999.0,1,duplicate_challan
+T000301,S1433,A1433,CH16101,2026-01-31 16:31:00,6,DVM,tuition,71880.0,71880.0,cash_voucher,web_portal,False,995,13963.0,0,1,False,False,999.0,0,none
+T000302,S0486,A0486,CH65662,2026-02-18 03:23:00,1,BS Food Science,transport,12255.0,12255.0,bank_transfer,web_portal,False,1100,33855.0,2,1,False,False,999.0,0,none
+T000303,S0584,A0584,CH22868,2026-01-05 13:07:00,1,BBA,library,3347.0,3347.0,bank_transfer,bank_counter,True,2283,42796.0,0,1,False,False,999.0,0,none
+T000304,S0565,A0565,CH14479,2026-03-28 10:46:00,7,BS Computer Science,transport,11319.0,11319.0,mobile_wallet,web_portal,True,1513,40797.0,0,1,False,False,999.0,0,none
+T000305,S0823,A0823,CH13670,2026-02-02 19:15:00,3,MSc Agronomy,hostel,21711.0,21711.0,mobile_wallet,web_portal,False,340,6978.0,0,1,False,False,999.0,0,none
+T000306,S0282,A0282,CH50368,2026-01-12 12:57:00,4,BS Food Science,library,3355.0,3355.0,bank_transfer,mobile_app,True,412,36113.0,0,1,False,False,999.0,0,none
+T000307,S0444,A0444,CH70924,2026-03-26 09:14:00,6,DVM,hostel,26019.0,26019.0,bank_transfer,web_portal,False,532,39626.0,0,1,False,False,999.0,0,none
+T000308,S0157,A0157,CH88559,2026-03-12 03:12:00,7,DVM,exam,5941.0,5941.0,debit_card,web_portal,False,1676,38923.0,0,1,False,False,999.0,0,none
+T000309,S0297,A0297,CH26321,2026-01-21 19:01:00,5,DVM,library,2674.0,2674.0,bank_transfer,web_portal,False,2009,34039.0,0,2,False,True,4.0281298535008,1,instant_refund
+T000310,S0324,A0324,CH25856,2026-03-22 18:34:00,7,DVM,hostel,26316.0,26316.0,bank_transfer,web_portal,False,1038,50726.0,0,1,False,False,999.0,0,none
+T000311,S0449,A0449,CH46581,2026-01-30 11:35:00,2,BS Food Science,exam,5842.0,5842.0,bank_transfer,web_portal,False,1878,22487.0,0,1,False,False,999.0,0,none
+T000312,S1322,A1322,CH74932,2026-01-20 19:17:00,3,DVM,hostel,21319.0,21319.0,bank_transfer,web_portal,False,608,23724.0,0,1,False,False,999.0,0,none
+T000313,S1224,A1224,CH61466,2026-01-03 18:01:00,2,BS Computer Science,library,2961.0,2961.0,bank_transfer,web_portal,False,412,26213.0,0,1,False,False,999.0,0,none
+T000314,S0658,A0658,CH60924,2026-02-01 19:55:00,1,BS Agriculture,hostel,19848.0,19848.0,bank_transfer,agent_shop,False,1957,40245.0,0,1,False,False,999.0,0,none
+T000315,S0655,A0655,CH87802,2026-03-20 13:23:00,2,BS Food Science,tuition,65016.0,65016.0,mobile_wallet,web_portal,False,463,43511.0,0,1,False,False,999.0,0,none
+T000316,S0140,A0140,CH84031,2026-01-27 00:06:00,7,BS Agriculture,tuition,76011.0,76011.0,cash_voucher,mobile_app,False,2434,53171.0,0,1,False,False,999.0,0,none
+T000317,S0755,A0755,CH78516,2026-01-10 10:02:00,3,MSc Agronomy,transport,11382.0,11382.0,bank_transfer,bank_counter,False,2223,40941.0,0,1,False,False,999.0,0,none
+T000318,S0034,A0034,CH65908,2026-02-15 09:36:00,7,DVM,tuition,74865.0,74865.0,bank_transfer,bank_counter,False,406,53627.0,0,1,False,True,385.9363276318219,0,none
+T000319,S0043,A0043,CH90039,2026-03-29 15:45:00,8,BS Computer Science,exam,5845.0,5845.0,bank_transfer,agent_shop,False,732,25543.0,0,1,False,False,999.0,0,none
+T000320,S1254,A1254,CH99359,2026-02-21 15:47:00,3,BBA,tuition,69722.0,69722.0,mobile_wallet,mobile_app,False,731,37063.0,1,1,False,False,999.0,0,none
+T000321,S0239,A0239,CH85656,2026-02-11 19:09:00,4,DVM,hostel,24728.0,24728.0,debit_card,web_portal,False,1893,25275.0,0,1,False,False,999.0,0,none
+T000322,S0035,A0035,CH50783,2026-02-22 09:46:00,3,BBA,transport,13335.0,13335.0,bank_transfer,web_portal,False,1870,8974.0,0,1,False,False,999.0,0,none
+T000323,S0494,A0494,CH53839,2026-02-16 09:06:00,3,BBA,tuition,65453.0,65453.0,bank_transfer,web_portal,False,291,25443.0,0,1,False,False,999.0,0,none
+T000324,S0130,A0130,CH45403,2026-02-13 12:41:00,2,BS Computer Science,hostel,24931.0,24931.0,bank_transfer,mobile_app,True,1308,17147.0,1,1,False,False,999.0,0,none
+T000325,S0550,A0550,CH56319,2026-02-25 19:42:00,4,BS Computer Science,transport,12562.0,12562.0,bank_transfer,bank_counter,False,915,45042.0,0,3,False,False,999.0,0,none
+T000326,S1199,A1199,CH10562,2026-03-22 15:05:00,1,MSc Agronomy,library,2849.0,2849.0,debit_card,web_portal,False,1015,23542.0,0,1,False,False,999.0,0,none
+T000327,S0324,A0324,CH76821,2026-01-09 13:38:00,6,BS Computer Science,hostel,25004.0,25004.0,mobile_wallet,bank_counter,False,1168,39118.0,0,1,False,False,999.0,0,none
+T000328,S0085,A0085,CH58036,2026-02-14 14:41:00,4,BBA,tuition,70223.0,70223.0,bank_transfer,web_portal,False,1007,39174.0,0,1,False,False,999.0,0,none
+T000329,S0410,A0410,CH50684,2026-01-26 18:12:00,7,BS Food Science,hostel,24167.0,24167.0,cash_voucher,mobile_app,False,2343,19761.0,0,1,False,False,999.0,0,none
+T000330,S0467,A0467,CH70686,2026-01-14 05:55:00,4,DVM,tuition,73047.0,73047.0,bank_transfer,web_portal,False,1264,6374.0,0,1,False,False,999.0,0,none
+T000331,S0170,A0170,CH26182,2026-02-03 14:13:00,3,BS Agriculture,tuition,77052.0,77052.0,debit_card,mobile_app,False,318,38662.0,0,1,False,False,999.0,0,none
+T000332,S0073,A0073,CH80916,2026-02-20 20:04:00,7,MSc Agronomy,tuition,67083.0,67083.0,cash_voucher,web_portal,False,426,14498.0,0,1,False,False,999.0,0,none
+T000333,S0703,A0703,CH69223,2026-02-22 20:27:00,6,BS Computer Science,tuition,55483.0,55483.0,mobile_wallet,web_portal,False,2147,17329.0,0,3,False,False,999.0,0,none
+T000334,S0937,A0937,CH41328,2026-02-14 16:10:00,2,BBA,tuition,71701.0,71701.0,debit_card,mobile_app,False,1275,46027.0,0,1,False,False,999.0,0,none
+T000335,S1223,A1223,CH27582,2026-01-21 17:47:00,8,BS Agriculture,hostel,24239.0,24239.0,debit_card,bank_counter,False,956,24049.0,0,1,False,False,999.0,0,none
+T000336,S1486,A1486,CH54069,2026-01-19 13:16:00,8,BS Agriculture,library,3169.0,3169.0,bank_transfer,web_portal,False,521,49145.0,0,1,False,False,999.0,0,none
+T000337,S1484,A1484,CH76813,2026-01-12 18:45:00,8,MSc Agronomy,tuition,67720.0,67720.0,mobile_wallet,web_portal,False,54,28717.0,0,1,False,False,999.0,0,none
+T000338,S0086,A0086,CH97182,2026-01-28 16:01:00,2,BS Computer Science,tuition,71447.0,71447.0,debit_card,mobile_app,False,1441,59516.0,0,1,False,False,999.0,0,none
+T000339,S1125,A1125,CH33766,2026-02-27 10:44:00,4,BS Agriculture,library,3081.0,3081.0,bank_transfer,web_portal,False,314,3716.0,0,3,False,False,999.0,0,none
+T000340,S0448,A0448,CH65976,2026-03-05 16:51:00,2,DVM,tuition,63269.0,63269.0,debit_card,mobile_app,False,806,35348.0,1,1,False,False,999.0,0,none
+T000341,S0421,A0421,CH96911,2026-01-20 14:45:00,6,DVM,exam,6239.0,6239.0,bank_transfer,web_portal,False,518,48527.0,0,1,False,False,999.0,0,none
+T000342,S0629,A0629,CH48056,2026-02-08 17:37:00,2,BS Agriculture,transport,13427.0,13427.0,debit_card,web_portal,False,365,59763.0,0,1,False,False,999.0,0,none
+T000343,S0516,A0516,CH19186,2026-03-21 20:44:00,1,BS Computer Science,hostel,22534.0,22534.0,bank_transfer,web_portal,False,2415,51326.0,0,1,False,False,999.0,0,none
+T000344,S0949,A0949,CH40344,2026-03-21 21:57:00,4,BS Agriculture,exam,5493.0,5493.0,debit_card,web_portal,False,1388,58928.0,1,1,False,False,999.0,0,none
+T000345,S0922,A0922,CH87841,2026-03-26 12:16:00,6,MSc Agronomy,tuition,72242.0,72242.0,bank_transfer,web_portal,False,182,19945.0,0,1,False,False,999.0,0,none
+T000346,S0390,A0390,CH30597,2026-02-14 16:08:00,6,BS Computer Science,transport,11142.0,11142.0,bank_transfer,web_portal,False,2006,35728.0,1,2,False,False,999.0,0,none
+T000347,S0038,A0038,CH30034,2026-03-10 16:16:00,4,BS Computer Science,tuition,66143.0,66143.0,debit_card,web_portal,False,459,14123.0,0,1,False,False,999.0,0,none
+T000348,S0085,A0085,CH28573,2026-01-15 19:58:00,7,MSc Agronomy,hostel,24051.0,24051.0,bank_transfer,web_portal,False,227,3049.0,0,1,False,False,999.0,0,none
+T000349,S0746,A0746,CH76577,2026-02-02 20:33:00,8,MSc Agronomy,library,2969.0,2969.0,bank_transfer,web_portal,False,1124,31647.0,0,1,False,False,999.0,0,none
+T000350,S0045,A0045,CH79948,2026-01-18 08:17:00,3,DVM,hostel,20748.0,20748.0,cash_voucher,agent_shop,False,847,39444.0,0,1,False,False,999.0,0,none
+T000351,S0026,A0026,CH85338,2026-03-04 14:16:00,7,DVM,transport,13745.0,13745.0,cash_voucher,mobile_app,False,458,48840.0,0,1,False,False,999.0,0,none
+T000352,S1144,A1144,CH51200,2026-02-13 13:08:00,2,BS Food Science,tuition,61922.0,61922.0,mobile_wallet,mobile_app,False,988,20649.0,0,1,False,False,999.0,0,none
+T000353,S0643,A0643,CH54268,2026-02-27 08:42:00,5,DVM,library,2937.0,2937.0,debit_card,bank_counter,False,175,44938.0,0,1,False,False,999.0,0,none
+T000354,S1206,A1206,CH34890,2026-03-01 15:51:00,7,MSc Agronomy,tuition,58394.0,58394.0,bank_transfer,mobile_app,False,130,20030.0,1,1,False,True,112.13901490640136,0,none
+T000355,S0039,A0039,CH81911,2026-03-31 18:10:00,3,BS Food Science,tuition,67171.0,67171.0,debit_card,mobile_app,True,2488,16202.0,0,1,False,False,999.0,0,none
+T000356,S0534,A0534,CH68415,2026-01-30 20:44:00,8,BS Computer Science,hostel,24847.0,24847.0,cash_voucher,web_portal,False,2194,56971.0,0,1,False,False,999.0,0,none
+T000357,S1076,A1076,CH85479,2026-01-01 10:46:00,4,DVM,hostel,21520.0,21520.0,mobile_wallet,web_portal,False,2470,25700.0,0,1,False,False,999.0,0,none
+T000358,S0109,A0109,CH99330,2026-01-22 17:16:00,8,BBA,library,2646.0,2646.0,bank_transfer,mobile_app,False,2139,48032.0,0,1,False,False,999.0,0,none
+T000359,S1465,A1465,CH17786,2026-02-20 09:50:00,7,BS Food Science,tuition,68102.0,68102.0,debit_card,web_portal,False,1671,15857.0,0,1,False,False,999.0,0,none
+T000360,S0510,A0510,CH27858,2026-03-15 20:36:00,7,BS Food Science,library,2707.0,2707.0,bank_transfer,web_portal,False,607,43388.0,2,1,False,False,999.0,0,none
+T000361,S1474,A1474,CH56333,2026-02-23 11:20:00,3,MSc Agronomy,transport,12551.0,12551.0,debit_card,web_portal,False,2135,49660.0,0,1,False,False,999.0,0,none
+T000362,S1012,A1012,CH21249,2026-02-18 19:18:00,7,MSc Agronomy,tuition,64853.0,64853.0,bank_transfer,agent_shop,False,924,45182.0,0,1,False,False,999.0,0,none
+T000363,S1224,A1224,CH91369,2026-03-14 12:46:00,5,BS Agriculture,hostel,24461.0,24461.0,debit_card,bank_counter,False,390,13172.0,0,1,False,False,999.0,0,none
+T000364,S1075,A1075,CH15411,2026-03-09 13:14:00,6,BS Agriculture,exam,7257.0,7257.0,mobile_wallet,mobile_app,True,712,8251.0,0,1,False,False,999.0,0,none
+T000365,S0094,A0094,CH89763,2026-02-14 18:46:00,3,BS Agriculture,library,3082.0,3082.0,mobile_wallet,web_portal,False,1109,28473.0,0,1,False,False,999.0,0,none
+T000366,S1436,A1436,CH20877,2026-03-21 12:17:00,2,BBA,hostel,25594.0,25594.0,bank_transfer,web_portal,False,236,47102.0,0,1,False,False,999.0,0,none
+T000367,S0291,A0291,CH68292,2026-02-15 13:46:00,2,DVM,library,2684.0,2684.0,cash_voucher,web_portal,True,432,28696.0,0,1,False,False,999.0,0,none
+T000368,S0255,A0255,CH98343,2026-01-04 11:54:00,5,DVM,hostel,23277.0,23277.0,bank_transfer,web_portal,False,75,24683.0,0,1,False,False,999.0,0,none
+T000369,S0485,A0485,CH96272,2026-03-24 19:02:00,1,BBA,tuition,69907.0,69907.0,bank_transfer,web_portal,False,1069,51886.0,0,1,False,False,999.0,0,none
+T000370,S0975,A0975,CH76013,2026-03-29 09:59:00,7,DVM,hostel,22293.0,22293.0,bank_transfer,web_portal,False,2140,17700.0,0,1,False,False,999.0,0,none
+T000371,S0810,A0810,CH51822,2026-01-25 11:55:00,5,BS Food Science,tuition,81506.0,81506.0,mobile_wallet,web_portal,False,1498,21426.0,0,1,False,False,999.0,0,none
+T000372,S0077,A0077,CH42912,2026-03-22 19:23:00,4,BS Food Science,hostel,20917.0,20917.0,debit_card,mobile_app,False,700,44801.0,0,1,False,False,999.0,0,none
+T000373,S1069,A1069,CH34657,2026-01-07 20:12:00,6,BS Food Science,tuition,66512.0,66512.0,bank_transfer,mobile_app,False,65,53184.0,1,1,False,False,999.0,0,none
+T000374,S0402,A0402,CH86573,2026-03-21 14:58:00,1,MSc Agronomy,exam,6596.0,6596.0,debit_card,web_portal,False,98,45638.0,0,1,False,False,999.0,0,none
+T000375,S0241,A0241,CH12578,2026-01-16 14:46:00,4,BS Agriculture,tuition,71530.0,71530.0,bank_transfer,web_portal,False,1036,23696.0,0,1,False,False,999.0,0,none
+T000376,S0369,A0369,CH41007,2026-01-19 12:44:00,3,BS Agriculture,tuition,74586.0,74586.0,debit_card,web_portal,True,1788,29.665179531476372,2,3,False,False,999.0,0,none
+T000377,S1124,A1124,CH84524,2026-03-27 09:56:00,4,BS Food Science,hostel,22498.0,22498.0,bank_transfer,web_portal,False,728,37551.0,0,1,False,False,999.0,0,none
+T000378,S0730,A9007,CH35106,2026-01-20 18:41:00,2,DVM,tuition,61535.0,61535.0,mobile_wallet,agent_shop,False,57,69.95052402563468,12,13,False,False,999.0,1,one_account_many
+T000379,S0007,A0007,CH69669,2026-02-11 13:43:00,2,BBA,library,3013.0,3013.0,bank_transfer,web_portal,False,1701,40684.0,0,1,False,False,999.0,0,none
+T000380,S0635,A0635,CH85144,2026-01-01 14:33:00,6,BS Agriculture,library,2801.0,2801.0,bank_transfer,mobile_app,False,1605,59699.0,0,1,False,False,999.0,0,none
+T000381,S0440,A0440,CH20728,2026-01-16 13:04:00,1,BS Computer Science,tuition,64666.0,64666.0,bank_transfer,web_portal,False,819,17590.0,0,1,False,False,999.0,0,none
+T000382,S1220,A1220,CH37797,2026-03-14 15:51:00,6,BS Agriculture,tuition,66797.0,66797.0,mobile_wallet,web_portal,False,1382,32542.0,0,1,False,False,999.0,0,none
+T000383,S1459,A1459,CH23929,2026-02-28 12:03:00,2,DVM,exam,6360.0,6360.0,debit_card,bank_counter,False,2035,40321.0,0,1,False,False,999.0,0,none
+T000384,S0481,A0481,CH41776,2026-01-29 18:46:00,5,MSc Agronomy,hostel,20751.0,20751.0,mobile_wallet,web_portal,False,1508,42340.0,0,1,False,False,999.0,0,none
+T000385,S0920,A0920,CH61677,2026-01-29 16:46:00,1,BS Agriculture,library,2945.0,2945.0,debit_card,mobile_app,False,1754,25027.0,0,2,False,False,999.0,0,none
+T000386,S1159,A1159,CH50013,2026-01-18 17:11:00,7,BS Computer Science,exam,6424.0,6424.0,bank_transfer,mobile_app,False,1959,25257.0,0,1,False,False,999.0,0,none
+T000387,S0616,A0616,CH89069,2026-02-07 16:40:00,4,DVM,exam,7258.0,7258.0,debit_card,web_portal,False,564,27178.0,0,1,False,False,999.0,0,none
+T000388,S0959,A0959,CH82589,2026-01-22 03:49:00,6,MSc Agronomy,exam,5966.0,5966.0,mobile_wallet,web_portal,False,146,27800.0,0,1,False,False,999.0,0,none
+T000389,S0543,A0543,CH16593,2026-01-22 08:26:00,4,BS Food Science,exam,7074.0,7074.0,bank_transfer,web_portal,False,57,4866.0,0,3,False,False,999.0,0,none
+T000390,S0653,A0653,CH12754,2026-03-29 19:24:00,1,MSc Agronomy,tuition,66608.0,66608.0,bank_transfer,agent_shop,False,511,2143.0682351754604,0,2,True,False,999.0,1,duplicate_challan
+T000391,S1381,A1381,CH30009,2026-03-02 11:18:00,1,BS Computer Science,tuition,69142.0,69142.0,debit_card,web_portal,False,1928,57703.0,0,1,False,False,999.0,0,none
+T000392,S0332,A0332,CH31917,2026-02-03 08:28:00,7,DVM,hostel,27802.0,27802.0,mobile_wallet,web_portal,False,1035,53239.0,0,1,False,False,999.0,0,none
+T000393,S0110,A0110,CH28362,2026-01-21 04:49:00,6,MSc Agronomy,hostel,26940.0,26940.0,debit_card,bank_counter,False,2100,12539.0,0,2,False,False,999.0,0,none
+T000394,S0201,A0201,CH20941,2026-03-16 12:17:00,5,MSc Agronomy,tuition,72985.0,72985.0,bank_transfer,web_portal,False,841,51635.0,0,1,False,False,999.0,0,none
+T000395,S0925,A0925,CH83233,2026-01-07 17:11:00,3,BBA,exam,6768.0,6768.0,bank_transfer,web_portal,False,2288,26470.0,0,1,False,False,999.0,0,none
+T000396,S0984,A0984,CH53925,2026-03-25 10:38:00,2,MSc Agronomy,tuition,70768.0,70768.0,bank_transfer,web_portal,False,834,8112.0,0,1,False,False,999.0,0,none
+T000397,S0846,A0846,CH14017,2026-01-24 20:52:00,6,BS Agriculture,tuition,80350.0,80350.0,debit_card,mobile_app,False,1579,36437.0,1,1,False,False,999.0,0,none
+T000398,S0045,A0045,CH82989,2026-01-17 06:22:00,2,MSc Agronomy,tuition,78069.0,78069.0,debit_card,mobile_app,False,1129,39758.0,0,1,False,False,999.0,0,none
+T000399,S1331,A1331,CH49629,2026-02-10 09:58:00,6,DVM,exam,7570.0,7570.0,bank_transfer,web_portal,False,82,54951.0,0,1,False,False,999.0,0,none
+T000400,S0537,A0537,CH36841,2026-01-21 19:50:00,1,BS Food Science,tuition,70343.0,70343.0,bank_transfer,web_portal,False,143,34565.0,0,1,False,False,999.0,0,none
+T000401,S1120,A1120,CH72511,2026-01-04 20:35:00,3,BS Agriculture,tuition,69410.0,69410.0,bank_transfer,web_portal,False,2007,55186.0,0,1,False,False,999.0,0,none
+T000402,S0391,A0391,CH17185,2026-01-12 17:08:00,4,MSc Agronomy,tuition,71210.0,71210.0,debit_card,web_portal,False,210,5945.0,0,1,False,False,999.0,0,none
+T000403,S1428,A1428,CH20561,2026-01-27 11:22:00,4,BS Agriculture,hostel,25586.0,25586.0,mobile_wallet,web_portal,False,947,15868.0,1,1,False,False,999.0,0,none
+T000404,S1032,A1032,CH48166,2026-02-20 14:10:00,5,BBA,exam,6248.0,6248.0,cash_voucher,web_portal,False,2051,55758.0,0,1,False,False,999.0,0,none
+T000405,S1438,A1438,CH37465,2026-01-14 16:07:00,8,MSc Agronomy,transport,11931.0,11931.0,bank_transfer,web_portal,False,2471,41267.0,0,1,False,False,999.0,0,none
+T000406,S0018,A0018,CH75278,2026-02-03 15:15:00,1,BS Computer Science,tuition,59720.0,59720.0,bank_transfer,mobile_app,False,567,49604.0,1,1,False,False,999.0,0,none
+T000407,S0524,A0524,CH50067,2026-03-17 11:04:00,4,MSc Agronomy,tuition,76827.0,76827.0,debit_card,mobile_app,False,1246,32928.0,0,1,False,False,999.0,0,none
+T000408,S0699,A0699,CH75124,2026-01-12 03:38:00,6,BS Computer Science,tuition,66049.0,66049.0,debit_card,web_portal,False,2451,17052.0,0,2,False,False,999.0,0,none
+T000409,S0193,A0193,CH49176,2026-01-17 17:00:00,5,BS Food Science,exam,6499.0,6499.0,cash_voucher,web_portal,False,2196,4354.0,0,1,False,False,999.0,0,none
+T000410,S0161,A0161,CH10964,2026-03-15 12:29:00,3,BS Food Science,tuition,66547.0,66547.0,bank_transfer,agent_shop,False,1178,15012.0,0,1,False,False,999.0,0,none
+T000411,S0600,A0600,CH61205,2026-02-19 11:49:00,3,DVM,tuition,62253.0,62253.0,bank_transfer,mobile_app,False,2460,5020.0,0,1,False,False,999.0,0,none
+T000412,S0539,A0539,CH31971,2026-03-14 11:54:00,1,MSc Agronomy,exam,6331.0,6331.0,cash_voucher,bank_counter,False,2357,75.48245070703766,4,6,False,False,999.0,0,none
+T000413,S0616,A0616,CH39988,2026-01-10 15:23:00,8,BS Food Science,tuition,71217.0,71217.0,cash_voucher,mobile_app,False,70,91.61944899115436,0,1,True,False,999.0,1,duplicate_challan
+T000414,S0924,A0924,CH86929,2026-02-07 11:17:00,6,DVM,library,2981.0,2981.0,debit_card,mobile_app,False,1483,14659.0,1,1,False,False,999.0,0,none
+T000415,S0480,A0480,CH94203,2026-03-18 08:11:00,5,BS Food Science,tuition,71745.0,71745.0,mobile_wallet,mobile_app,False,112,13592.0,1,1,False,False,999.0,0,none
+T000416,S0837,A0837,CH85373,2026-02-28 16:56:00,2,MSc Agronomy,hostel,23667.0,23667.0,bank_transfer,mobile_app,False,517,51221.0,1,1,False,False,999.0,0,none
+T000417,S0870,A0870,CH74421,2026-02-28 15:30:00,3,BBA,tuition,72988.0,72988.0,bank_transfer,web_portal,False,2022,2867.0,0,2,False,False,999.0,0,none
+T000418,S0895,A0895,CH36388,2026-03-16 12:34:00,7,MSc Agronomy,tuition,65192.0,65192.0,bank_transfer,web_portal,False,2196,883.0,2,1,False,False,999.0,0,none
+T000419,S0490,A0490,CH11251,2026-03-09 18:05:00,8,MSc Agronomy,library,2758.0,2758.0,debit_card,mobile_app,True,1869,58836.0,0,1,False,False,999.0,0,none
+T000420,S1277,A1277,CH57079,2026-03-08 19:06:00,1,BS Computer Science,transport,11577.0,11577.0,bank_transfer,web_portal,False,1573,31182.0,0,1,False,False,999.0,0,none
+T000421,S0579,A0579,CH20735,2026-03-17 15:30:00,4,BBA,tuition,76543.0,76543.0,bank_transfer,web_portal,False,2080,1346.0,0,1,False,False,999.0,0,none
+T000422,S1023,A1023,CH77090,2026-02-17 10:46:00,5,DVM,tuition,69662.0,69662.0,debit_card,web_portal,False,158,15859.0,0,1,False,False,999.0,0,none
+T000423,S1417,A1417,CH53662,2026-03-21 17:22:00,5,DVM,tuition,64652.0,64652.0,bank_transfer,web_portal,False,2213,20519.0,0,1,False,False,999.0,0,none
+T000424,S0672,A0672,CH99917,2026-03-26 18:25:00,4,BBA,hostel,25845.0,25845.0,bank_transfer,bank_counter,False,1948,25643.0,0,1,False,False,999.0,0,none
+T000425,S0849,A0849,CH65617,2026-02-28 12:13:00,1,DVM,exam,7130.0,7130.0,bank_transfer,web_portal,False,1103,38580.0,1,1,False,False,999.0,0,none
+T000426,S1073,A1073,CH37791,2026-02-06 12:39:00,5,BS Food Science,tuition,60970.0,60970.0,mobile_wallet,bank_counter,False,1665,51378.0,0,1,False,False,999.0,0,none
+T000427,S0215,A0215,CH59811,2026-01-18 13:48:00,5,MSc Agronomy,tuition,75279.0,75279.0,bank_transfer,mobile_app,False,1740,47995.0,1,1,False,False,999.0,0,none
+T000428,S0913,A0913,CH58760,2026-01-09 19:28:00,1,MSc Agronomy,tuition,72903.0,72903.0,bank_transfer,web_portal,False,1055,45138.0,0,2,False,False,999.0,0,none
+T000429,S1234,A1234,CH53897,2026-01-02 17:54:00,4,MSc Agronomy,hostel,24409.0,24409.0,mobile_wallet,bank_counter,False,426,18473.0,2,1,False,False,999.0,0,none
+T000430,S1308,A1308,CH25879,2026-01-11 20:33:00,1,BBA,hostel,22332.0,22332.0,mobile_wallet,bank_counter,False,2385,29174.0,0,3,False,False,999.0,0,none
+T000431,S1203,A1203,CH63332,2026-02-24 16:36:00,7,MSc Agronomy,hostel,25462.0,25462.0,debit_card,web_portal,False,1648,30511.0,0,1,False,False,999.0,0,none
+T000432,S0013,A0013,CH56160,2026-03-09 08:42:00,7,BS Computer Science,transport,12422.0,12422.0,debit_card,agent_shop,False,2432,10495.0,0,1,False,False,999.0,0,none
+T000433,S0822,A0822,CH75993,2026-01-02 10:29:00,4,MSc Agronomy,transport,12998.0,12998.0,debit_card,web_portal,False,176,45162.0,0,1,False,False,999.0,0,none
+T000434,S0746,A0746,CH65364,2026-01-02 13:29:00,8,BS Food Science,transport,12497.0,12497.0,bank_transfer,mobile_app,False,1421,58125.0,0,1,False,False,999.0,0,none
+T000435,S1440,A1440,CH68130,2026-03-13 13:52:00,2,BS Food Science,exam,6351.0,6351.0,bank_transfer,web_portal,False,76,21274.0,0,1,False,False,999.0,0,none
+T000436,S0659,A0659,CH69505,2026-02-19 11:12:00,7,DVM,tuition,72211.0,72211.0,bank_transfer,mobile_app,False,367,42358.0,0,1,False,False,999.0,0,none
+T000437,S0822,A0822,CH78132,2026-01-09 15:00:00,7,BBA,exam,6179.0,6179.0,debit_card,web_portal,False,1247,10175.0,0,1,False,False,999.0,0,none
+T000438,S0327,A0327,CH55663,2026-03-04 15:23:00,3,DVM,tuition,67409.0,67409.0,cash_voucher,mobile_app,False,2102,34467.0,0,1,False,False,999.0,0,none
+T000439,S0627,A0627,CH67098,2026-02-28 09:48:00,7,MSc Agronomy,tuition,62972.0,62972.0,debit_card,web_portal,True,1861,2340.0,0,1,False,False,999.0,0,none
+T000440,S0946,A0946,CH28084,2026-03-12 13:23:00,2,BBA,hostel,27844.0,27844.0,debit_card,web_portal,False,1138,33157.0,0,2,False,False,999.0,0,none
+T000441,S1271,A1271,CH95131,2026-02-07 13:13:00,1,MSc Agronomy,transport,10599.0,10599.0,mobile_wallet,bank_counter,False,2409,17628.0,2,2,False,False,999.0,0,none
+T000442,S1260,A1260,CH56557,2026-02-28 16:57:00,6,BS Food Science,transport,10075.0,10075.0,bank_transfer,bank_counter,False,811,52331.0,0,1,False,False,999.0,0,none
+T000443,S0142,A0142,CH74148,2026-03-19 08:03:00,6,BBA,tuition,66956.0,66956.0,bank_transfer,web_portal,False,1147,22422.0,0,3,False,False,999.0,0,none
+T000444,S0782,A0782,CH27946,2026-01-03 10:09:00,2,BS Agriculture,tuition,73804.0,73804.0,mobile_wallet,web_portal,False,915,33342.0,0,1,False,False,999.0,0,none
+T000445,S1225,A1225,CH63090,2026-03-08 08:01:00,8,DVM,hostel,23173.0,23173.0,bank_transfer,mobile_app,False,1849,30488.0,0,1,False,False,999.0,0,none
+T000446,S0083,A0083,CH70809,2026-02-07 17:45:00,8,BS Agriculture,tuition,64791.0,64791.0,bank_transfer,agent_shop,False,1467,675.8475942751204,0,1,True,False,999.0,1,duplicate_challan
+T000447,S1297,A1297,CH67793,2026-03-13 20:39:00,4,BS Food Science,exam,6457.0,6457.0,bank_transfer,web_portal,False,288,7787.0,0,3,False,False,999.0,0,none
+T000448,S0684,A0684,CH41526,2026-02-22 17:08:00,5,BBA,tuition,65891.0,65891.0,mobile_wallet,mobile_app,False,2311,7873.0,0,1,False,False,999.0,0,none
+T000449,S0257,A0257,CH18555,2026-03-05 20:47:00,6,MSc Agronomy,hostel,24724.0,24724.0,bank_transfer,bank_counter,False,2016,47437.0,0,1,False,False,999.0,0,none
+T000450,S1471,A1471,CH34157,2026-03-03 09:11:00,2,MSc Agronomy,library,2914.0,2914.0,bank_transfer,web_portal,False,1288,52930.0,0,1,False,False,999.0,0,none
+T000451,S0536,A0536,CH90097,2026-02-17 20:08:00,1,DVM,hostel,22910.0,22910.0,bank_transfer,bank_counter,False,1685,2166.0,1,1,False,False,999.0,0,none
+T000452,S1387,A1387,CH17536,2026-01-13 17:15:00,3,BBA,hostel,26452.0,26452.0,debit_card,web_portal,False,601,49547.0,0,2,False,False,999.0,0,none
+T000453,S0676,A0676,CH85968,2026-03-11 16:19:00,1,BBA,hostel,24063.0,24063.0,debit_card,agent_shop,False,1405,43297.0,0,1,False,False,999.0,0,none
+T000454,S0740,A0740,CH41337,2026-02-26 16:49:00,8,MSc Agronomy,hostel,25053.0,25053.0,debit_card,web_portal,False,1959,26508.0,0,1,False,False,999.0,0,none
+T000455,S1025,A1025,CH92534,2026-01-12 13:55:00,6,BS Food Science,exam,6158.0,6158.0,debit_card,bank_counter,False,1226,51755.0,1,1,False,False,999.0,0,none
+T000456,S0912,A0912,CH16467,2026-02-16 13:16:00,4,BS Food Science,tuition,76172.0,76172.0,cash_voucher,web_portal,False,445,4936.0,1,1,False,False,999.0,0,none
+T000457,S0354,A0354,CH60700,2026-02-15 04:03:00,4,DVM,tuition,68497.0,68497.0,cash_voucher,bank_counter,False,712,99.74762791090754,5,3,False,False,999.0,0,none
+T000458,S0695,A0695,CH73673,2026-03-12 18:49:00,3,MSc Agronomy,tuition,78408.0,78408.0,bank_transfer,web_portal,False,1092,48481.0,0,3,False,False,999.0,0,none
+T000459,S0656,A0656,CH22661,2026-01-18 18:39:00,4,BS Food Science,tuition,66912.0,66912.0,bank_transfer,web_portal,False,699,54682.0,0,1,False,False,999.0,0,none
+T000460,S0409,A0409,CH89847,2026-03-01 21:21:00,2,BS Computer Science,library,3305.0,3305.0,mobile_wallet,agent_shop,False,2088,22042.0,0,1,False,False,999.0,0,none
+T000461,S1234,A1234,CH43103,2026-01-16 11:22:00,4,BS Food Science,tuition,65381.0,65381.0,debit_card,web_portal,False,2159,14968.0,0,1,False,False,999.0,0,none
+T000462,S0092,A0092,CH11805,2026-02-09 14:55:00,3,BS Food Science,transport,11399.0,11399.0,debit_card,web_portal,False,1486,4944.0,0,1,False,False,999.0,0,none
+T000463,S1472,A1472,CH93436,2026-02-26 20:52:00,8,BBA,library,3094.0,3094.0,bank_transfer,agent_shop,False,1735,787.0,0,1,False,False,999.0,0,none
+T000464,S0605,A0605,CH31670,2026-03-21 07:06:00,2,BBA,tuition,78181.0,78181.0,bank_transfer,web_portal,False,1428,8782.0,0,1,False,False,999.0,0,none
+T000465,S1309,A1309,CH80142,2026-03-19 17:50:00,7,BS Computer Science,tuition,64642.0,64642.0,mobile_wallet,web_portal,False,210,10972.0,0,1,False,False,999.0,0,none
+T000466,S0600,A0600,CH90348,2026-03-19 16:06:00,5,BBA,tuition,70908.0,70908.0,mobile_wallet,mobile_app,False,2041,10956.0,0,1,False,False,999.0,0,none
+T000467,S0991,A0991,CH29582,2026-02-21 15:37:00,1,DVM,exam,5907.0,5907.0,cash_voucher,agent_shop,False,1261,58802.0,0,1,False,False,999.0,0,none
+T000468,S0983,A0983,CH35353,2026-02-24 16:43:00,1,BBA,hostel,25604.0,25604.0,bank_transfer,mobile_app,False,1018,5195.0,0,1,False,False,999.0,0,none
+T000469,S1241,A1241,CH95597,2026-01-01 20:32:00,5,MSc Agronomy,exam,7330.0,2199.0,bank_transfer,web_portal,False,1245,49014.0,0,1,False,False,999.0,1,amount_mismatch
+T000470,S0240,A0240,CH31002,2026-03-16 13:39:00,8,BS Computer Science,tuition,66601.0,66601.0,bank_transfer,web_portal,False,2126,54713.0,1,1,False,False,999.0,0,none
+T000471,S1313,A1313,CH97401,2026-01-17 15:15:00,6,DVM,exam,6877.0,6877.0,bank_transfer,mobile_app,False,1620,11162.0,0,1,False,False,999.0,0,none
+T000472,S0482,A0482,CH19226,2026-01-10 11:56:00,2,BS Agriculture,exam,6420.0,6420.0,cash_voucher,web_portal,False,2471,10875.0,0,1,False,False,999.0,0,none
+T000473,S0307,A0307,CH29470,2026-01-24 17:18:00,4,BBA,tuition,62575.0,62575.0,bank_transfer,web_portal,False,1868,14765.0,0,1,False,False,999.0,0,none
+T000474,S0506,A0506,CH69451,2026-02-06 16:07:00,7,BBA,tuition,66983.0,66983.0,bank_transfer,agent_shop,False,2270,13451.0,0,1,False,False,999.0,0,none
+T000475,S1180,A1180,CH30584,2026-03-30 09:49:00,5,BS Computer Science,exam,7402.0,7402.0,bank_transfer,web_portal,False,879,19138.0,1,1,False,False,999.0,0,none
+T000476,S0934,A0934,CH70178,2026-02-25 12:12:00,6,BS Food Science,exam,6634.0,6634.0,bank_transfer,mobile_app,True,151,1178.0,0,1,False,False,999.0,0,none
+T000477,S1178,A1178,CH94624,2026-01-06 12:33:00,8,DVM,exam,6064.0,6064.0,debit_card,web_portal,False,284,23248.0,0,1,False,False,999.0,0,none
+T000478,S0508,A0508,CH81165,2026-03-10 17:39:00,2,MSc Agronomy,tuition,66347.0,66347.0,mobile_wallet,web_portal,False,1637,26246.0,1,3,False,False,999.0,0,none
+T000479,S1115,A1115,CH94452,2026-03-28 18:24:00,3,BS Agriculture,hostel,23202.0,23202.0,debit_card,mobile_app,False,2362,29893.0,0,1,False,False,999.0,0,none
+T000480,S1102,A1102,CH78153,2026-03-04 16:56:00,6,MSc Agronomy,tuition,61723.0,61723.0,bank_transfer,web_portal,False,1196,11539.0,1,1,False,False,999.0,0,none
+T000481,S0728,A0728,CH12047,2026-01-15 10:48:00,1,DVM,hostel,21319.0,21319.0,debit_card,web_portal,False,1523,9548.0,1,1,False,False,999.0,0,none
+T000482,S0192,A0192,CH91289,2026-02-25 19:49:00,2,DVM,tuition,57751.0,57751.0,bank_transfer,web_portal,False,2455,57483.0,0,1,False,False,999.0,0,none
+T000483,S0789,A0789,CH45658,2026-01-22 14:05:00,6,BS Food Science,tuition,62856.0,62856.0,cash_voucher,bank_counter,False,1578,38680.0,1,1,True,False,999.0,0,none
+T000484,S0272,A0272,CH40666,2026-03-18 15:00:00,2,BS Agriculture,hostel,21304.0,21304.0,bank_transfer,web_portal,False,1422,53001.0,2,1,False,False,999.0,0,none
+T000485,S0506,A0506,CH93479,2026-03-07 16:01:00,4,BS Computer Science,tuition,74620.0,74620.0,mobile_wallet,web_portal,False,1421,25147.0,0,1,False,False,999.0,0,none
+T000486,S1065,A1065,CH67481,2026-03-24 18:57:00,5,BS Computer Science,transport,11167.0,11167.0,mobile_wallet,web_portal,False,2071,44360.0,0,1,False,False,999.0,0,none
+T000487,S1245,A1245,CH72738,2026-03-20 13:39:00,2,BS Food Science,hostel,25719.0,25719.0,cash_voucher,bank_counter,False,1568,55681.0,0,1,False,False,999.0,0,none
+T000488,S1414,A1414,CH87501,2026-01-22 10:50:00,1,BBA,exam,6753.0,6753.0,bank_transfer,web_portal,True,1378,20004.0,0,1,False,False,999.0,0,none
+T000489,S1453,A1453,CH43699,2026-02-04 18:27:00,1,BBA,library,3306.0,3306.0,bank_transfer,bank_counter,False,677,51825.0,0,1,False,False,999.0,0,none
+T000490,S1396,A1396,CH23275,2026-01-26 16:03:00,2,BBA,tuition,72711.0,72711.0,bank_transfer,web_portal,False,860,4423.0,0,1,False,False,999.0,0,none
+T000491,S0166,A0166,CH34487,2026-02-28 23:10:00,2,BS Agriculture,tuition,72420.0,72420.0,bank_transfer,mobile_app,False,1696,20860.0,0,1,False,False,999.0,0,none
+T000492,S0495,A0495,CH24124,2026-01-14 16:20:00,8,BBA,tuition,73321.0,73321.0,mobile_wallet,web_portal,True,417,49612.0,0,3,False,False,999.0,0,none
+T000493,S1254,A1254,CH12214,2026-03-12 13:20:00,2,BBA,exam,6977.0,6977.0,cash_voucher,web_portal,False,260,15909.0,0,1,False,False,999.0,0,none
+T000494,S0072,A0072,CH80704,2026-02-07 20:18:00,5,BS Computer Science,tuition,71635.0,71635.0,bank_transfer,web_portal,False,1103,33580.0,0,1,False,False,999.0,0,none
+T000495,S0008,A0008,CH22352,2026-02-14 13:44:00,7,DVM,hostel,24129.0,24129.0,debit_card,web_portal,False,1592,46670.0,0,3,False,False,999.0,0,none
+T000496,S0515,A0515,CH38861,2026-02-21 17:55:00,6,DVM,hostel,24086.0,24086.0,debit_card,mobile_app,False,1580,23966.0,1,1,False,False,999.0,0,none
+T000497,S1066,A1066,CH59033,2026-02-02 11:47:00,1,BS Agriculture,hostel,23842.0,23842.0,mobile_wallet,web_portal,False,1704,50705.0,1,1,False,False,999.0,0,none
+T000498,S1109,A1109,CH81111,2026-01-13 11:03:00,2,BS Food Science,tuition,72513.0,72513.0,debit_card,web_portal,False,856,17327.0,0,1,False,False,999.0,0,none
+T000499,S0148,A0148,CH49485,2026-01-25 13:25:00,3,MSc Agronomy,tuition,66581.0,66581.0,debit_card,web_portal,False,2043,30010.0,1,1,False,False,999.0,0,none
+T000500,S0852,A0852,CH28654,2026-01-20 23:44:00,5,DVM,transport,11480.0,11480.0,debit_card,web_portal,False,2045,38937.0,0,2,False,False,999.0,0,none
+T000501,S0704,A0704,CH93005,2026-03-24 18:18:00,6,DVM,tuition,81348.0,81348.0,mobile_wallet,web_portal,False,272,28137.0,1,1,False,False,999.0,0,none
+T000502,S0015,A0015,CH85425,2026-03-31 12:38:00,6,BBA,tuition,63351.0,63351.0,bank_transfer,web_portal,False,822,17581.0,0,1,False,False,999.0,0,none
+T000503,S0323,A0323,CH77348,2026-03-27 12:41:00,6,BS Computer Science,exam,6113.0,6113.0,debit_card,mobile_app,True,1841,41121.0,0,1,False,False,999.0,0,none
+T000504,S0970,A0970,CH89058,2026-03-19 17:19:00,1,MSc Agronomy,hostel,23471.0,23471.0,debit_card,web_portal,False,1440,16600.0,1,2,False,False,999.0,0,none
+T000505,S0650,A0650,CH30194,2026-03-25 08:15:00,4,BBA,tuition,65947.0,65947.0,debit_card,mobile_app,True,1967,231.96946499211043,2,3,False,False,999.0,0,none
+T000506,S1476,A1476,CH51377,2026-02-09 14:34:00,1,BBA,library,2976.0,2976.0,mobile_wallet,mobile_app,False,1323,3435.0,1,1,False,False,999.0,0,none
+T000507,S0223,A0223,CH36426,2026-01-13 20:44:00,1,BS Computer Science,tuition,62174.0,62174.0,bank_transfer,web_portal,False,1589,37536.0,0,1,False,False,999.0,0,none
+T000508,S0876,A9013,CH88679,2026-02-17 10:45:00,1,BBA,tuition,73607.0,73607.0,bank_transfer,web_portal,False,386,14.86652878655768,6,25,False,False,999.0,1,one_account_many
+T000509,S1058,A1058,CH14490,2026-01-21 19:52:00,4,DVM,hostel,22355.0,22355.0,debit_card,web_portal,False,1458,47059.0,0,1,False,False,999.0,0,none
+T000510,S1275,A1275,CH89614,2026-01-11 08:35:00,5,BS Agriculture,transport,11100.0,11100.0,debit_card,agent_shop,False,1219,42649.0,0,1,False,False,999.0,0,none
+T000511,S1378,A1378,CH93431,2026-01-24 17:01:00,7,BBA,tuition,62700.0,62700.0,mobile_wallet,agent_shop,False,782,2932.0,0,1,False,False,999.0,0,none
+T000512,S1066,A1066,CH31490,2026-01-25 10:25:00,4,DVM,exam,6098.0,6098.0,mobile_wallet,bank_counter,False,1163,12103.0,0,1,False,False,999.0,0,none
+T000513,S1167,A1167,CH65455,2026-02-21 14:34:00,4,BS Agriculture,transport,10762.0,10762.0,mobile_wallet,agent_shop,False,1796,37814.0,0,1,False,False,999.0,0,none
+T000514,S0798,A0798,CH18435,2026-02-08 09:58:00,2,DVM,exam,6951.0,6951.0,cash_voucher,web_portal,False,1854,19026.0,0,2,False,False,999.0,0,none
+T000515,S0832,A0832,CH16966,2026-03-21 08:58:00,6,BS Food Science,tuition,73675.0,73675.0,mobile_wallet,web_portal,False,2002,4395.0,1,1,False,False,999.0,0,none
+T000516,S1495,A1495,CH87662,2026-02-24 15:03:00,2,BS Computer Science,tuition,64910.0,64910.0,bank_transfer,mobile_app,False,1516,17149.0,0,1,False,False,999.0,0,none
+T000517,S0369,A0369,CH46959,2026-03-07 15:58:00,7,BS Food Science,transport,11829.0,11829.0,mobile_wallet,web_portal,False,428,5228.0,1,1,False,False,999.0,0,none
+T000518,S0903,A0903,CH65178,2026-03-03 20:47:00,5,BS Food Science,tuition,79141.0,79141.0,bank_transfer,bank_counter,False,1889,32921.0,0,1,False,False,999.0,0,none
+T000519,S1140,A1140,CH73811,2026-01-07 20:56:00,8,BS Agriculture,tuition,73940.0,73940.0,bank_transfer,web_portal,False,1163,19354.0,0,1,False,False,999.0,0,none
+T000520,S1066,A1066,CH95777,2026-02-16 19:03:00,3,BS Agriculture,transport,12263.0,12263.0,mobile_wallet,web_portal,False,1347,19371.0,0,1,False,False,999.0,0,none
+T000521,S1247,A1247,CH78922,2026-01-07 07:33:00,1,BBA,tuition,65007.0,65007.0,bank_transfer,web_portal,False,962,38712.0,0,1,False,False,999.0,0,none
+T000522,S1229,A1229,CH17424,2026-02-22 08:40:00,4,BS Agriculture,transport,11522.0,11522.0,cash_voucher,web_portal,False,2456,56874.0,0,1,False,False,999.0,0,none
+T000523,S0522,A0522,CH25667,2026-02-19 10:14:00,6,BS Computer Science,exam,6476.0,6476.0,bank_transfer,web_portal,False,1379,10652.0,0,1,False,False,999.0,0,none
+T000524,S0352,A0352,CH45410,2026-02-02 16:40:00,8,BS Agriculture,exam,6562.0,6562.0,bank_transfer,web_portal,False,594,48011.0,0,3,False,False,999.0,0,none
+T000525,S0697,A0697,CH45418,2026-02-17 13:07:00,3,MSc Agronomy,hostel,23574.0,23574.0,cash_voucher,bank_counter,False,1224,44404.0,0,1,False,False,999.0,0,none
+T000526,S0118,A0118,CH69411,2026-02-05 09:03:00,1,DVM,tuition,69329.0,69329.0,mobile_wallet,bank_counter,False,926,20221.0,0,2,False,False,999.0,0,none
+T000527,S1193,A1193,CH81534,2026-02-24 15:29:00,3,MSc Agronomy,tuition,72571.0,72571.0,cash_voucher,agent_shop,False,891,33409.0,0,1,False,False,999.0,0,none
+T000528,S0054,A0054,CH16157,2026-02-14 08:01:00,6,BS Food Science,transport,12226.0,12226.0,bank_transfer,web_portal,False,1050,38681.0,0,1,False,False,999.0,0,none
+T000529,S0716,A0716,CH84824,2026-01-05 08:42:00,3,BS Food Science,hostel,23847.0,23847.0,bank_transfer,web_portal,False,549,32901.0,0,1,False,False,999.0,0,none
+T000530,S0282,A0282,CH44991,2026-03-31 15:51:00,7,BS Computer Science,tuition,70273.0,70273.0,bank_transfer,web_portal,False,1128,17429.0,0,2,False,False,999.0,0,none
+T000531,S0383,A0383,CH46416,2026-01-24 04:57:00,7,BS Food Science,tuition,67042.0,67042.0,mobile_wallet,web_portal,False,1263,12685.0,0,2,False,False,999.0,0,none
+T000532,S1360,A1360,CH40731,2026-03-17 14:58:00,2,MSc Agronomy,hostel,23092.0,23092.0,mobile_wallet,web_portal,False,2498,59165.0,0,1,False,False,999.0,0,none
+T000533,S0344,A0344,CH14532,2026-03-26 14:12:00,6,BS Agriculture,library,2881.0,2881.0,mobile_wallet,mobile_app,False,484,19092.0,1,2,False,False,999.0,0,none
+T000534,S1317,A1317,CH79265,2026-02-24 15:47:00,1,DVM,tuition,69318.0,69318.0,bank_transfer,mobile_app,False,1474,42481.0,0,1,False,False,999.0,0,none
+T000535,S1477,A1477,CH38479,2026-01-19 16:13:00,6,DVM,tuition,66705.0,66705.0,debit_card,web_portal,False,2479,21972.0,0,2,False,False,999.0,0,none
+T000536,S1354,A1354,CH96540,2026-01-25 20:28:00,4,BS Food Science,transport,11020.0,11020.0,bank_transfer,web_portal,False,2460,31126.0,1,1,False,False,999.0,0,none
+T000537,S0920,A0920,CH11832,2026-02-11 13:51:00,3,BS Computer Science,hostel,23052.0,23052.0,mobile_wallet,mobile_app,False,1686,6207.0,0,1,False,False,999.0,0,none
+T000538,S0581,A0581,CH89472,2026-02-09 16:59:00,8,BS Food Science,library,3192.0,3192.0,bank_transfer,mobile_app,False,127,17238.0,0,1,False,False,999.0,0,none
+T000539,S0271,A0271,CH77912,2026-03-24 17:31:00,3,BBA,hostel,24651.0,24651.0,mobile_wallet,web_portal,False,1043,1163.0,0,3,False,False,999.0,0,none
+T000540,S1363,A1363,CH83824,2026-01-26 12:03:00,6,BBA,tuition,69655.0,69655.0,mobile_wallet,bank_counter,False,232,11854.0,0,1,False,False,999.0,0,none
+T000541,S0297,A0297,CH66425,2026-01-13 09:59:00,1,DVM,hostel,22492.0,22492.0,bank_transfer,mobile_app,False,1212,26157.0,0,1,False,False,999.0,0,none
+T000542,S1248,A1248,CH82191,2026-03-20 19:19:00,2,MSc Agronomy,hostel,25894.0,25894.0,debit_card,web_portal,True,223,13034.0,0,1,False,False,999.0,0,none
+T000543,S0699,A0699,CH45609,2026-01-14 14:34:00,5,BBA,tuition,64691.0,64691.0,mobile_wallet,web_portal,False,499,25125.0,0,1,False,False,999.0,0,none
+T000544,S0405,A0405,CH49264,2026-01-16 12:13:00,3,BS Computer Science,hostel,23995.0,23995.0,debit_card,bank_counter,False,1344,42710.0,0,1,False,False,999.0,0,none
+T000545,S0710,A0710,CH39456,2026-03-26 19:52:00,1,DVM,library,2745.0,2745.0,mobile_wallet,bank_counter,False,1591,54794.0,0,1,False,False,999.0,0,none
+T000546,S1285,A1285,CH23108,2026-02-11 16:26:00,7,DVM,transport,12935.0,12935.0,bank_transfer,web_portal,False,1086,40487.0,0,1,False,False,999.0,0,none
+T000547,S1421,A1421,CH78787,2026-03-13 15:38:00,8,DVM,tuition,75892.0,75892.0,bank_transfer,web_portal,False,65,23714.0,0,1,False,False,999.0,0,none
+T000548,S1281,A1281,CH35730,2026-03-19 03:11:00,4,DVM,tuition,67924.0,67924.0,bank_transfer,web_portal,False,1959,9141.0,0,1,False,False,999.0,0,none
+T000549,S0185,A0185,CH64810,2026-02-13 06:56:00,5,MSc Agronomy,tuition,69845.0,69845.0,bank_transfer,agent_shop,False,546,43365.0,0,1,False,False,999.0,0,none
+T000550,S0041,A0041,CH63853,2026-01-28 14:23:00,1,MSc Agronomy,library,2840.0,2840.0,cash_voucher,mobile_app,False,1344,45433.0,1,1,False,False,999.0,0,none
+T000551,S0654,A0654,CH82690,2026-02-23 11:19:00,3,BBA,tuition,72228.0,72228.0,bank_transfer,bank_counter,False,30,9183.0,0,1,False,False,999.0,0,none
+T000552,S1285,A1285,CH11854,2026-01-01 20:04:00,8,DVM,tuition,62033.0,62033.0,mobile_wallet,mobile_app,False,1778,52982.0,0,1,False,False,999.0,0,none
+T000553,S1094,A1094,CH78714,2026-02-03 13:39:00,4,MSc Agronomy,hostel,23394.0,23394.0,mobile_wallet,web_portal,False,1091,10619.0,0,1,False,False,999.0,0,none
+T000554,S1026,A1026,CH85717,2026-02-19 13:02:00,2,BBA,tuition,74872.0,74872.0,bank_transfer,web_portal,False,1968,28079.0,0,1,False,False,999.0,0,none
+T000555,S0483,A0483,CH10118,2026-01-28 17:29:00,1,BBA,tuition,66745.0,66745.0,mobile_wallet,bank_counter,False,334,50431.0,0,1,False,False,999.0,0,none
+T000556,S1411,A1411,CH30734,2026-01-15 10:50:00,6,BS Agriculture,hostel,26361.0,26361.0,mobile_wallet,mobile_app,False,359,33685.0,0,1,False,False,999.0,0,none
+T000557,S0214,A0214,CH83669,2026-01-05 18:18:00,5,BS Agriculture,transport,13008.0,13008.0,bank_transfer,bank_counter,False,282,27155.0,1,1,False,False,999.0,0,none
+T000558,S1459,A1459,CH96138,2026-02-28 10:45:00,5,BS Computer Science,tuition,71986.0,71986.0,cash_voucher,web_portal,True,1206,25569.0,2,1,False,False,999.0,0,none
+T000559,S1100,A1100,CH43970,2026-02-05 18:17:00,1,BBA,tuition,71183.0,71183.0,cash_voucher,web_portal,False,1412,20814.0,0,1,False,False,999.0,0,none
+T000560,S0507,A0507,CH88411,2026-02-01 10:50:00,7,DVM,tuition,70871.0,70871.0,bank_transfer,web_portal,False,2493,30028.0,0,1,False,False,999.0,0,none
+T000561,S0130,A0130,CH22685,2026-02-15 13:12:00,2,MSc Agronomy,hostel,19400.0,19400.0,bank_transfer,mobile_app,False,2379,59416.0,0,1,False,False,999.0,0,none
+T000562,S0537,A0537,CH45875,2026-01-15 10:51:00,5,BS Agriculture,tuition,71207.0,71207.0,cash_voucher,agent_shop,False,1392,19447.0,0,1,False,False,999.0,0,none
+T000563,S1124,A1124,CH75474,2026-02-18 09:44:00,5,BS Computer Science,transport,11976.0,11976.0,debit_card,web_portal,False,1275,9948.0,0,1,False,False,999.0,0,none
+T000564,S1335,A1335,CH24073,2026-01-21 10:51:00,1,BS Food Science,library,2810.0,2810.0,mobile_wallet,bank_counter,False,1565,56017.0,0,1,False,False,999.0,0,none
+T000565,S0641,A0641,CH99774,2026-01-28 09:56:00,1,BS Food Science,library,3229.0,3229.0,cash_voucher,mobile_app,False,364,24707.0,0,1,False,False,999.0,0,none
+T000566,S0934,A0934,CH37267,2026-01-28 14:58:00,4,MSc Agronomy,tuition,64718.0,64718.0,cash_voucher,web_portal,False,971,51991.0,0,1,False,False,999.0,0,none
+T000567,S0436,A0436,CH95292,2026-03-22 08:14:00,6,BS Computer Science,tuition,62123.0,62123.0,bank_transfer,mobile_app,False,130,51229.0,0,1,False,False,999.0,0,none
+T000568,S0514,A0514,CH59007,2026-02-28 11:48:00,3,BS Food Science,transport,12847.0,12847.0,mobile_wallet,web_portal,False,921,37177.0,0,1,False,False,999.0,0,none
+T000569,S0059,A0059,CH53134,2026-03-16 12:03:00,2,BS Food Science,tuition,54871.0,54871.0,bank_transfer,web_portal,False,663,17996.0,0,1,False,False,999.0,0,none
+T000570,S0756,A0756,CH85779,2026-01-02 20:34:00,8,BBA,exam,6451.0,6451.0,mobile_wallet,web_portal,True,334,18612.0,0,2,False,False,999.0,0,none
+T000571,S0604,A0604,CH28247,2026-02-09 19:41:00,6,BS Computer Science,tuition,64629.0,64629.0,bank_transfer,mobile_app,False,1793,21824.0,1,1,False,False,999.0,0,none
+T000572,S1193,A1193,CH27638,2026-03-31 20:43:00,8,DVM,tuition,72174.0,72174.0,bank_transfer,web_portal,False,1655,58459.0,0,1,False,False,999.0,0,none
+T000573,S1070,A1070,CH67473,2026-01-11 05:55:00,6,BBA,hostel,21251.0,21251.0,bank_transfer,mobile_app,False,2242,42925.0,0,1,False,False,999.0,0,none
+T000574,S1440,A1440,CH83142,2026-02-23 18:41:00,8,BS Food Science,tuition,65941.0,65941.0,debit_card,web_portal,False,2065,58712.0,0,1,False,False,999.0,0,none
+T000575,S1092,A1092,CH21867,2026-03-06 17:58:00,3,BBA,tuition,62017.0,62017.0,debit_card,bank_counter,False,1991,53073.0,1,1,False,False,999.0,0,none
+T000576,S0617,A0617,CH74119,2026-02-23 17:06:00,3,BBA,exam,6603.0,6603.0,debit_card,bank_counter,False,1600,2077.0,2,1,False,False,999.0,0,none
+T000577,S1329,A1329,CH42752,2026-01-17 07:24:00,2,BS Food Science,exam,6232.0,6232.0,bank_transfer,web_portal,True,2298,10977.0,0,1,False,False,999.0,0,none
+T000578,S0642,A0642,CH45129,2026-01-21 10:50:00,6,BS Computer Science,tuition,61286.0,61286.0,bank_transfer,mobile_app,False,1780,42228.0,0,1,False,False,999.0,0,none
+T000579,S0291,A0291,CH71090,2026-03-03 18:45:00,1,DVM,exam,7188.0,7188.0,mobile_wallet,web_portal,False,2103,43658.0,0,1,False,False,999.0,0,none
+T000580,S0897,A0897,CH11453,2026-01-19 09:33:00,4,BBA,exam,7391.0,7391.0,debit_card,web_portal,False,61,18212.0,0,1,False,False,999.0,0,none
+T000581,S0678,A0678,CH61962,2026-01-02 14:31:00,7,DVM,hostel,23045.0,23045.0,mobile_wallet,mobile_app,False,1603,14499.0,0,1,False,False,999.0,0,none
+T000582,S0325,A0325,CH57648,2026-01-09 13:42:00,8,DVM,tuition,63617.0,63617.0,debit_card,web_portal,False,442,26489.0,0,1,False,False,999.0,0,none
+T000583,S1400,A1400,CH16636,2026-03-14 06:47:00,7,BS Computer Science,tuition,62828.0,62828.0,bank_transfer,mobile_app,False,618,38229.0,1,1,False,False,999.0,0,none
+T000584,S0870,A0870,CH17566,2026-03-07 11:20:00,4,BBA,exam,6243.0,6243.0,debit_card,web_portal,False,2385,24044.0,0,1,False,False,999.0,0,none
+T000585,S0926,A0926,CH69829,2026-02-16 11:47:00,8,BS Food Science,hostel,24129.0,24129.0,bank_transfer,web_portal,False,2240,272.68056510261516,5,4,False,False,999.0,0,none
+T000586,S0775,A0775,CH42033,2026-03-01 17:51:00,2,BS Computer Science,hostel,24431.0,24431.0,debit_card,web_portal,False,35,874.0,0,1,False,False,999.0,0,none
+T000587,S0549,A0549,CH36086,2026-01-19 00:32:00,2,BS Food Science,tuition,55419.0,55419.0,mobile_wallet,web_portal,True,2484,58821.0,10,15,False,False,999.0,1,night_bulk
+T000588,S0465,A0465,CH58194,2026-02-22 19:15:00,4,MSc Agronomy,exam,6033.0,6033.0,bank_transfer,bank_counter,False,2485,41333.0,0,1,False,False,999.0,0,none
+T000589,S0623,A0623,CH37288,2026-01-10 15:25:00,6,MSc Agronomy,exam,6463.0,6463.0,bank_transfer,agent_shop,False,1332,33628.0,1,1,False,False,999.0,0,none
+T000590,S0364,A0364,CH68694,2026-02-21 16:02:00,5,DVM,tuition,78456.0,78456.0,mobile_wallet,mobile_app,False,1585,33304.0,0,1,False,False,999.0,0,none
+T000591,S1272,A1272,CH93295,2026-03-31 20:43:00,7,BS Agriculture,library,2849.0,2849.0,bank_transfer,web_portal,False,1682,51461.0,0,1,False,False,999.0,0,none
+T000592,S0248,A0248,CH62670,2026-02-05 12:52:00,7,BS Food Science,tuition,76208.0,76208.0,debit_card,web_portal,False,1554,17226.0,0,1,False,False,999.0,0,none
+T000593,S0896,A0896,CH63491,2026-03-05 20:31:00,2,DVM,tuition,69017.0,69017.0,mobile_wallet,web_portal,True,2206,97.07184220190538,5,6,False,False,999.0,0,none
+T000594,S0964,A0964,CH56446,2026-03-08 08:53:00,2,BBA,library,3071.0,3071.0,bank_transfer,bank_counter,False,226,43468.0,0,1,False,False,999.0,0,none
+T000595,S0896,A0896,CH91476,2026-02-14 14:46:00,1,BS Food Science,library,3141.0,3141.0,bank_transfer,web_portal,False,556,903.0,0,1,False,False,999.0,0,none
+T000596,S0901,A0901,CH10658,2026-02-28 09:49:00,3,BS Computer Science,tuition,53252.0,53252.0,debit_card,web_portal,False,2394,15198.0,0,1,False,False,999.0,0,none
+T000597,S1408,A1408,CH29390,2026-03-21 15:28:00,5,DVM,exam,5827.0,5827.0,bank_transfer,web_portal,False,317,16681.0,0,1,False,False,999.0,0,none
+T000598,S0773,A0773,CH28575,2026-02-10 08:38:00,7,BS Food Science,tuition,71025.0,71025.0,bank_transfer,mobile_app,False,817,38404.0,0,2,False,False,999.0,0,none
+T000599,S0500,A0500,CH37275,2026-02-19 10:58:00,4,BS Computer Science,exam,5509.0,5509.0,bank_transfer,web_portal,False,1525,42213.0,0,1,False,False,999.0,0,none
+T000600,S1138,A1138,CH50893,2026-01-21 18:26:00,5,MSc Agronomy,transport,13212.0,13212.0,mobile_wallet,web_portal,False,643,1997.0,0,1,False,False,999.0,0,none
+T000601,S1160,A1160,CH72386,2026-02-22 11:45:00,5,BS Food Science,exam,6202.0,6202.0,bank_transfer,web_portal,False,372,39861.0,0,1,False,True,4.668356106996474,1,instant_refund
+T000602,S0918,A0918,CH53573,2026-03-10 17:58:00,1,BS Computer Science,library,2902.0,2902.0,debit_card,web_portal,False,1130,12910.0,0,1,False,False,999.0,0,none
+T000603,S1237,A1237,CH45879,2026-01-23 20:39:00,3,BS Food Science,tuition,69311.0,69311.0,bank_transfer,mobile_app,False,1334,31130.0,0,1,False,False,999.0,0,none
+T000604,S0984,A0984,CH41399,2026-03-09 09:54:00,8,BS Agriculture,tuition,67921.0,67921.0,cash_voucher,web_portal,False,2381,59993.0,0,1,False,False,999.0,0,none
+T000605,S1264,A1264,CH85104,2026-01-16 09:39:00,2,BBA,hostel,25878.0,25878.0,bank_transfer,web_portal,False,2008,10127.0,0,1,False,False,999.0,0,none
+T000606,S0922,A0922,CH62780,2026-02-05 13:05:00,8,BS Food Science,tuition,69230.0,69230.0,bank_transfer,bank_counter,False,2316,15514.0,0,1,False,False,999.0,0,none
+T000607,S0677,A0677,CH42083,2026-03-31 17:30:00,3,BBA,tuition,59650.0,59650.0,debit_card,bank_counter,False,2431,2616.0,0,1,False,False,999.0,0,none
+T000608,S1408,A1408,CH26860,2026-03-27 20:10:00,3,BS Food Science,tuition,58057.0,58057.0,debit_card,web_portal,True,708,38188.0,0,2,False,True,445.305488510524,0,none
+T000609,S0549,A0549,CH52600,2026-01-30 08:20:00,8,BS Computer Science,tuition,64498.0,64498.0,cash_voucher,web_portal,False,812,41142.0,0,1,False,False,999.0,0,none
+T000610,S0529,A0529,CH35129,2026-01-25 09:36:00,7,BS Agriculture,exam,6815.0,6815.0,cash_voucher,web_portal,False,1524,30661.0,0,1,False,False,999.0,0,none
+T000611,S0056,A0056,CH18792,2026-02-19 09:20:00,8,MSc Agronomy,transport,12224.0,12224.0,bank_transfer,web_portal,False,44,57357.0,0,1,False,False,999.0,0,none
+T000612,S0411,A0411,CH87889,2026-03-04 20:11:00,3,BS Computer Science,tuition,74850.0,74850.0,cash_voucher,mobile_app,False,1502,40093.0,0,1,False,False,999.0,0,none
+T000613,S0374,A0374,CH23726,2026-01-29 13:00:00,5,BS Computer Science,tuition,60259.0,60259.0,mobile_wallet,web_portal,False,580,26455.0,0,1,False,False,999.0,0,none
+T000614,S0268,A0268,CH31476,2026-02-17 10:47:00,6,DVM,hostel,27143.0,27143.0,bank_transfer,web_portal,False,967,33589.0,0,1,False,False,999.0,0,none
+T000615,S0901,A0901,CH78461,2026-02-26 09:26:00,2,MSc Agronomy,tuition,69173.0,69173.0,mobile_wallet,web_portal,False,1005,12314.0,0,1,False,False,999.0,0,none
+T000616,S0495,A0495,CH65143,2026-02-02 13:07:00,1,BBA,tuition,74186.0,74186.0,cash_voucher,web_portal,False,1376,26033.0,1,1,False,False,999.0,0,none
+T000617,S0262,A0262,CH61652,2026-02-20 17:51:00,1,BS Computer Science,tuition,63600.0,63600.0,mobile_wallet,web_portal,False,1531,17297.0,1,1,False,False,999.0,0,none
+T000618,S1347,A1347,CH22505,2026-01-04 17:59:00,2,BS Agriculture,hostel,25708.0,25708.0,bank_transfer,web_portal,False,462,38909.0,0,3,False,False,999.0,0,none
+T000619,S0214,A0214,CH44363,2026-03-22 15:09:00,4,BS Agriculture,exam,7821.0,7821.0,debit_card,mobile_app,True,1152,13772.0,0,1,False,False,999.0,0,none
+T000620,S1418,A1418,CH90609,2026-03-04 11:19:00,1,BS Food Science,tuition,72960.0,72960.0,bank_transfer,web_portal,False,1326,6207.0,0,1,False,False,999.0,0,none
+T000621,S0980,A0980,CH40641,2026-03-17 13:50:00,1,DVM,tuition,64799.0,64799.0,debit_card,mobile_app,False,1031,2313.0,2,1,False,False,999.0,0,none
+T000622,S1036,A1036,CH31462,2026-01-18 18:06:00,3,BS Agriculture,tuition,73705.0,73705.0,debit_card,web_portal,False,1043,49553.0,0,1,False,False,999.0,0,none
+T000623,S1158,A1158,CH59989,2026-01-27 10:13:00,8,MSc Agronomy,tuition,66213.0,66213.0,debit_card,web_portal,False,2492,46388.0,0,1,False,False,999.0,0,none
+T000624,S0862,A0862,CH24582,2026-01-14 08:07:00,7,BBA,tuition,57369.0,57369.0,debit_card,agent_shop,False,1946,39390.0,0,1,False,False,999.0,0,none
+T000625,S0394,A0394,CH34807,2026-03-21 18:45:00,8,MSc Agronomy,tuition,72397.0,72397.0,bank_transfer,web_portal,False,1801,24269.0,0,1,False,False,999.0,0,none
+T000626,S0234,A0234,CH59178,2026-02-23 13:16:00,4,BS Food Science,exam,7270.0,7270.0,mobile_wallet,mobile_app,False,563,16588.0,0,1,False,False,999.0,0,none
+T000627,S0772,A0772,CH36706,2026-03-05 19:39:00,8,BS Agriculture,exam,6354.0,6354.0,bank_transfer,mobile_app,False,2381,28155.0,0,1,False,False,999.0,0,none
+T000628,S1331,A1331,CH24746,2026-01-07 18:52:00,3,BBA,library,3126.0,3126.0,bank_transfer,web_portal,False,915,23577.0,0,3,False,False,999.0,0,none
+T000629,S0186,A0186,CH79446,2026-02-28 20:01:00,8,BS Computer Science,exam,5586.0,5586.0,bank_transfer,agent_shop,False,905,10638.0,0,1,False,False,999.0,0,none
+T000630,S0458,A0458,CH25752,2026-02-15 14:33:00,2,BS Computer Science,library,3480.0,3480.0,bank_transfer,web_portal,False,2260,53535.0,0,1,False,False,999.0,0,none
+T000631,S1191,A1191,CH64408,2026-01-01 16:54:00,4,BS Food Science,transport,11024.0,11024.0,debit_card,mobile_app,False,1239,46732.0,1,1,False,False,999.0,0,none
+T000632,S0964,A0964,CH90260,2026-03-07 10:08:00,3,MSc Agronomy,tuition,78085.0,78085.0,bank_transfer,mobile_app,False,1390,44742.0,0,1,False,False,999.0,0,none
+T000633,S0834,A0834,CH17203,2026-03-12 14:14:00,4,MSc Agronomy,hostel,20941.0,20941.0,bank_transfer,agent_shop,False,1159,42186.0,0,1,False,False,999.0,0,none
+T000634,S0991,A0991,CH70417,2026-03-21 12:51:00,5,BS Food Science,hostel,25270.0,25270.0,debit_card,bank_counter,False,1907,4804.0,1,1,False,False,999.0,0,none
+T000635,S0975,A0975,CH41918,2026-03-19 12:25:00,2,BS Computer Science,hostel,21431.0,21431.0,bank_transfer,web_portal,False,1992,7538.0,0,1,False,False,999.0,0,none
+T000636,S0471,A0471,CH41131,2026-01-03 18:20:00,3,DVM,transport,12278.0,12278.0,bank_transfer,mobile_app,False,2103,22116.0,0,1,False,False,999.0,0,none
+T000637,S0036,A0036,CH14095,2026-03-04 16:15:00,2,BBA,tuition,78031.0,78031.0,bank_transfer,agent_shop,True,1647,37050.0,1,1,False,False,999.0,0,none
+T000638,S0434,A0434,CH64553,2026-02-15 16:45:00,6,BS Computer Science,tuition,64950.0,64950.0,debit_card,web_portal,False,237,51801.0,0,1,False,False,999.0,0,none
+T000639,S1347,A1347,CH28740,2026-02-15 13:59:00,6,BS Computer Science,tuition,63064.0,63064.0,mobile_wallet,web_portal,False,272,27177.0,0,1,False,False,999.0,0,none
+T000640,S1395,A1395,CH60033,2026-03-02 19:43:00,7,DVM,hostel,24412.0,24412.0,debit_card,web_portal,False,943,39633.0,0,1,False,False,999.0,0,none
+T000641,S0337,A0337,CH62909,2026-02-20 08:57:00,6,BS Food Science,tuition,60307.0,60307.0,bank_transfer,web_portal,True,108,30256.0,0,1,False,False,999.0,0,none
+T000642,S0199,A0199,CH81328,2026-02-14 17:45:00,4,BS Food Science,tuition,73944.0,73944.0,mobile_wallet,web_portal,False,2337,6128.0,0,1,False,False,999.0,0,none
+T000643,S0115,A0115,CH36071,2026-01-11 16:43:00,3,MSc Agronomy,exam,6655.0,6655.0,cash_voucher,web_portal,False,1111,1628.0,0,1,False,False,999.0,0,none
+T000644,S0267,A0267,CH29358,2026-02-03 16:24:00,5,DVM,tuition,66222.0,66222.0,bank_transfer,mobile_app,False,108,15277.0,1,1,False,False,999.0,0,none
+T000645,S0361,A0361,CH81616,2026-02-19 00:42:00,4,BS Computer Science,tuition,66833.0,66833.0,bank_transfer,web_portal,False,1945,25329.0,0,1,False,False,999.0,0,none
+T000646,S0860,A0860,CH84979,2026-03-01 14:18:00,4,DVM,tuition,66703.0,66703.0,bank_transfer,web_portal,False,1010,40011.0,2,1,False,False,999.0,0,none
+T000647,S0004,A0004,CH58936,2026-03-20 10:12:00,4,BS Computer Science,tuition,79916.0,79916.0,bank_transfer,mobile_app,False,1886,58674.0,0,1,False,False,999.0,0,none
+T000648,S1058,A1058,CH12038,2026-02-23 12:59:00,8,BS Agriculture,tuition,57226.0,57226.0,mobile_wallet,mobile_app,False,357,18600.0,0,1,False,False,999.0,0,none
+T000649,S1403,A1403,CH52184,2026-03-07 17:15:00,4,BS Agriculture,transport,11301.0,11301.0,mobile_wallet,web_portal,False,537,32509.0,0,1,False,False,999.0,0,none
+T000650,S0563,A0563,CH66698,2026-01-19 20:45:00,5,BBA,transport,11501.0,11501.0,mobile_wallet,web_portal,False,1096,38403.0,0,1,False,False,999.0,0,none
+T000651,S1033,A1033,CH26497,2026-01-30 15:35:00,1,MSc Agronomy,tuition,66346.0,66346.0,debit_card,web_portal,False,2169,22218.0,0,1,False,False,999.0,0,none
+T000652,S0163,A0163,CH37522,2026-03-11 18:22:00,7,BS Computer Science,hostel,22085.0,22085.0,bank_transfer,bank_counter,False,1899,29362.0,0,1,False,False,999.0,0,none
+T000653,S1499,A1499,CH39468,2026-01-12 11:39:00,3,MSc Agronomy,tuition,63012.0,63012.0,bank_transfer,mobile_app,False,2405,43222.0,0,2,False,False,999.0,0,none
+T000654,S0006,A0006,CH29496,2026-03-18 14:40:00,3,BS Computer Science,hostel,25189.0,25189.0,mobile_wallet,mobile_app,False,1190,41668.0,0,2,False,False,999.0,0,none
+T000655,S0395,A0395,CH67899,2026-03-17 08:50:00,6,MSc Agronomy,tuition,77554.0,77554.0,debit_card,web_portal,False,2035,41282.0,0,1,False,False,999.0,0,none
+T000656,S1310,A1310,CH52443,2026-01-15 10:35:00,8,BS Computer Science,library,3253.0,3253.0,debit_card,web_portal,False,314,57231.0,0,1,False,False,999.0,0,none
+T000657,S0588,A0588,CH21904,2026-03-05 11:59:00,3,BS Computer Science,tuition,65009.0,65009.0,debit_card,web_portal,False,1471,26051.0,0,1,False,False,999.0,0,none
+T000658,S0193,A0193,CH92183,2026-02-12 11:28:00,5,BS Agriculture,exam,7762.0,7762.0,bank_transfer,mobile_app,False,1027,44163.0,0,1,False,False,999.0,0,none
+T000659,S1239,A1239,CH75653,2026-01-01 14:15:00,4,BS Agriculture,transport,11702.0,11702.0,mobile_wallet,bank_counter,False,1175,32933.0,0,1,False,False,999.0,0,none
+T000660,S0415,A0415,CH10329,2026-01-08 15:58:00,8,DVM,tuition,71469.0,71469.0,bank_transfer,web_portal,False,1687,37247.0,0,1,False,False,999.0,0,none
+T000661,S1425,A1425,CH76159,2026-02-04 16:05:00,4,BS Agriculture,hostel,25691.0,25691.0,debit_card,web_portal,False,2051,21580.0,0,1,False,False,999.0,0,none
+T000662,S1222,A1222,CH48785,2026-02-18 12:34:00,1,BS Food Science,transport,11794.0,11794.0,bank_transfer,bank_counter,False,2089,29732.0,0,1,False,False,999.0,0,none
+T000663,S0912,A0912,CH21289,2026-01-30 13:21:00,1,MSc Agronomy,transport,11535.0,11535.0,debit_card,web_portal,False,545,34321.0,0,3,False,False,999.0,0,none
+T000664,S1193,A1193,CH42584,2026-02-22 08:25:00,6,BS Agriculture,tuition,56802.0,56802.0,mobile_wallet,mobile_app,False,1485,18838.0,0,1,False,False,999.0,0,none
+T000665,S0146,A0146,CH54086,2026-01-14 01:28:00,2,BS Computer Science,exam,6725.0,6725.0,debit_card,web_portal,True,1135,56821.0,0,3,False,False,999.0,0,none
+T000666,S1499,A1499,CH23803,2026-02-18 09:58:00,7,BS Food Science,tuition,59854.0,59854.0,bank_transfer,web_portal,False,473,54572.0,0,1,False,False,999.0,0,none
+T000667,S0479,A0479,CH42888,2026-03-25 20:09:00,3,BS Computer Science,hostel,20843.0,20843.0,bank_transfer,web_portal,False,2036,35834.0,1,2,False,False,999.0,0,none
+T000668,S1179,A1179,CH95248,2026-03-20 11:26:00,8,MSc Agronomy,transport,10173.0,10173.0,mobile_wallet,web_portal,False,326,45378.0,0,1,False,False,999.0,0,none
+T000669,S0036,A0036,CH89144,2026-03-08 20:23:00,3,MSc Agronomy,tuition,62108.0,62108.0,mobile_wallet,mobile_app,False,1553,28453.0,0,1,False,False,999.0,0,none
+T000670,S0304,A0304,CH65897,2026-01-01 02:48:00,4,BS Computer Science,tuition,75776.0,75776.0,bank_transfer,web_portal,False,2459,14868.0,0,1,False,False,999.0,0,none
+T000671,S0978,A0978,CH23889,2026-02-09 12:28:00,6,MSc Agronomy,hostel,23182.0,23182.0,bank_transfer,web_portal,False,110,42685.0,0,1,False,False,999.0,0,none
+T000672,S0763,A0763,CH29677,2026-03-20 18:09:00,5,BBA,tuition,63814.0,63814.0,cash_voucher,bank_counter,False,921,33960.0,1,1,False,False,999.0,0,none
+T000673,S0249,A0249,CH52930,2026-02-20 20:18:00,6,BS Agriculture,tuition,68260.0,68260.0,bank_transfer,mobile_app,False,2141,59149.0,0,1,False,False,999.0,0,none
+T000674,S0703,A0703,CH85845,2026-01-09 09:10:00,1,BS Food Science,library,3080.0,3080.0,bank_transfer,bank_counter,False,418,23387.0,0,1,False,False,999.0,0,none
+T000675,S0391,A0391,CH10859,2026-01-30 18:18:00,8,BS Food Science,hostel,24643.0,24643.0,bank_transfer,web_portal,False,1876,55998.0,0,3,False,False,999.0,0,none
+T000676,S0167,A0167,CH57930,2026-03-31 13:09:00,6,MSc Agronomy,transport,12854.0,3856.0,cash_voucher,web_portal,False,1553,29855.0,1,2,False,False,999.0,1,amount_mismatch
+T000677,S1102,A1102,CH76537,2026-01-05 11:42:00,3,BS Computer Science,exam,5700.0,5700.0,bank_transfer,web_portal,False,2085,36976.0,2,1,False,False,999.0,0,none
+T000678,S0011,A0011,CH12314,2026-02-27 18:04:00,1,BS Food Science,tuition,65461.0,65461.0,mobile_wallet,mobile_app,False,1874,59453.0,1,1,False,False,999.0,0,none
+T000679,S0543,A0543,CH23241,2026-03-31 02:33:00,8,DVM,exam,6431.0,6431.0,debit_card,web_portal,False,2197,13925.0,0,1,True,False,999.0,0,none
+T000680,S1459,A1459,CH36459,2026-03-24 15:32:00,2,DVM,transport,11856.0,11856.0,mobile_wallet,web_portal,False,2241,17399.0,0,1,False,False,999.0,0,none
+T000681,S0452,A0452,CH43132,2026-01-27 13:35:00,4,BS Computer Science,exam,7088.0,7088.0,mobile_wallet,web_portal,False,1842,2457.0,2,1,False,False,999.0,0,none
+T000682,S0398,A0398,CH23759,2026-01-16 19:56:00,1,BS Computer Science,transport,12900.0,12900.0,debit_card,mobile_app,False,295,36688.0,1,1,False,False,999.0,0,none
+T000683,S0236,A0236,CH46555,2026-01-10 13:34:00,2,MSc Agronomy,tuition,67814.0,67814.0,bank_transfer,bank_counter,False,637,24095.0,0,1,False,False,999.0,0,none
+T000684,S0995,A0995,CH97218,2026-03-09 10:36:00,7,DVM,tuition,55922.0,55922.0,bank_transfer,mobile_app,False,952,56969.0,1,1,False,False,999.0,0,none
+T000685,S0984,A0984,CH48382,2026-02-10 14:17:00,6,BBA,tuition,71880.0,71880.0,bank_transfer,mobile_app,False,1089,39607.0,1,1,False,False,999.0,0,none
+T000686,S1273,A1273,CH57991,2026-03-06 03:50:00,7,BS Agriculture,exam,6549.0,6549.0,bank_transfer,bank_counter,False,2349,29468.0,0,1,False,False,999.0,0,none
+T000687,S0682,A0682,CH26433,2026-01-14 17:26:00,2,BS Agriculture,tuition,64814.0,64814.0,mobile_wallet,mobile_app,False,1058,41631.0,0,1,False,False,999.0,0,none
+T000688,S0453,A0453,CH73271,2026-02-02 13:15:00,2,BS Food Science,transport,12220.0,12220.0,debit_card,web_portal,False,558,49649.0,1,1,False,False,999.0,0,none
+T000689,S0896,A0896,CH70093,2026-03-10 13:07:00,1,MSc Agronomy,library,3057.0,3057.0,bank_transfer,agent_shop,False,459,5538.0,0,1,False,False,999.0,0,none
+T000690,S0696,A0696,CH99785,2026-01-03 19:07:00,4,MSc Agronomy,transport,11504.0,11504.0,debit_card,web_portal,False,495,13331.0,1,1,False,False,999.0,0,none
+T000691,S0213,A0213,CH84231,2026-03-03 09:47:00,6,BS Food Science,tuition,70552.0,70552.0,bank_transfer,bank_counter,False,2100,36474.0,0,1,False,False,999.0,0,none
+T000692,S0617,A0617,CH76708,2026-03-28 09:03:00,4,MSc Agronomy,transport,12728.0,12728.0,debit_card,mobile_app,False,202,56895.0,0,1,False,False,999.0,0,none
+T000693,S1323,A1323,CH17565,2026-03-20 12:47:00,2,BS Agriculture,hostel,23039.0,23039.0,debit_card,web_portal,False,1376,979.0816509011846,1,1,True,False,999.0,1,duplicate_challan
+T000694,S0924,A0924,CH18907,2026-01-09 08:21:00,7,DVM,hostel,24417.0,24417.0,bank_transfer,mobile_app,False,824,47206.0,0,1,False,False,999.0,0,none
+T000695,S0361,A0361,CH47811,2026-03-06 09:26:00,8,MSc Agronomy,tuition,72052.0,72052.0,debit_card,web_portal,False,1150,34069.0,0,1,False,False,999.0,0,none
+T000696,S0957,A0957,CH10681,2026-01-21 11:03:00,2,BS Food Science,tuition,66434.0,66434.0,debit_card,web_portal,False,1692,11771.0,0,1,False,False,999.0,0,none
+T000697,S0429,A0429,CH56348,2026-03-28 14:20:00,5,MSc Agronomy,hostel,22682.0,22682.0,cash_voucher,web_portal,False,258,47036.0,1,1,False,False,999.0,0,none
+T000698,S1465,A1465,CH54407,2026-03-18 15:00:00,5,DVM,tuition,72509.0,72509.0,debit_card,web_portal,False,100,24213.0,0,1,False,False,999.0,0,none
+T000699,S0845,A0845,CH80589,2026-02-15 06:39:00,6,MSc Agronomy,hostel,27398.0,27398.0,bank_transfer,agent_shop,False,432,44251.0,0,1,False,False,999.0,0,none
+T000700,S0438,A0438,CH62420,2026-03-13 15:20:00,6,BS Food Science,hostel,26819.0,26819.0,bank_transfer,mobile_app,True,2046,31691.0,0,1,False,False,999.0,0,none
+T000701,S0865,A0865,CH39266,2026-01-12 12:38:00,6,MSc Agronomy,tuition,66436.0,66436.0,bank_transfer,mobile_app,False,1559,16615.0,1,1,False,False,999.0,0,none
+T000702,S0518,A0518,CH85865,2026-01-24 18:55:00,5,BS Computer Science,hostel,24694.0,24694.0,debit_card,agent_shop,False,1208,47976.0,0,1,False,False,999.0,0,none
+T000703,S1077,A1077,CH84555,2026-03-13 17:35:00,1,MSc Agronomy,hostel,19066.0,19066.0,debit_card,bank_counter,False,851,40954.0,1,1,False,False,999.0,0,none
+T000704,S0349,A0349,CH19647,2026-03-13 10:04:00,4,BS Food Science,tuition,68883.0,68883.0,bank_transfer,web_portal,False,2194,17258.0,0,1,False,False,999.0,0,none
+T000705,S1333,A1333,CH51658,2026-02-01 11:34:00,3,BS Food Science,exam,6813.0,6813.0,bank_transfer,web_portal,False,2040,2601.0,1,1,False,False,999.0,0,none
+T000706,S0453,A0453,CH67901,2026-02-16 15:13:00,8,BBA,tuition,65632.0,32816.0,bank_transfer,mobile_app,False,1705,43913.0,0,1,False,False,999.0,1,amount_mismatch
+T000707,S0158,A0158,CH88324,2026-03-29 20:54:00,2,BS Agriculture,hostel,26425.0,26425.0,debit_card,web_portal,True,2033,56460.0,0,1,False,False,999.0,0,none
+T000708,S0225,A0225,CH92450,2026-01-04 10:27:00,8,DVM,tuition,72127.0,72127.0,mobile_wallet,agent_shop,False,1674,259.3203195229422,3,3,False,False,999.0,0,none
+T000709,S0629,A0629,CH78585,2026-02-03 11:47:00,7,BS Food Science,hostel,23903.0,23903.0,bank_transfer,web_portal,False,708,54984.0,1,1,False,False,999.0,0,none
+T000710,S1045,A1045,CH51053,2026-03-06 09:56:00,5,BS Food Science,exam,5573.0,5573.0,bank_transfer,mobile_app,False,1552,41032.0,1,1,False,False,999.0,0,none
+T000711,S0208,A0208,CH57811,2026-01-17 20:40:00,2,BS Food Science,library,2707.0,2707.0,debit_card,bank_counter,False,1453,9054.0,0,1,False,False,999.0,0,none
+T000712,S0908,A0908,CH61616,2026-02-03 13:37:00,2,BS Food Science,hostel,27363.0,27363.0,bank_transfer,web_portal,False,866,12403.0,0,1,False,False,999.0,0,none
+T000713,S0099,A0099,CH20419,2026-03-22 14:06:00,5,BS Food Science,tuition,79920.0,79920.0,debit_card,web_portal,False,1684,45511.0,0,1,False,False,999.0,0,none
+T000714,S0953,A0953,CH47191,2026-01-13 15:46:00,8,DVM,tuition,67365.0,67365.0,bank_transfer,web_portal,False,839,55653.0,0,1,False,False,999.0,0,none
+T000715,S0401,A0401,CH34443,2026-01-03 11:45:00,1,DVM,transport,11423.0,11423.0,debit_card,web_portal,False,546,33812.0,0,1,False,False,999.0,0,none
+T000716,S1088,A1088,CH21805,2026-02-15 18:55:00,1,BS Agriculture,tuition,64068.0,64068.0,mobile_wallet,mobile_app,False,1340,12483.0,0,1,False,False,999.0,0,none
+T000717,S0228,A0228,CH98099,2026-01-30 15:03:00,3,BS Agriculture,tuition,70491.0,70491.0,cash_voucher,mobile_app,False,1852,51979.0,0,1,False,False,999.0,0,none
+T000718,S0417,A0417,CH34594,2026-02-24 13:58:00,5,BS Agriculture,tuition,61871.0,61871.0,bank_transfer,web_portal,False,629,30461.0,1,1,False,False,999.0,0,none
+T000719,S0514,A0514,CH15329,2026-02-11 12:08:00,2,BS Agriculture,library,2633.0,2633.0,mobile_wallet,web_portal,False,975,37348.0,0,1,False,False,999.0,0,none
+T000720,S0535,A0535,CH51060,2026-01-15 20:20:00,6,MSc Agronomy,hostel,21120.0,21120.0,bank_transfer,mobile_app,False,384,7154.0,0,1,False,False,999.0,0,none
+T000721,S0013,A0013,CH20066,2026-03-14 20:17:00,2,DVM,tuition,74904.0,74904.0,debit_card,web_portal,False,926,55579.0,0,3,False,False,999.0,0,none
+T000722,S0446,A0446,CH49759,2026-02-01 02:14:00,6,BBA,library,2714.0,2714.0,bank_transfer,web_portal,False,433,33225.0,0,1,False,False,999.0,0,none
+T000723,S1271,A1271,CH13743,2026-02-16 09:29:00,2,BS Computer Science,tuition,56664.0,56664.0,cash_voucher,bank_counter,True,2436,26323.0,2,1,False,False,999.0,0,none
+T000724,S1150,A1150,CH47683,2026-01-15 20:43:00,3,DVM,tuition,61168.0,61168.0,debit_card,web_portal,False,2421,42333.0,0,1,False,False,999.0,0,none
+T000725,S1263,A1263,CH27029,2026-01-26 13:44:00,7,DVM,tuition,68560.0,68560.0,cash_voucher,web_portal,False,139,32451.0,0,2,False,False,999.0,0,none
+T000726,S0421,A0421,CH44285,2026-03-25 15:35:00,4,BS Computer Science,exam,6351.0,6351.0,bank_transfer,web_portal,False,1889,51162.0,0,1,False,False,999.0,0,none
+T000727,S0812,A0812,CH50533,2026-02-15 11:37:00,5,MSc Agronomy,tuition,60989.0,60989.0,bank_transfer,web_portal,False,1150,43139.0,1,1,False,False,999.0,0,none
+T000728,S0025,A0025,CH85066,2026-03-13 14:19:00,1,BBA,tuition,67561.0,67561.0,debit_card,mobile_app,False,1711,38081.0,0,3,False,False,999.0,0,none
+T000729,S0857,A0857,CH20429,2026-03-14 19:10:00,2,MSc Agronomy,library,3007.0,3007.0,cash_voucher,web_portal,False,1762,22687.0,1,1,False,False,999.0,0,none
+T000730,S0367,A0367,CH98154,2026-01-17 08:13:00,8,BS Agriculture,hostel,27613.0,27613.0,bank_transfer,web_portal,False,1996,29048.0,0,1,False,False,999.0,0,none
+T000731,S1465,A1465,CH66678,2026-02-02 09:21:00,6,DVM,hostel,23634.0,23634.0,debit_card,web_portal,False,1477,13517.0,0,1,False,False,999.0,0,none
+T000732,S0468,A0468,CH32837,2026-02-09 12:18:00,6,BBA,tuition,67221.0,67221.0,bank_transfer,mobile_app,False,2201,22377.0,1,1,False,False,999.0,0,none
+T000733,S1310,A1310,CH75181,2026-02-16 19:09:00,5,BBA,library,2814.0,2814.0,debit_card,web_portal,False,1010,6947.0,0,1,False,False,999.0,0,none
+T000734,S1499,A1499,CH56253,2026-01-19 13:04:00,4,BS Agriculture,transport,11398.0,11398.0,bank_transfer,web_portal,False,779,697.0,1,1,False,False,999.0,0,none
+T000735,S1077,A1077,CH17661,2026-02-13 13:26:00,4,MSc Agronomy,tuition,65032.0,65032.0,bank_transfer,mobile_app,False,995,7963.0,0,1,False,False,999.0,0,none
+T000736,S1261,A1261,CH10133,2026-03-06 18:27:00,5,BS Food Science,hostel,21832.0,21832.0,mobile_wallet,web_portal,False,1025,5353.0,0,1,False,False,999.0,0,none
+T000737,S1478,A1478,CH65573,2026-03-02 11:24:00,7,MSc Agronomy,tuition,78208.0,78208.0,bank_transfer,mobile_app,False,989,56548.0,0,1,False,False,999.0,0,none
+T000738,S1181,A1181,CH53554,2026-01-23 13:39:00,2,BS Agriculture,tuition,64459.0,64459.0,bank_transfer,web_portal,False,1552,10250.0,1,1,False,False,999.0,0,none
+T000739,S0433,A0433,CH34986,2026-01-16 16:53:00,3,MSc Agronomy,exam,6141.0,6141.0,bank_transfer,web_portal,False,1964,43391.0,0,1,False,False,999.0,0,none
+T000740,S0988,A0988,CH33871,2026-03-05 07:38:00,2,MSc Agronomy,hostel,23052.0,23052.0,debit_card,web_portal,False,2028,44957.0,0,1,False,False,999.0,0,none
+T000741,S1433,A1433,CH71344,2026-02-08 15:25:00,8,BS Food Science,transport,10431.0,10431.0,cash_voucher,web_portal,True,1344,27.03174884656938,4,3,False,False,999.0,0,none
+T000742,S1111,A1111,CH30609,2026-01-22 11:41:00,6,MSc Agronomy,hostel,22997.0,22997.0,bank_transfer,web_portal,False,984,11996.0,0,1,False,False,999.0,0,none
+T000743,S0078,A9024,CH39142,2026-01-03 20:13:00,4,BBA,exam,6092.0,6092.0,mobile_wallet,web_portal,False,9,81.7808810757123,5,22,False,False,999.0,1,one_account_many
+T000744,S0184,A0184,CH41984,2026-02-04 10:53:00,7,DVM,hostel,24394.0,24394.0,bank_transfer,mobile_app,False,2109,50630.0,0,2,False,False,999.0,0,none
+T000745,S1088,A1088,CH17318,2026-03-02 17:11:00,6,MSc Agronomy,hostel,23293.0,23293.0,bank_transfer,web_portal,False,1345,14998.0,0,1,False,False,999.0,0,none
+T000746,S1328,A1328,CH65594,2026-01-31 22:10:00,3,BS Computer Science,tuition,68961.0,68961.0,debit_card,bank_counter,False,1816,36500.0,0,1,False,False,999.0,0,none
+T000747,S0367,A0367,CH62255,2026-01-21 16:55:00,3,DVM,transport,13162.0,13162.0,bank_transfer,web_portal,False,531,44966.0,0,1,False,False,999.0,0,none
+T000748,S0677,A0677,CH21812,2026-03-26 11:57:00,6,BS Agriculture,tuition,64423.0,64423.0,mobile_wallet,mobile_app,False,513,8177.0,0,1,False,False,999.0,0,none
+T000749,S0701,A0701,CH18791,2026-02-18 17:50:00,5,BBA,library,2786.0,2786.0,mobile_wallet,web_portal,False,829,1419.0,0,1,False,False,999.0,0,none
+T000750,S0565,A0565,CH98178,2026-02-27 19:48:00,1,DVM,hostel,23844.0,23844.0,bank_transfer,web_portal,False,2335,26302.0,0,1,False,False,999.0,0,none
+T000751,S0444,A0444,CH83633,2026-02-05 16:01:00,8,MSc Agronomy,tuition,71125.0,71125.0,bank_transfer,web_portal,False,958,7783.0,1,1,False,False,999.0,0,none
+T000752,S0487,A0487,CH15605,2026-01-02 18:53:00,6,MSc Agronomy,tuition,70149.0,70149.0,bank_transfer,mobile_app,False,704,32598.0,0,1,False,False,999.0,0,none
+T000753,S0591,A0591,CH65149,2026-02-04 09:06:00,3,BBA,hostel,22750.0,22750.0,bank_transfer,mobile_app,False,744,789.0,0,1,False,False,999.0,0,none
+T000754,S0844,A0844,CH38235,2026-01-01 08:30:00,1,DVM,hostel,22140.0,22140.0,bank_transfer,mobile_app,False,1285,26321.0,0,1,False,False,999.0,0,none
+T000755,S0302,A0302,CH81622,2026-03-03 11:45:00,1,BBA,tuition,72316.0,72316.0,mobile_wallet,web_portal,False,180,30574.0,0,1,False,False,999.0,0,none
+T000756,S1158,A1158,CH96860,2026-01-05 10:39:00,3,BS Agriculture,hostel,25620.0,25620.0,bank_transfer,mobile_app,False,911,20827.0,0,1,False,False,999.0,0,none
+T000757,S1052,A1052,CH69452,2026-01-22 15:22:00,8,BS Food Science,hostel,22902.0,22902.0,bank_transfer,mobile_app,False,2360,39703.0,0,1,False,False,999.0,0,none
+T000758,S0638,A0638,CH75829,2026-01-30 14:44:00,8,BS Food Science,tuition,70399.0,70399.0,cash_voucher,bank_counter,False,124,37.41132331647417,5,5,False,False,999.0,0,none
+T000759,S0299,A0299,CH80962,2026-02-26 14:03:00,5,DVM,library,3131.0,3131.0,bank_transfer,mobile_app,False,2379,35838.0,0,1,False,False,999.0,0,none
+T000760,S0095,A0095,CH74887,2026-02-23 10:18:00,7,BS Agriculture,hostel,23026.0,23026.0,bank_transfer,web_portal,False,475,21258.0,0,1,False,False,999.0,0,none
+T000761,S1108,A1108,CH56776,2026-02-04 16:50:00,7,BS Agriculture,tuition,68442.0,68442.0,mobile_wallet,web_portal,False,626,17651.0,0,1,False,False,999.0,0,none
+T000762,S0828,A0828,CH87798,2026-01-26 18:07:00,5,BS Food Science,hostel,25338.0,25338.0,bank_transfer,web_portal,False,248,200.7126698501468,4,5,False,False,999.0,0,none
+T000763,S0702,A0702,CH86924,2026-03-19 05:46:00,7,BS Computer Science,tuition,62615.0,62615.0,mobile_wallet,web_portal,False,2422,24754.0,0,1,False,False,999.0,0,none
+T000764,S0989,A0989,CH58902,2026-01-25 17:10:00,1,BS Agriculture,library,3157.0,3157.0,mobile_wallet,web_portal,False,2214,20759.0,0,1,False,False,999.0,0,none
+T000765,S0374,A0374,CH40418,2026-03-15 10:17:00,4,DVM,exam,6327.0,6327.0,bank_transfer,mobile_app,False,396,18416.0,0,1,False,False,999.0,0,none
+T000766,S0402,A0402,CH75587,2026-01-30 20:24:00,3,BS Computer Science,hostel,23104.0,23104.0,bank_transfer,bank_counter,False,1093,9220.0,0,1,False,True,1.4791502483877754,1,instant_refund
+T000767,S0261,A0261,CH25364,2026-01-22 20:57:00,2,BS Computer Science,library,2823.0,2823.0,bank_transfer,agent_shop,False,1176,31211.0,0,1,False,False,999.0,0,none
+T000768,S0317,A0317,CH68375,2026-03-20 11:42:00,7,BS Food Science,tuition,72502.0,72502.0,mobile_wallet,bank_counter,False,1465,973.0,0,1,False,False,999.0,0,none
+T000769,S0875,A0875,CH25816,2026-02-19 13:01:00,2,BS Agriculture,tuition,65568.0,65568.0,bank_transfer,bank_counter,False,2034,45945.0,0,1,False,False,999.0,0,none
+T000770,S1283,A1283,CH18191,2026-02-12 11:51:00,8,BBA,tuition,55517.0,55517.0,mobile_wallet,web_portal,False,1478,44334.0,0,1,False,False,999.0,0,none
+T000771,S0291,A0291,CH93120,2026-02-25 14:47:00,6,BBA,tuition,70310.0,70310.0,debit_card,mobile_app,False,203,15328.0,0,1,False,False,999.0,0,none
+T000772,S1064,A1064,CH43436,2026-02-10 18:48:00,8,BS Computer Science,hostel,25637.0,25637.0,debit_card,mobile_app,False,2291,24328.0,0,1,False,False,999.0,0,none
+T000773,S0749,A0749,CH17292,2026-03-12 14:50:00,8,DVM,tuition,70826.0,70826.0,debit_card,agent_shop,False,218,14116.0,0,1,False,False,999.0,0,none
+T000774,S0129,A0129,CH31561,2026-02-24 03:50:00,8,DVM,hostel,24546.0,24546.0,bank_transfer,mobile_app,False,1312,4870.0,1,1,False,False,999.0,0,none
+T000775,S0749,A0749,CH61955,2026-02-10 08:08:00,4,BS Computer Science,library,3294.0,3294.0,bank_transfer,web_portal,True,1204,54.628822129182396,5,5,False,False,999.0,0,none
+T000776,S0016,A0016,CH58054,2026-03-01 13:47:00,3,BS Food Science,hostel,25942.0,25942.0,bank_transfer,agent_shop,False,295,52376.0,0,1,False,False,999.0,0,none
+T000777,S0178,A0178,CH13833,2026-03-29 17:42:00,6,BBA,library,3471.0,3471.0,bank_transfer,mobile_app,False,2283,41127.0,0,1,False,False,999.0,0,none
+T000778,S0176,A0176,CH12816,2026-01-09 19:04:00,7,MSc Agronomy,transport,13101.0,13101.0,bank_transfer,web_portal,False,1494,45632.0,2,1,False,False,999.0,0,none
+T000779,S1190,A1190,CH43911,2026-02-17 19:23:00,8,DVM,hostel,24251.0,24251.0,bank_transfer,mobile_app,False,31,42487.0,0,1,False,False,999.0,0,none
+T000780,S0191,A0191,CH43298,2026-02-02 16:54:00,3,BBA,tuition,67823.0,67823.0,mobile_wallet,bank_counter,False,1482,48031.0,0,1,False,False,999.0,0,none
+T000781,S0400,A0400,CH10545,2026-02-15 23:34:00,1,DVM,transport,11076.0,11076.0,mobile_wallet,web_portal,False,2099,24370.0,0,1,False,False,999.0,0,none
+T000782,S0742,A0742,CH16392,2026-02-06 17:02:00,1,BBA,tuition,66808.0,66808.0,bank_transfer,agent_shop,False,1991,23952.0,1,1,False,False,999.0,0,none
+T000783,S1088,A1088,CH34999,2026-03-28 09:43:00,8,BBA,exam,7963.0,7963.0,bank_transfer,mobile_app,False,2044,24664.0,0,1,False,False,999.0,0,none
+T000784,S1401,A1401,CH53065,2026-03-23 15:25:00,5,BS Food Science,tuition,80674.0,80674.0,bank_transfer,web_portal,False,2393,31873.0,0,1,False,False,999.0,0,none
+T000785,S0843,A0843,CH82651,2026-02-28 16:52:00,5,BS Food Science,tuition,69790.0,69790.0,bank_transfer,bank_counter,False,1706,4946.0,0,2,False,False,999.0,0,none
+T000786,S0652,A0652,CH11262,2026-01-25 08:00:00,4,BS Agriculture,hostel,26055.0,26055.0,mobile_wallet,web_portal,False,2040,35988.0,1,1,False,False,999.0,0,none
+T000787,S0326,A0326,CH81488,2026-03-30 13:21:00,4,BBA,tuition,72981.0,72981.0,mobile_wallet,mobile_app,False,1558,27557.0,0,1,False,False,999.0,0,none
+T000788,S0057,A0057,CH90900,2026-01-26 14:37:00,7,BBA,library,2859.0,2859.0,bank_transfer,web_portal,False,1124,34738.0,1,1,False,False,999.0,0,none
+T000789,S1377,A1377,CH36516,2026-01-23 01:58:00,3,MSc Agronomy,hostel,24659.0,24659.0,mobile_wallet,web_portal,False,914,42037.0,0,1,False,True,101.99356809413125,0,none
+T000790,S1171,A1171,CH48706,2026-02-13 12:24:00,4,DVM,exam,6337.0,6337.0,bank_transfer,bank_counter,False,1325,24622.0,0,2,False,False,999.0,0,none
+T000791,S1217,A1217,CH10263,2026-01-27 17:03:00,6,MSc Agronomy,tuition,57896.0,57896.0,cash_voucher,mobile_app,False,427,38443.0,0,2,False,False,999.0,0,none
+T000792,S0906,A0906,CH11052,2026-01-31 08:01:00,1,BS Computer Science,hostel,26865.0,26865.0,bank_transfer,web_portal,False,526,12222.0,0,1,False,False,999.0,0,none
+T000793,S0007,A0007,CH86407,2026-02-27 16:51:00,3,BS Computer Science,tuition,78649.0,78649.0,debit_card,web_portal,False,1144,29061.0,0,1,False,False,999.0,0,none
+T000794,S0814,A0814,CH67142,2026-03-15 17:22:00,1,BS Agriculture,tuition,69961.0,69961.0,debit_card,mobile_app,True,579,55823.0,0,1,False,False,999.0,0,none
+T000795,S0611,A0611,CH30990,2026-01-02 17:41:00,1,BBA,tuition,62731.0,62731.0,bank_transfer,web_portal,True,647,172.44061606697738,4,4,False,False,999.0,0,none
+T000796,S1388,A1388,CH70827,2026-01-08 18:30:00,6,BS Agriculture,transport,12532.0,12532.0,mobile_wallet,mobile_app,False,233,46439.0,0,1,False,False,999.0,0,none
+T000797,S0370,A0370,CH63140,2026-02-24 21:26:00,8,BS Agriculture,tuition,60004.0,60004.0,mobile_wallet,web_portal,False,412,59865.0,0,1,False,False,999.0,0,none
+T000798,S1014,A1014,CH77958,2026-03-21 09:00:00,5,BS Computer Science,hostel,23052.0,23052.0,mobile_wallet,web_portal,False,1145,9678.0,0,1,False,False,999.0,0,none
+T000799,S0513,A0513,CH53697,2026-03-29 13:42:00,2,BS Computer Science,transport,13022.0,13022.0,cash_voucher,agent_shop,False,410,54748.0,0,1,False,False,999.0,0,none
+T000800,S1146,A1146,CH57267,2026-02-19 06:10:00,8,DVM,tuition,67083.0,67083.0,bank_transfer,web_portal,False,1908,16115.0,0,1,False,False,999.0,0,none
+T000801,S0228,A0228,CH55669,2026-01-10 20:41:00,6,MSc Agronomy,tuition,62599.0,62599.0,debit_card,web_portal,False,1756,11546.0,0,1,False,False,999.0,0,none
+T000802,S1476,A1476,CH86303,2026-01-24 20:58:00,8,BS Agriculture,hostel,25474.0,25474.0,bank_transfer,web_portal,False,2452,28645.0,0,2,False,False,999.0,0,none
+T000803,S1264,A1264,CH92867,2026-01-17 09:04:00,2,MSc Agronomy,hostel,24920.0,24920.0,cash_voucher,bank_counter,False,776,9499.0,0,1,False,False,999.0,0,none
+T000804,S0752,A0752,CH18614,2026-03-04 14:34:00,7,DVM,transport,11937.0,11937.0,debit_card,agent_shop,False,1517,17703.0,0,1,False,False,999.0,0,none
+T000805,S0033,A0033,CH64868,2026-02-05 08:23:00,1,BS Agriculture,tuition,67638.0,67638.0,mobile_wallet,mobile_app,False,2031,10609.0,2,1,False,False,999.0,0,none
+T000806,S0458,A0458,CH54677,2026-03-31 09:23:00,3,BBA,library,3098.0,3098.0,mobile_wallet,web_portal,False,2113,41076.0,2,1,False,False,999.0,0,none
+T000807,S1162,A1162,CH89817,2026-03-25 20:09:00,4,BBA,tuition,71490.0,71490.0,bank_transfer,web_portal,False,793,59588.0,0,2,False,False,999.0,0,none
+T000808,S0552,A0552,CH50258,2026-02-26 17:44:00,4,BS Computer Science,tuition,71586.0,71586.0,mobile_wallet,web_portal,False,787,930.0,0,1,False,False,999.0,0,none
+T000809,S0962,A0962,CH62673,2026-02-19 13:08:00,4,BS Food Science,tuition,70683.0,70683.0,bank_transfer,web_portal,False,689,27580.0,0,1,False,False,999.0,0,none
+T000810,S0689,A0689,CH56289,2026-01-08 18:11:00,1,BS Computer Science,tuition,67877.0,67877.0,mobile_wallet,agent_shop,True,2147,41895.0,0,1,False,False,999.0,0,none
+T000811,S0577,A0577,CH76157,2026-01-14 13:40:00,7,BS Computer Science,hostel,25527.0,25527.0,bank_transfer,web_portal,False,1959,30823.0,0,1,False,False,999.0,0,none
+T000812,S1040,A1040,CH29256,2026-01-20 10:35:00,1,MSc Agronomy,library,3266.0,3266.0,mobile_wallet,web_portal,False,1273,15756.0,2,1,False,False,999.0,0,none
+T000813,S0746,A0746,CH39425,2026-01-17 11:00:00,8,BS Food Science,hostel,29584.0,29584.0,bank_transfer,web_portal,False,2058,35760.0,0,1,False,False,999.0,0,none
+T000814,S0466,A0466,CH65195,2026-01-18 18:48:00,1,BS Computer Science,tuition,68187.0,68187.0,mobile_wallet,agent_shop,False,109,4888.0,1,1,False,False,999.0,0,none
+T000815,S1084,A1084,CH58429,2026-03-30 14:42:00,4,BBA,library,3087.0,3087.0,bank_transfer,web_portal,False,983,43180.0,1,1,False,False,999.0,0,none
+T000816,S1331,A1331,CH16578,2026-02-25 20:43:00,5,BBA,tuition,76545.0,76545.0,bank_transfer,web_portal,False,56,40908.0,0,1,False,False,999.0,0,none
+T000817,S1193,A1193,CH13157,2026-01-27 09:33:00,1,DVM,tuition,65251.0,65251.0,bank_transfer,mobile_app,False,1569,3174.0,1,1,False,False,999.0,0,none
+T000818,S0156,A0156,CH58927,2026-02-23 18:08:00,2,BS Food Science,tuition,67288.0,67288.0,mobile_wallet,web_portal,False,1542,5499.0,0,1,False,False,999.0,0,none
+T000819,S0230,A0230,CH58013,2026-01-09 11:32:00,3,BS Food Science,tuition,70262.0,70262.0,mobile_wallet,agent_shop,False,1188,59154.0,1,1,False,False,999.0,0,none
+T000820,S0325,A0325,CH12640,2026-01-07 08:48:00,8,DVM,exam,6823.0,6823.0,mobile_wallet,web_portal,False,2430,27054.0,0,1,False,False,999.0,0,none
+T000821,S1015,A1015,CH19641,2026-03-02 12:23:00,8,BS Food Science,exam,6795.0,6795.0,cash_voucher,bank_counter,False,859,19714.0,0,1,False,False,999.0,0,none
+T000822,S0955,A0955,CH78210,2026-03-24 10:56:00,3,BS Agriculture,tuition,71127.0,71127.0,cash_voucher,bank_counter,False,1720,24003.0,0,1,False,False,999.0,0,none
+T000823,S1000,A1000,CH31640,2026-03-27 15:53:00,6,DVM,tuition,65439.0,65439.0,mobile_wallet,web_portal,False,1432,28350.0,0,1,False,False,999.0,0,none
+T000824,S0871,A0871,CH17157,2026-02-13 08:20:00,8,BS Agriculture,tuition,70213.0,70213.0,bank_transfer,bank_counter,False,340,6393.0,1,2,False,False,999.0,0,none
+T000825,S0550,A0550,CH82836,2026-03-04 10:21:00,3,BS Agriculture,hostel,25322.0,25322.0,bank_transfer,bank_counter,True,1478,16145.0,0,1,False,False,999.0,0,none
+T000826,S0326,A0326,CH68246,2026-01-12 17:05:00,2,BS Computer Science,exam,6930.0,6930.0,cash_voucher,web_portal,False,194,12185.0,1,2,False,False,999.0,0,none
+T000827,S0252,A0252,CH87826,2026-01-28 16:53:00,1,DVM,tuition,72350.0,72350.0,bank_transfer,web_portal,False,1032,22299.0,1,1,False,False,999.0,0,none
+T000828,S1215,A1215,CH72541,2026-02-15 18:44:00,1,MSc Agronomy,exam,8186.0,8186.0,debit_card,web_portal,False,2015,58870.0,0,1,False,False,999.0,0,none
+T000829,S0981,A0981,CH54754,2026-03-24 14:40:00,6,BBA,tuition,68950.0,68950.0,debit_card,mobile_app,False,1131,59736.0,0,1,False,False,999.0,0,none
+T000830,S0166,A0166,CH10539,2026-01-19 08:08:00,7,BS Agriculture,library,2692.0,2692.0,bank_transfer,web_portal,False,1490,46121.0,0,1,False,False,999.0,0,none
+T000831,S0717,A0717,CH74823,2026-03-25 19:50:00,1,MSc Agronomy,exam,7246.0,7246.0,cash_voucher,agent_shop,False,2301,38221.0,0,1,False,False,999.0,0,none
+T000832,S1127,A1127,CH65336,2026-02-02 17:24:00,1,DVM,tuition,69798.0,69798.0,bank_transfer,mobile_app,False,1096,10716.0,1,1,False,False,999.0,0,none
+T000833,S1172,A1172,CH37096,2026-01-26 19:00:00,7,MSc Agronomy,tuition,75719.0,75719.0,bank_transfer,bank_counter,False,686,25299.0,0,3,False,False,999.0,0,none
+T000834,S1478,A1478,CH51120,2026-02-23 10:38:00,7,BS Agriculture,hostel,21307.0,21307.0,debit_card,web_portal,True,1618,36075.0,0,1,False,False,999.0,0,none
+T000835,S0294,A0294,CH30616,2026-02-16 11:48:00,4,BS Computer Science,tuition,65355.0,65355.0,debit_card,web_portal,False,1741,25059.0,0,1,False,False,999.0,0,none
+T000836,S0372,A0372,CH57356,2026-02-17 11:47:00,7,DVM,hostel,25512.0,25512.0,bank_transfer,web_portal,False,674,20106.0,2,1,False,False,999.0,0,none
+T000837,S0665,A0665,CH48355,2026-01-12 09:22:00,5,DVM,hostel,23107.0,23107.0,bank_transfer,mobile_app,False,292,38370.0,1,1,False,False,999.0,0,none
+T000838,S1433,A1433,CH17849,2026-01-25 18:57:00,7,BS Computer Science,tuition,74576.0,74576.0,bank_transfer,web_portal,False,1733,3207.0,0,2,False,False,999.0,0,none
+T000839,S1291,A1291,CH70299,2026-02-19 10:06:00,4,BBA,tuition,64949.0,64949.0,debit_card,mobile_app,False,1190,6075.0,0,1,False,True,2.8226607041631415,1,instant_refund
+T000840,S0013,A0013,CH92767,2026-03-04 15:41:00,6,DVM,tuition,65926.0,65926.0,mobile_wallet,web_portal,False,2462,31136.0,0,1,False,False,999.0,0,none
+T000841,S0963,A0963,CH10498,2026-01-25 16:07:00,2,MSc Agronomy,library,2632.0,2632.0,bank_transfer,mobile_app,True,2316,6539.0,0,1,False,False,999.0,0,none
+T000842,S0046,A0046,CH39583,2026-01-26 10:37:00,2,BS Agriculture,tuition,66878.0,66878.0,cash_voucher,web_portal,False,942,42698.0,0,1,True,False,999.0,0,none
+T000843,S0412,A0412,CH25899,2026-01-23 15:47:00,3,BS Food Science,transport,13605.0,13605.0,bank_transfer,web_portal,False,441,23186.0,0,2,False,False,999.0,0,none
+T000844,S0461,A0461,CH78695,2026-01-12 05:18:00,4,BS Agriculture,exam,6209.0,6209.0,bank_transfer,bank_counter,False,2022,19152.0,0,1,False,False,999.0,0,none
+T000845,S0194,A0194,CH86744,2026-02-23 17:50:00,7,BS Food Science,tuition,79369.0,79369.0,cash_voucher,web_portal,False,2143,11623.0,0,1,False,False,999.0,0,none
+T000846,S0139,A0139,CH44004,2026-02-16 08:44:00,2,BBA,library,3095.0,3095.0,bank_transfer,web_portal,False,578,29938.0,1,1,False,False,999.0,0,none
+T000847,S1355,A1355,CH80086,2026-03-20 14:55:00,7,BBA,exam,6977.0,6977.0,bank_transfer,mobile_app,False,1736,20407.0,0,2,False,False,999.0,0,none
+T000848,S0930,A0930,CH81987,2026-03-10 15:05:00,5,BS Food Science,transport,11741.0,11741.0,mobile_wallet,bank_counter,False,396,4469.0,0,1,False,False,999.0,0,none
+T000849,S0716,A0716,CH19867,2026-01-19 18:59:00,8,BBA,hostel,19959.0,19959.0,debit_card,web_portal,False,2354,52993.0,1,1,False,False,999.0,0,none
+T000850,S1402,A1402,CH97414,2026-03-14 02:38:00,7,MSc Agronomy,transport,10963.0,10963.0,mobile_wallet,web_portal,False,1551,52841.0,0,1,False,False,999.0,0,none
+T000851,S0901,A0901,CH13972,2026-01-07 10:30:00,3,BS Computer Science,library,3052.0,3052.0,mobile_wallet,bank_counter,False,65,41086.0,0,1,False,False,999.0,0,none
+T000852,S0435,A9019,CH39834,2026-02-27 13:20:00,2,BBA,tuition,70788.0,70788.0,debit_card,bank_counter,False,383,21.993865369720144,3,43,False,False,999.0,1,one_account_many
+T000853,S1151,A1151,CH96183,2026-01-03 19:01:00,5,DVM,exam,7712.0,7712.0,bank_transfer,web_portal,False,539,5102.0,0,1,False,False,999.0,0,none
+T000854,S0435,A0435,CH98650,2026-03-08 13:42:00,6,BBA,tuition,69913.0,69913.0,bank_transfer,web_portal,False,947,39896.0,0,1,False,False,999.0,0,none
+T000855,S1405,A1405,CH32118,2026-01-21 20:00:00,7,BS Agriculture,tuition,71085.0,71085.0,bank_transfer,web_portal,False,118,58566.0,0,1,False,False,999.0,0,none
+T000856,S0303,A0303,CH35576,2026-03-02 12:29:00,4,BS Agriculture,exam,5265.0,5265.0,bank_transfer,web_portal,False,838,18530.0,0,1,False,False,999.0,0,none
+T000857,S0670,A0670,CH39348,2026-01-18 14:58:00,8,BS Computer Science,hostel,25850.0,25850.0,bank_transfer,web_portal,False,1708,52738.0,2,1,False,False,999.0,0,none
+T000858,S0299,A0299,CH24267,2026-01-08 15:55:00,6,MSc Agronomy,tuition,68771.0,68771.0,mobile_wallet,agent_shop,False,797,31235.0,2,1,False,False,999.0,0,none
+T000859,S0385,A0385,CH82021,2026-03-16 08:31:00,5,BS Food Science,exam,6699.0,6699.0,mobile_wallet,web_portal,False,1879,17644.0,0,1,False,False,999.0,0,none
+T000860,S0921,A0921,CH12133,2026-01-10 14:56:00,3,BS Agriculture,library,3077.0,3077.0,mobile_wallet,web_portal,False,1298,38724.0,0,1,False,False,999.0,0,none
+T000861,S0996,A0996,CH53923,2026-03-18 10:40:00,8,BS Computer Science,tuition,69798.0,69798.0,bank_transfer,web_portal,False,735,35422.0,0,1,False,False,999.0,0,none
+T000862,S0185,A0185,CH94612,2026-03-18 19:27:00,1,BS Computer Science,transport,12492.0,12492.0,bank_transfer,agent_shop,True,1077,14512.0,0,1,False,False,999.0,0,none
+T000863,S1364,A1364,CH62802,2026-02-11 18:06:00,4,BBA,tuition,59582.0,59582.0,debit_card,web_portal,False,2131,52542.0,0,1,False,False,999.0,0,none
+T000864,S1158,A1158,CH30459,2026-02-20 15:13:00,1,DVM,library,2746.0,2746.0,bank_transfer,web_portal,False,2169,3841.0,0,1,False,False,999.0,0,none
+T000865,S1088,A1088,CH48770,2026-03-12 13:17:00,8,BS Agriculture,transport,13726.0,13726.0,bank_transfer,web_portal,False,1825,3762.0,0,1,False,False,999.0,0,none
+T000866,S1095,A1095,CH37651,2026-03-20 09:18:00,8,BS Computer Science,tuition,72352.0,72352.0,bank_transfer,web_portal,False,43,56383.0,0,1,False,False,999.0,0,none
+T000867,S0400,A0400,CH38102,2026-02-12 14:17:00,3,BBA,hostel,26521.0,26521.0,debit_card,web_portal,False,744,59654.0,1,1,False,False,999.0,0,none
+T000868,S0987,A0987,CH45192,2026-02-23 04:17:00,4,BS Food Science,hostel,27048.0,27048.0,mobile_wallet,web_portal,False,455,820.0,0,2,False,False,999.0,0,none
+T000869,S1348,A1348,CH60297,2026-01-06 12:19:00,1,BBA,exam,6491.0,6491.0,mobile_wallet,agent_shop,False,1675,1200.0,0,1,False,False,999.0,0,none
+T000870,S0663,A0663,CH76767,2026-02-25 12:11:00,7,BBA,hostel,23390.0,23390.0,cash_voucher,web_portal,False,1038,181.9221010515762,3,4,False,False,999.0,0,none
+T000871,S0607,A0607,CH64074,2026-03-03 10:39:00,2,BS Food Science,tuition,70073.0,70073.0,cash_voucher,agent_shop,False,679,15390.0,1,1,False,False,999.0,0,none
+T000872,S0970,A0970,CH63911,2026-01-30 08:21:00,7,BS Computer Science,tuition,70399.0,70399.0,debit_card,mobile_app,False,76,13153.0,0,1,False,False,999.0,0,none
+T000873,S1327,A1327,CH19101,2026-03-21 15:20:00,2,DVM,hostel,24405.0,24405.0,bank_transfer,mobile_app,False,291,30366.0,1,1,False,False,999.0,0,none
+T000874,S0926,A0926,CH77412,2026-01-09 09:57:00,3,BS Food Science,tuition,65877.0,65877.0,debit_card,web_portal,False,730,47812.0,0,1,False,False,999.0,0,none
+T000875,S1279,A1279,CH72854,2026-03-17 17:55:00,8,MSc Agronomy,tuition,77126.0,77126.0,debit_card,web_portal,False,1248,43305.0,0,1,True,False,999.0,0,none
+T000876,S0867,A0867,CH59250,2026-01-13 22:24:00,1,BS Agriculture,tuition,66392.0,66392.0,bank_transfer,web_portal,False,2080,34162.0,0,1,False,False,999.0,0,none
+T000877,S0197,A0197,CH23109,2026-03-04 08:30:00,6,BBA,hostel,22822.0,22822.0,bank_transfer,web_portal,False,961,24824.0,0,1,False,False,999.0,0,none
+T000878,S0871,A0871,CH46175,2026-02-22 13:21:00,3,DVM,transport,11729.0,11729.0,debit_card,bank_counter,False,1957,35611.0,0,1,False,False,999.0,0,none
+T000879,S0015,A0015,CH52623,2026-01-03 16:26:00,6,BS Food Science,tuition,65435.0,65435.0,debit_card,mobile_app,False,2108,4314.0,0,1,False,False,999.0,0,none
+T000880,S0697,A0697,CH55674,2026-02-05 18:17:00,2,BS Food Science,tuition,71301.0,71301.0,debit_card,web_portal,True,1775,247.64357624089425,2,5,False,False,999.0,0,none
+T000881,S1292,A1292,CH47424,2026-03-09 11:45:00,5,MSc Agronomy,hostel,27232.0,27232.0,bank_transfer,mobile_app,False,30,54274.0,0,1,False,False,999.0,0,none
+T000882,S0546,A0546,CH19166,2026-03-03 16:15:00,1,MSc Agronomy,tuition,65679.0,65679.0,bank_transfer,web_portal,False,1498,6216.0,0,1,False,False,999.0,0,none
+T000883,S0018,A0018,CH68326,2026-03-28 15:12:00,7,BS Food Science,tuition,70297.0,70297.0,mobile_wallet,web_portal,False,508,1805.0286822549992,0,1,True,False,999.0,1,duplicate_challan
+T000884,S0477,A0477,CH97957,2026-01-19 18:22:00,2,BBA,tuition,68347.0,68347.0,mobile_wallet,web_portal,False,1336,27646.0,0,1,False,False,999.0,0,none
+T000885,S0423,A0423,CH27482,2026-01-06 20:24:00,6,BS Computer Science,exam,6698.0,6698.0,cash_voucher,web_portal,False,655,31374.0,0,2,False,False,999.0,0,none
+T000886,S1444,A1444,CH36889,2026-01-27 12:17:00,6,BBA,hostel,24066.0,24066.0,mobile_wallet,web_portal,False,1190,57759.0,1,1,False,False,999.0,0,none
+T000887,S0715,A0715,CH55638,2026-01-17 15:33:00,7,BS Agriculture,hostel,23345.0,23345.0,bank_transfer,agent_shop,False,1498,34009.0,0,1,False,False,999.0,0,none
+T000888,S0899,A0899,CH15996,2026-02-09 11:41:00,6,MSc Agronomy,transport,11105.0,11105.0,cash_voucher,mobile_app,False,2498,29115.0,0,1,False,False,999.0,0,none
+T000889,S1379,A1379,CH96734,2026-03-02 22:17:00,6,MSc Agronomy,tuition,82250.0,82250.0,cash_voucher,agent_shop,False,120,7583.0,0,3,False,False,999.0,0,none
+T000890,S0365,A0365,CH88737,2026-01-28 10:32:00,2,BS Computer Science,library,2778.0,2778.0,bank_transfer,mobile_app,False,665,9512.0,0,1,False,False,999.0,0,none
+T000891,S1214,A1214,CH65355,2026-03-15 13:24:00,1,BS Computer Science,tuition,75663.0,75663.0,bank_transfer,web_portal,False,2449,8178.0,1,1,False,False,999.0,0,none
+T000892,S0606,A0606,CH91854,2026-01-05 12:04:00,1,BS Food Science,transport,12332.0,12332.0,cash_voucher,agent_shop,False,2315,10911.0,0,1,False,False,999.0,0,none
+T000893,S1143,A1143,CH57981,2026-03-09 08:14:00,2,BS Computer Science,hostel,22407.0,22407.0,mobile_wallet,mobile_app,False,328,59819.0,1,2,False,False,999.0,0,none
+T000894,S0452,A0452,CH26652,2026-01-13 15:51:00,3,BS Food Science,tuition,68924.0,68924.0,bank_transfer,web_portal,False,2144,43738.0,0,1,False,False,999.0,0,none
+T000895,S1485,A1485,CH79989,2026-03-30 11:11:00,4,MSc Agronomy,exam,6599.0,6599.0,bank_transfer,web_portal,False,435,50154.0,1,2,False,False,999.0,0,none
+T000896,S1079,A1079,CH84640,2026-03-26 18:57:00,1,BS Computer Science,exam,6324.0,6324.0,mobile_wallet,web_portal,False,542,34843.0,0,1,False,False,999.0,0,none
+T000897,S0990,A0990,CH31131,2026-03-21 17:41:00,4,BS Agriculture,transport,11140.0,11140.0,mobile_wallet,bank_counter,False,1571,12973.0,0,1,False,False,999.0,0,none
+T000898,S0143,A0143,CH57812,2026-03-25 16:44:00,2,BS Agriculture,hostel,25652.0,25652.0,debit_card,agent_shop,False,2209,27829.0,1,1,False,False,999.0,0,none
+T000899,S0193,A0193,CH61267,2026-02-24 10:13:00,5,DVM,tuition,71508.0,71508.0,cash_voucher,web_portal,False,2166,24229.0,0,1,False,False,999.0,0,none
+T000900,S0484,A0484,CH74726,2026-01-24 19:23:00,2,BS Computer Science,tuition,66716.0,66716.0,debit_card,web_portal,False,2349,35036.0,0,1,False,False,999.0,0,none
+T000901,S1248,A1248,CH94469,2026-01-03 10:38:00,8,BS Food Science,hostel,23922.0,23922.0,mobile_wallet,web_portal,False,233,42837.0,0,1,False,False,999.0,0,none
+T000902,S0792,A0792,CH70665,2026-03-15 10:46:00,4,BS Food Science,transport,12670.0,12670.0,mobile_wallet,web_portal,False,1045,17777.0,0,1,False,False,999.0,0,none
+T000903,S0575,A0575,CH10989,2026-03-12 21:11:00,7,DVM,transport,12365.0,12365.0,bank_transfer,web_portal,True,384,43219.0,1,1,False,False,999.0,0,none
+T000904,S0195,A0195,CH41314,2026-02-10 19:16:00,8,BS Agriculture,tuition,69187.0,69187.0,bank_transfer,web_portal,False,2055,45884.0,0,1,False,False,999.0,0,none
+T000905,S1438,A1438,CH92909,2026-01-22 13:00:00,7,BBA,library,3478.0,3478.0,bank_transfer,web_portal,False,803,3134.0,2,1,False,False,999.0,0,none
+T000906,S1018,A1018,CH91218,2026-03-24 18:39:00,5,BS Food Science,tuition,62300.0,62300.0,bank_transfer,mobile_app,False,2041,41607.0,0,1,False,False,999.0,0,none
+T000907,S1119,A1119,CH30215,2026-02-09 18:45:00,3,MSc Agronomy,exam,6473.0,6473.0,bank_transfer,web_portal,False,514,2949.5059195790586,0,1,True,False,999.0,1,duplicate_challan
+T000908,S0351,A0351,CH54110,2026-01-13 11:43:00,2,BS Agriculture,transport,11409.0,11409.0,debit_card,mobile_app,False,749,15975.0,1,1,True,False,999.0,0,none
+T000909,S0430,A0430,CH73074,2026-01-17 13:31:00,3,BS Computer Science,tuition,59064.0,59064.0,mobile_wallet,web_portal,False,1989,3175.0,0,1,False,False,999.0,0,none
+T000910,S1393,A1393,CH94492,2026-03-03 10:09:00,5,DVM,tuition,64377.0,64377.0,bank_transfer,web_portal,False,846,39591.0,0,2,False,True,1.9930470715723279,1,instant_refund
+T000911,S0064,A0064,CH22890,2026-01-21 17:04:00,5,DVM,hostel,25829.0,25829.0,cash_voucher,web_portal,False,1456,30980.0,0,1,False,False,999.0,0,none
+T000912,S0127,A0127,CH46422,2026-01-06 16:54:00,6,BS Computer Science,tuition,71174.0,71174.0,bank_transfer,web_portal,True,1946,16388.0,0,1,False,False,999.0,0,none
+T000913,S0252,A0252,CH14751,2026-03-27 18:00:00,6,BBA,transport,12702.0,12702.0,bank_transfer,web_portal,False,1074,24766.0,0,1,False,False,999.0,0,none
+T000914,S0799,A0799,CH42014,2026-03-08 10:07:00,6,BS Computer Science,exam,6886.0,6886.0,bank_transfer,web_portal,False,572,49339.0,0,1,False,False,999.0,0,none
+T000915,S0181,A0181,CH90264,2026-02-26 04:07:00,1,BBA,hostel,24198.0,24198.0,bank_transfer,agent_shop,False,1982,18659.0,0,1,False,False,999.0,0,none
+T000916,S0721,A0721,CH18621,2026-02-23 10:08:00,5,BS Food Science,transport,10421.0,10421.0,bank_transfer,web_portal,False,1181,11912.0,0,1,False,False,999.0,0,none
+T000917,S0884,A0884,CH90598,2026-02-16 18:21:00,3,MSc Agronomy,tuition,67861.0,67861.0,mobile_wallet,mobile_app,True,633,59835.0,0,1,False,False,999.0,0,none
+T000918,S0277,A0277,CH72336,2026-03-23 12:37:00,2,DVM,exam,6829.0,6829.0,mobile_wallet,mobile_app,True,2459,1564.0,1,1,False,False,999.0,0,none
+T000919,S0852,A0852,CH70179,2026-02-26 08:40:00,6,BS Computer Science,transport,11367.0,11367.0,bank_transfer,web_portal,False,1566,58755.0,1,2,False,False,999.0,0,none
+T000920,S0218,A0218,CH59413,2026-01-06 13:07:00,5,BS Computer Science,hostel,25831.0,25831.0,bank_transfer,mobile_app,False,2312,48161.0,2,2,False,False,999.0,0,none
+T000921,S0077,A0077,CH30365,2026-03-07 16:02:00,2,MSc Agronomy,hostel,19758.0,19758.0,mobile_wallet,web_portal,False,1573,29937.0,0,2,False,False,999.0,0,none
+T000922,S0464,A0464,CH69473,2026-02-16 10:49:00,7,BS Computer Science,tuition,73738.0,73738.0,debit_card,web_portal,False,2495,24321.0,1,2,False,False,999.0,0,none
+T000923,S1491,A1491,CH90468,2026-02-24 14:29:00,5,BS Agriculture,tuition,70471.0,70471.0,bank_transfer,mobile_app,False,2069,10663.0,1,2,False,False,999.0,0,none
+T000924,S0257,A0257,CH66070,2026-01-19 19:04:00,6,BBA,tuition,64835.0,64835.0,bank_transfer,web_portal,False,1327,51718.0,1,1,False,False,999.0,0,none
+T000925,S1015,A1015,CH55127,2026-03-29 18:16:00,2,BS Agriculture,exam,6499.0,6499.0,bank_transfer,web_portal,False,1373,13066.0,0,1,False,False,999.0,0,none
+T000926,S0999,A0999,CH34078,2026-02-06 15:55:00,7,BS Computer Science,tuition,71242.0,71242.0,mobile_wallet,web_portal,False,1218,16383.0,1,1,False,False,999.0,0,none
+T000927,S1300,A1300,CH71501,2026-01-23 15:37:00,6,BS Agriculture,transport,9497.0,9497.0,bank_transfer,web_portal,False,1809,45213.0,1,1,False,False,999.0,0,none
+T000928,S1234,A1234,CH34149,2026-01-13 17:21:00,6,BS Computer Science,library,2589.0,2589.0,bank_transfer,mobile_app,False,99,40822.0,1,1,False,False,999.0,0,none
+T000929,S0180,A0180,CH63676,2026-03-26 11:01:00,5,BS Agriculture,hostel,26280.0,26280.0,bank_transfer,web_portal,False,2333,27981.0,0,1,False,False,999.0,0,none
+T000930,S0931,A0931,CH43268,2026-03-24 08:24:00,5,BS Food Science,tuition,80185.0,80185.0,bank_transfer,web_portal,False,1500,59815.0,0,1,False,False,999.0,0,none
+T000931,S0688,A0688,CH95697,2026-02-28 14:34:00,7,DVM,exam,6420.0,6420.0,mobile_wallet,bank_counter,False,802,46059.0,0,1,False,False,999.0,0,none
+T000932,S0666,A0666,CH94099,2026-02-12 15:24:00,7,MSc Agronomy,tuition,77112.0,77112.0,mobile_wallet,mobile_app,False,698,30501.0,0,1,False,False,999.0,0,none
+T000933,S0409,A0409,CH53663,2026-01-25 16:31:00,4,BBA,transport,10120.0,10120.0,debit_card,web_portal,False,309,49949.0,1,1,False,False,999.0,0,none
+T000934,S1272,A1272,CH98341,2026-03-06 16:56:00,5,MSc Agronomy,tuition,64825.0,64825.0,bank_transfer,bank_counter,False,2040,42875.0,0,1,False,False,999.0,0,none
+T000935,S0110,A0110,CH44652,2026-01-14 22:39:00,2,DVM,tuition,63009.0,63009.0,bank_transfer,web_portal,False,2433,2269.0,1,1,False,False,999.0,0,none
+T000936,S0625,A0625,CH54172,2026-01-02 15:59:00,4,BBA,hostel,22998.0,22998.0,bank_transfer,web_portal,False,2454,32021.0,0,1,False,False,999.0,0,none
+T000937,S0151,A0151,CH11821,2026-01-17 21:52:00,8,BS Computer Science,tuition,65658.0,65658.0,debit_card,web_portal,False,243,38016.0,0,1,False,False,999.0,0,none
+T000938,S0643,A0643,CH67138,2026-02-10 13:39:00,5,BS Agriculture,tuition,68246.0,68246.0,mobile_wallet,agent_shop,False,333,808.0,1,1,False,False,999.0,0,none
+T000939,S0844,A0844,CH77393,2026-02-20 15:53:00,5,BS Food Science,library,2990.0,2990.0,bank_transfer,mobile_app,False,1423,17845.0,0,1,False,False,999.0,0,none
+T000940,S1047,A1047,CH46272,2026-03-20 10:48:00,2,BS Agriculture,tuition,77433.0,77433.0,debit_card,bank_counter,True,234,18870.0,0,1,False,False,999.0,0,none
+T000941,S0955,A0955,CH73161,2026-02-17 08:39:00,5,BS Food Science,exam,6467.0,6467.0,mobile_wallet,web_portal,False,392,23425.0,1,1,False,False,999.0,0,none
+T000942,S0151,A0151,CH77730,2026-02-01 09:43:00,5,BS Food Science,hostel,22582.0,22582.0,debit_card,web_portal,False,889,166.54314814046478,5,5,False,False,999.0,0,none
+T000943,S1152,A1152,CH17995,2026-02-10 12:45:00,5,MSc Agronomy,hostel,21538.0,21538.0,bank_transfer,bank_counter,False,1505,47679.0,0,1,False,False,999.0,0,none
+T000944,S0434,A0434,CH33249,2026-02-04 16:26:00,3,DVM,tuition,69816.0,69816.0,bank_transfer,web_portal,False,1675,50467.0,0,1,False,False,999.0,0,none
+T000945,S0466,A0466,CH11843,2026-01-08 12:05:00,4,BS Agriculture,tuition,68559.0,68559.0,debit_card,web_portal,False,214,5250.0,0,1,False,False,999.0,0,none
+T000946,S1490,A1490,CH37261,2026-02-27 16:15:00,4,BS Food Science,tuition,72780.0,72780.0,mobile_wallet,agent_shop,False,2364,1912.0,1,1,False,False,999.0,0,none
+T000947,S0035,A0035,CH39644,2026-02-14 20:35:00,2,DVM,tuition,65609.0,65609.0,debit_card,web_portal,False,1929,34361.0,0,1,False,False,999.0,0,none
+T000948,S0814,A0814,CH25177,2026-03-07 09:22:00,6,BBA,tuition,65331.0,65331.0,bank_transfer,web_portal,False,1221,17129.0,1,3,False,False,999.0,0,none
+T000949,S0587,A0587,CH24952,2026-03-12 14:36:00,4,MSc Agronomy,tuition,71092.0,71092.0,cash_voucher,web_portal,False,1394,32853.0,0,1,False,False,999.0,0,none
+T000950,S0404,A0404,CH30741,2026-03-17 10:36:00,3,BS Agriculture,tuition,60720.0,60720.0,bank_transfer,agent_shop,False,881,44316.0,2,1,False,False,999.0,0,none
+T000951,S0290,A0290,CH97874,2026-03-22 12:05:00,2,BS Computer Science,tuition,70653.0,70653.0,bank_transfer,web_portal,False,852,20029.0,0,1,False,False,999.0,0,none
+T000952,S0231,A0231,CH34953,2026-03-22 15:12:00,4,BS Computer Science,tuition,73737.0,73737.0,cash_voucher,web_portal,False,714,28610.0,0,1,False,False,999.0,0,none
+T000953,S1459,A1459,CH87115,2026-02-06 12:17:00,4,MSc Agronomy,tuition,72084.0,72084.0,mobile_wallet,web_portal,False,614,17067.0,0,1,False,False,999.0,0,none
+T000954,S1228,A1228,CH64259,2026-01-10 18:35:00,6,BS Food Science,hostel,23843.0,23843.0,bank_transfer,web_portal,False,932,40618.0,0,1,False,False,999.0,0,none
+T000955,S0527,A0527,CH44859,2026-03-29 13:18:00,8,MSc Agronomy,hostel,22824.0,22824.0,bank_transfer,mobile_app,False,930,48853.0,0,1,False,False,999.0,0,none
+T000956,S0367,A0367,CH90090,2026-03-27 12:42:00,1,BBA,library,2817.0,2817.0,cash_voucher,web_portal,False,2476,27767.0,0,1,False,False,999.0,0,none
+T000957,S0412,A0412,CH44988,2026-01-17 23:36:00,1,DVM,tuition,66187.0,66187.0,mobile_wallet,web_portal,False,2194,17503.0,0,1,False,False,999.0,0,none
+T000958,S0750,A0750,CH73678,2026-02-22 18:06:00,2,MSc Agronomy,tuition,76922.0,76922.0,mobile_wallet,web_portal,True,1181,258.8270425052825,5,6,False,False,999.0,0,none
+T000959,S0920,A0920,CH41205,2026-03-07 23:01:00,3,DVM,hostel,23585.0,23585.0,bank_transfer,web_portal,False,2066,38453.0,0,1,False,False,999.0,0,none
+T000960,S1036,A1036,CH44790,2026-01-29 18:04:00,6,MSc Agronomy,library,2518.0,2518.0,debit_card,web_portal,False,2421,30463.0,1,1,False,False,999.0,0,none
+T000961,S0118,A0118,CH17783,2026-01-08 11:51:00,8,BS Computer Science,tuition,67661.0,67661.0,debit_card,agent_shop,False,961,1002.0,0,1,False,False,999.0,0,none
+T000962,S0278,A0278,CH81682,2026-02-02 17:34:00,5,BS Food Science,tuition,74274.0,74274.0,bank_transfer,mobile_app,False,2253,12494.0,0,1,False,False,999.0,0,none
+T000963,S0746,A0746,CH45490,2026-01-22 11:11:00,7,DVM,tuition,68002.0,68002.0,debit_card,agent_shop,False,2387,39197.0,0,1,False,False,999.0,0,none
+T000964,S0911,A0911,CH72388,2026-02-17 09:53:00,7,BS Agriculture,hostel,22223.0,22223.0,bank_transfer,web_portal,False,1233,58854.0,0,2,False,False,999.0,0,none
+T000965,S0365,A0365,CH86777,2026-03-10 12:25:00,6,BS Food Science,tuition,63568.0,63568.0,debit_card,web_portal,False,528,33913.0,0,1,False,False,999.0,0,none
+T000966,S0915,A0915,CH94449,2026-02-09 08:57:00,4,BBA,tuition,71679.0,71679.0,mobile_wallet,mobile_app,False,1190,22039.0,0,2,False,False,999.0,0,none
+T000967,S0868,A0868,CH27335,2026-02-08 12:43:00,3,MSc Agronomy,tuition,64376.0,64376.0,bank_transfer,bank_counter,False,685,6972.0,0,1,False,False,999.0,0,none
+T000968,S0158,A0158,CH71565,2026-03-06 20:41:00,3,DVM,exam,6658.0,6658.0,bank_transfer,web_portal,False,131,34651.0,0,1,False,False,999.0,0,none
+T000969,S0641,A0641,CH90401,2026-01-28 17:48:00,8,DVM,tuition,64786.0,64786.0,bank_transfer,web_portal,False,424,1291.0,0,1,False,False,999.0,0,none
+T000970,S1383,A1383,CH79782,2026-01-04 23:54:00,6,BBA,exam,7195.0,7195.0,cash_voucher,web_portal,False,479,51037.0,0,1,False,False,999.0,0,none
+T000971,S0254,A0254,CH51112,2026-02-06 10:27:00,6,BS Food Science,hostel,25839.0,25839.0,bank_transfer,web_portal,False,2424,8435.0,0,1,False,False,999.0,0,none
+T000972,S0002,A0002,CH93380,2026-01-28 10:39:00,2,DVM,tuition,69497.0,69497.0,bank_transfer,web_portal,False,2425,12619.0,0,1,False,False,999.0,0,none
+T000973,S0502,A0502,CH59909,2026-02-14 17:54:00,8,BBA,transport,11354.0,11354.0,bank_transfer,mobile_app,False,853,40755.0,0,2,False,False,999.0,0,none
+T000974,S1387,A1387,CH36324,2026-01-16 11:04:00,3,BBA,tuition,68438.0,68438.0,bank_transfer,web_portal,False,984,35267.0,1,1,False,False,999.0,0,none
+T000975,S0518,A0518,CH17132,2026-01-09 11:27:00,5,BS Computer Science,exam,7358.0,7358.0,cash_voucher,web_portal,False,1549,7491.0,0,1,False,False,999.0,0,none
+T000976,S1267,A9021,CH96966,2026-01-15 08:44:00,8,BS Computer Science,tuition,62699.0,62699.0,bank_transfer,agent_shop,False,171,23.96285424856824,3,27,False,False,999.0,1,one_account_many
+T000977,S1371,A1371,CH96786,2026-03-21 13:23:00,7,MSc Agronomy,library,2769.0,2769.0,bank_transfer,web_portal,False,2151,5477.0,1,1,False,False,999.0,0,none
+T000978,S1358,A1358,CH15316,2026-01-13 20:11:00,3,MSc Agronomy,library,3218.0,3218.0,cash_voucher,web_portal,False,1129,44323.0,0,2,False,False,999.0,0,none
+T000979,S0392,A0392,CH86140,2026-02-19 15:55:00,7,BS Computer Science,tuition,70781.0,70781.0,bank_transfer,bank_counter,False,2379,13907.0,0,1,False,False,999.0,0,none
+T000980,S0546,A0546,CH32081,2026-03-30 10:49:00,8,DVM,tuition,68807.0,68807.0,bank_transfer,web_portal,False,2095,23613.0,0,1,False,False,999.0,0,none
+T000981,S0300,A0300,CH27057,2026-01-28 12:58:00,4,BBA,tuition,78073.0,78073.0,mobile_wallet,bank_counter,False,1143,40144.0,0,1,False,False,999.0,0,none
+T000982,S0936,A0936,CH19092,2026-03-18 14:20:00,1,BBA,hostel,23242.0,23242.0,bank_transfer,bank_counter,False,720,58333.0,0,2,False,False,999.0,0,none
+T000983,S1054,A1054,CH36501,2026-02-12 09:12:00,7,BS Computer Science,tuition,65195.0,65195.0,mobile_wallet,web_portal,False,1491,28915.0,0,1,False,False,999.0,0,none
+T000984,S0434,A0434,CH56625,2026-03-12 09:11:00,7,DVM,library,2856.0,2856.0,bank_transfer,web_portal,True,2003,105.45665207340167,2,3,False,False,999.0,0,none
+T000985,S1325,A1325,CH71270,2026-03-20 19:08:00,3,BS Computer Science,exam,6806.0,6806.0,mobile_wallet,bank_counter,False,358,10845.0,0,1,False,False,999.0,0,none
+T000986,S0380,A0380,CH89014,2026-01-05 09:31:00,3,BS Computer Science,transport,10861.0,10861.0,debit_card,web_portal,False,827,18195.0,0,1,False,False,999.0,0,none
+T000987,S0460,A0460,CH54203,2026-01-23 16:38:00,3,BS Computer Science,tuition,63817.0,63817.0,cash_voucher,web_portal,False,262,34200.0,0,1,False,False,999.0,0,none
+T000988,S0109,A0109,CH12179,2026-03-06 17:43:00,5,BBA,exam,5889.0,5889.0,debit_card,mobile_app,False,2348,29041.0,0,1,False,False,999.0,0,none
+T000989,S0078,A0078,CH22853,2026-01-16 16:07:00,5,BS Computer Science,tuition,75199.0,75199.0,cash_voucher,web_portal,False,989,36219.0,0,1,False,False,999.0,0,none
+T000990,S0101,A0101,CH23811,2026-02-01 20:05:00,4,MSc Agronomy,transport,12455.0,12455.0,bank_transfer,web_portal,False,1409,8437.0,0,1,False,False,999.0,0,none
+T000991,S0852,A0852,CH24633,2026-01-26 10:15:00,2,MSc Agronomy,tuition,71558.0,71558.0,mobile_wallet,web_portal,False,864,33773.0,1,1,False,False,999.0,0,none
+T000992,S1255,A1255,CH36752,2026-03-05 19:20:00,8,BBA,library,3008.0,3008.0,bank_transfer,web_portal,False,224,35484.0,0,1,False,False,999.0,0,none
+T000993,S0139,A0139,CH46293,2026-01-22 09:33:00,6,BS Computer Science,tuition,66736.0,66736.0,debit_card,bank_counter,True,1435,25734.0,0,1,False,False,999.0,0,none
+T000994,S0528,A0528,CH36996,2026-02-04 20:05:00,2,BBA,exam,6871.0,6871.0,mobile_wallet,bank_counter,False,974,31639.0,1,1,False,False,999.0,0,none
+T000995,S0999,A0999,CH59496,2026-01-14 10:33:00,8,BS Computer Science,transport,11400.0,11400.0,debit_card,web_portal,False,970,51335.0,0,1,False,False,999.0,0,none
+T000996,S1268,A1268,CH79538,2026-01-04 20:30:00,2,BBA,exam,7128.0,7128.0,mobile_wallet,web_portal,False,1673,9810.0,1,1,False,False,999.0,0,none
+T000997,S1081,A1081,CH39612,2026-03-28 08:19:00,3,BS Computer Science,exam,6871.0,6871.0,bank_transfer,web_portal,False,1680,9681.0,0,1,False,False,999.0,0,none
+T000998,S0664,A0664,CH45462,2026-03-14 14:39:00,1,BS Computer Science,hostel,22862.0,22862.0,mobile_wallet,bank_counter,False,529,27194.0,0,1,False,False,999.0,0,none
+T000999,S1494,A1494,CH86609,2026-01-31 11:31:00,7,BBA,tuition,68867.0,68867.0,debit_card,mobile_app,False,2487,42507.0,0,1,False,False,999.0,0,none
